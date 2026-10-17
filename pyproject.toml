@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docrobust"
+version = "0.1.0"
+description = "Degradis: a severity-controlled corruption-robustness benchmark for visual document retrievers"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Utkarsh Lal", email = "utkarsh.lal.official1@gmail.com" }]
+
+# Exact pins: corruption generation must be bit-reproducible (Resource-track artifact).
+# numba/numpy pinned as a pair — Augraphy BadPhotoCopy noise types depend on this combo.
+# NOTE: imagecorruptions is deliberately NOT a dependency; the needed functions are
+# vendored (patched for numpy 2.x / scikit-image 0.26) in docrobust.corruptions.vendored_ic.
+dependencies = [
+    "numpy==2.4.6",
+    "opencv-python==4.13.0.92",
+    "scikit-image==0.26.0",
+    "pillow==12.3.0",
+    "augraphy==8.2.6",
+    "numba==0.65.1",
+    "datasets==5.0.0",
+    "scipy==1.18.0",
+    "pyyaml>=6.0",
+    "jiwer>=3.0",
+    "pytrec_eval-terrier==0.5.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+# W5 retrieval harness stack, resolved 2026-07-02 on the pinned torch
+# 2.12.1+cu126 + torchvision 0.27.1+cu126 environment. CAUTION: colpali-engine
+# 0.3.17 declares torch<2.12.0 — it was installed with `pip install --no-deps`
+# and verified against torch 2.12.1 (CUDA forward + full test suite). Never
+# install this extra in a way that lets pip replace the pinned torch build.
+retrieval = [
+    "colpali-engine==0.3.17",
+    "transformers==5.12.1",
+    "peft==0.19.1",
+    "accelerate==1.14.0",
+    "tokenizers==0.22.2",
+    "safetensors==0.8.0",
+    # OCR-baseline text stack (retrieval/ocr_baselines.py), installed + verified
+    # in-venv 2026-07-02 with ZERO pinned-stack changes (torch 2.12.1+cu126,
+    # transformers 5.12.1, pillow 12.3.0, numpy 2.4.6, opencv untouched):
+    "sentence-transformers==5.6.0",  # BAAI/bge-m3 encoder (system #12)
+    "bm25s==0.3.9",                  # sparse lexical scoring (systems #11 + mCE baseline)
+    # surya-ocr==0.17.1 is POD-VENV-ONLY and must NOT be listed here: it pins
+    # pillow<11 (+ opencv-python-headless==4.11.0.86), conflicting with the
+    # pinned pillow==12.3.0 / opencv-python==4.13.0.92. Surya extraction runs
+    # in its own isolated pod venv that pre-populates the OCR text cache;
+    # this env then scores cache-only (ocr_baselines.py module docstring).
+]
+
+# Installed form of the `docrobust verify` CLI (scripts/verify.py stays a thin
+# shim over the same function): exit 0 = bit-identical, 1 = mismatch, 2 = error.
+[project.scripts]
+docrobust-verify = "docrobust.cli:main"
+degradis-verify = "docrobust.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "slow: long-running sweeps (20-seed crash tests, full-grid checks)",
+]

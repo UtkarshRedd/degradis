@@ -1,0 +1,56 @@
+{
+ "subset_key": "template_collapse_v1_1",
+ "source": "generated",
+ "hf_repo": null,
+ "hf_revision": null,
+ "pages": 1600,
+ "families": 200,
+ "queries": {
+  "primary": 4800,
+  "pilot_style": 4800,
+  "total": 9600
+ },
+ "qrels": 9600,
+ "qid_scheme": "template_collapse_v1_1_q<row:05d> primary variant; template_collapse_v1_1_p<row:05d> pilot-style variant of the same row",
+ "image_id_scheme": "scripts/export_corpus.py make_image_id('<page_id>.png', None)",
+ "pixel_manifest_sha256": "031db6deea418befe3d96660acbe26da9fda27753cd54050c76d210d9e390f08",
+ "page_files_sha256_list": "pages.sha256",
+ "sidecars": {
+  "families.csv": "image_id -> family / sibling / genre",
+  "query_meta.jsonl": "qid -> variant, pair qid, stratum, value, hard-distractor image_ids"
+ },
+ "exported_at": "2026-09-26T04:44:28+00:00",
+ "generator": "docs/v1_1/ws_c/gen_families.py",
+ "generator_version": "ws_c_gen-1.0.0",
+ "master_seed": 20260926,
+ "seed_schedule": {
+  "master_seed": 20260926,
+  "family_stream": "numpy.random.default_rng([master_seed, f]) for family index f; in order it draws the family style (fonts, sizes, colours, chart kind), the static template spec, then the sibling value sets; the guard re-draws all sibling values from the same stream until the family passes (at most 400 attempts; guard_attempts_by_family records how many were used)",
+  "names_stream": "numpy.random.default_rng([master_seed, 777]); greedy, prefix-stable assignment of two unique fictitious entity names per family in index order (adding families never changes earlier ones)",
+  "genre": "GENRES[f % 5] with GENRES = statement, invoice, purchase_order, kpi_sheet, lab_report",
+  "values": "per slot, stratified(): one value per equal-width sub-band of the slot's family range, shuffled across siblings",
+  "page_id": "F<f:03d>_S<s> for sibling s = 0..K-1",
+  "one_per_page_stratum": "STRATA[(s + f) % 3] with STRATA = table, figure, body",
+  "numpy_bit_generator": "PCG64 (numpy.random.default_rng)"
+ },
+ "font_pool": "portable",
+ "font_files_sha256": {
+  "DejaVuSans-Bold.ttf": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167",
+  "DejaVuSans.ttf": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+  "DejaVuSansMono-Bold.ttf": "baada9a5172fe20886251aff0433fc38461912d5daf07287e7bee56620a8da96",
+  "DejaVuSansMono.ttf": "602ec86b8948cfcd956482fe64f94c36c867770149ef2f791d4613f443bcecb3",
+  "DejaVuSerif-Bold.ttf": "c3753f2ed6bc673f15846dc45addbeb3b9c872f32fb18fd53a21f1bef1ed7676",
+  "DejaVuSerif.ttf": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa"
+ },
+ "text_engine": {
+  "pillow": "12.3.0",
+  "freetype2": "2.14.3",
+  "zlib": "1.3.1.zlib-ng",
+  "raqm_available": false,
+  "layout_engine": "BASIC (forced)",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.0"
+ },
+ "siblings_per_family": 8,
+ "production": true
+}

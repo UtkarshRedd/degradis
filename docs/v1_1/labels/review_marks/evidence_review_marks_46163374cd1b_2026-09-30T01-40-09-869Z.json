@@ -1,0 +1,7229 @@
+{
+ "schema": "degradis.evidence_review.marks.v1",
+ "build_id": "46163374cd1b",
+ "run": "internvl2_5-8b_nf4",
+ "model": "OpenGVLab/InternVL2_5-8B@e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+ "dry_run": false,
+ "labels_sha256": {
+  "infovqa": "89cd1a67cfc06cd9b9a931edda1c00a4ca74cab0de883647cbcb2bb692315308",
+  "realmmrag_finslides": "b8727d2f629c5751c3febbe2c9fe2d333fa9a883e184fe56533e153d5ddae6ac"
+ },
+ "sample_sha256": {
+  "infovqa": "7630d6b39b9b705873dd1a04412f1b664a299a08560836dd65f8ff418aa3c79f",
+  "realmmrag_finslides": "2910eba605b8d0b2b3737a18817d6a1b12260c318a1f259cafb52735b6e1e3dd"
+ },
+ "exported_at": "2026-09-30T01:40:09.867Z",
+ "items": [
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00296",
+   "rank": 1,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:44:03.322Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00469",
+   "rank": 2,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:44:39.424Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00189",
+   "rank": 3,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:47:22.830Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00062",
+   "rank": 4,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:48:07.860Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00492",
+   "rank": 5,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:48:55.132Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00078",
+   "rank": 6,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:49:13.708Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00233",
+   "rank": 7,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "blind",
+   "blind_labels": [
+    "text",
+    "figure"
+   ],
+   "overridden_after_reveal": false,
+   "note": "",
+   "ts": "2026-09-29T02:49:48.734Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00162",
+   "rank": 8,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "blind",
+   "blind_labels": [
+    "text"
+   ],
+   "overridden_after_reveal": false,
+   "note": "",
+   "ts": "2026-09-29T02:50:06.875Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00359",
+   "rank": 9,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "blind",
+   "blind_labels": [
+    "text"
+   ],
+   "overridden_after_reveal": true,
+   "note": "",
+   "ts": "2026-09-29T02:51:41.534Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00178",
+   "rank": 10,
+   "model_labels": [
+    "map"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "map"
+   ],
+   "mode": "blind",
+   "blind_labels": [
+    "map",
+    "visual_object"
+   ],
+   "overridden_after_reveal": true,
+   "note": "",
+   "ts": "2026-09-29T02:53:24.116Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00165",
+   "rank": 11,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "blind",
+   "blind_labels": [
+    "text",
+    "visual_object"
+   ],
+   "overridden_after_reveal": true,
+   "note": "",
+   "ts": "2026-09-29T02:53:59.496Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00018",
+   "rank": 12,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:56:00.167Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00149",
+   "rank": 13,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:56:36.455Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00041",
+   "rank": 14,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:57:06.871Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00245",
+   "rank": 15,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:57:27.743Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00268",
+   "rank": 16,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:57:41.571Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00163",
+   "rank": 17,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:58:06.860Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00137",
+   "rank": 18,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:58:21.487Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00327",
+   "rank": 19,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:58:33.983Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00211",
+   "rank": 20,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:59:18.837Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00025",
+   "rank": 21,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:59:34.060Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00352",
+   "rank": 22,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T02:59:51.127Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00331",
+   "rank": 23,
+   "model_labels": [
+    "text",
+    "map"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "map"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:00:25.325Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00214",
+   "rank": 24,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:00:35.703Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00066",
+   "rank": 25,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:00:58.394Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00247",
+   "rank": 26,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:01:23.180Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00425",
+   "rank": 27,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:01:38.399Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00293",
+   "rank": 28,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:01:59.868Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00415",
+   "rank": 29,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:02:32.405Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00485",
+   "rank": 30,
+   "model_labels": [
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:02:47.166Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00059",
+   "rank": 31,
+   "model_labels": [
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:03:01.235Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00123",
+   "rank": 32,
+   "model_labels": [
+    "figure",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:03:30.708Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00409",
+   "rank": 33,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:03:49.412Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00048",
+   "rank": 34,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:03:56.290Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00097",
+   "rank": 35,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:04:15.173Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00259",
+   "rank": 36,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:04:37.450Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00347",
+   "rank": 37,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:04:43.017Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00453",
+   "rank": 38,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:05:06.652Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00147",
+   "rank": 39,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:05:18.769Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00094",
+   "rank": 40,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:05:28.509Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00429",
+   "rank": 41,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:05:48.984Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00186",
+   "rank": 42,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:06:42.683Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00484",
+   "rank": 43,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:08:18.553Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00158",
+   "rank": 44,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:08:58.402Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00202",
+   "rank": 45,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:09:31.353Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00133",
+   "rank": 46,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:09:40.960Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00218",
+   "rank": 47,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:09:46.822Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00154",
+   "rank": 48,
+   "model_labels": [
+    "table_list",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:10:00.567Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00315",
+   "rank": 49,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:10:18.461Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00478",
+   "rank": 50,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:10:34.955Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00460",
+   "rank": 51,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:10:59.157Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00454",
+   "rank": 52,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:08.881Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00054",
+   "rank": 53,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:13.587Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00021",
+   "rank": 54,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:21.027Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00013",
+   "rank": 55,
+   "model_labels": [
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:24.698Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00127",
+   "rank": 56,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:40.092Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00382",
+   "rank": 57,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:46.897Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00240",
+   "rank": 58,
+   "model_labels": [
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:50.284Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00184",
+   "rank": 59,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:53.034Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00209",
+   "rank": 60,
+   "model_labels": [
+    "table_list",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:11:56.094Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00088",
+   "rank": 61,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:12:01.886Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00320",
+   "rank": 62,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:12:25.464Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00299",
+   "rank": 63,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:12:28.275Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00479",
+   "rank": 64,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:12:47.033Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00020",
+   "rank": 65,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:12:55.219Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00435",
+   "rank": 66,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:13:02.760Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00044",
+   "rank": 67,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:13:39.029Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00312",
+   "rank": 68,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:14:07.711Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00239",
+   "rank": 69,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:14:17.065Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00286",
+   "rank": 70,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:14:42.915Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00421",
+   "rank": 71,
+   "model_labels": [
+    "map"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "map"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:14:45.689Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00068",
+   "rank": 72,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:14:51.815Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00266",
+   "rank": 73,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:14:56.745Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00384",
+   "rank": 74,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:40:04.826Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00263",
+   "rank": 75,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:15:35.067Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00161",
+   "rank": 76,
+   "model_labels": [
+    "text",
+    "map"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "map"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:15:53.779Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00413",
+   "rank": 77,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:16:02.130Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00139",
+   "rank": 78,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:16:25.034Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00000",
+   "rank": 79,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:16:30.006Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00049",
+   "rank": 80,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:16:42.912Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00422",
+   "rank": 81,
+   "model_labels": [
+    "table_list",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:16:46.038Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00374",
+   "rank": 82,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:16:52.521Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00313",
+   "rank": 83,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:17:01.625Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00179",
+   "rank": 84,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:17:12.675Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00024",
+   "rank": 85,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:17:17.894Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00092",
+   "rank": 86,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:17:25.982Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00455",
+   "rank": 87,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:17:32.214Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00014",
+   "rank": 88,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:17:34.753Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00060",
+   "rank": 89,
+   "model_labels": [
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:17:37.198Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00260",
+   "rank": 90,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:18:01.928Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00335",
+   "rank": 91,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:18:07.362Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00348",
+   "rank": 92,
+   "model_labels": [
+    "table_list",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:18:10.925Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00402",
+   "rank": 93,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:18:16.423Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00183",
+   "rank": 94,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:18:19.987Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00120",
+   "rank": 95,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:19:08.964Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00285",
+   "rank": 96,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:19:21.879Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00170",
+   "rank": 97,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:19:29.851Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00074",
+   "rank": 98,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:19:34.880Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00087",
+   "rank": 99,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:20:08.115Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00369",
+   "rank": 100,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:20:21.692Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00019",
+   "rank": 101,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:20:32.486Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00017",
+   "rank": 102,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:20:48.407Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00190",
+   "rank": 103,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:21:01.722Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00145",
+   "rank": 104,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:21:35.066Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00238",
+   "rank": 105,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:21:37.872Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00322",
+   "rank": 106,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:21:40.973Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00155",
+   "rank": 107,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:21:44.100Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00405",
+   "rank": 108,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:01.927Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00443",
+   "rank": 109,
+   "model_labels": [
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:10.859Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00119",
+   "rank": 110,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:13.692Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00317",
+   "rank": 111,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:16.029Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00418",
+   "rank": 112,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:18.430Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00216",
+   "rank": 113,
+   "model_labels": [
+    "text",
+    "map"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "map"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:21.720Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00056",
+   "rank": 114,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:24.270Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00459",
+   "rank": 115,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:22:26.741Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00057",
+   "rank": 116,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:23:29.374Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00045",
+   "rank": 117,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:23:36.715Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00136",
+   "rank": 118,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:23:47.626Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00171",
+   "rank": 119,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:23:53.950Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00462",
+   "rank": 120,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:24:01.661Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00055",
+   "rank": 121,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:24:05.311Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00357",
+   "rank": 122,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:24:31.688Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00152",
+   "rank": 123,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:24:45.477Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00310",
+   "rank": 124,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:25:10.148Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00440",
+   "rank": 125,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:25:18.374Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00274",
+   "rank": 126,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:25:35.069Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00411",
+   "rank": 127,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:25:50.051Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00051",
+   "rank": 128,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:25:53.511Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00089",
+   "rank": 129,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:25:57.127Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00283",
+   "rank": 130,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:25:59.740Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00316",
+   "rank": 131,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:26:07.976Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00033",
+   "rank": 132,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:26:11.768Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00292",
+   "rank": 133,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:26:14.468Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00350",
+   "rank": 134,
+   "model_labels": [
+    "map"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "map"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:26:17.152Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00467",
+   "rank": 135,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:26:20.682Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00404",
+   "rank": 136,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:26:39.627Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00003",
+   "rank": 137,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:26:41.930Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00427",
+   "rank": 138,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:29:19.803Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00336",
+   "rank": 139,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:30:30.499Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00012",
+   "rank": 140,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:30:33.102Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00407",
+   "rank": 141,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:30:41.749Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00015",
+   "rank": 142,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:30:50.170Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00164",
+   "rank": 143,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:30:57.153Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00345",
+   "rank": 144,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:31:04.676Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00026",
+   "rank": 145,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:31:26.285Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00406",
+   "rank": 146,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:31:56.748Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00456",
+   "rank": 147,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:32:26.263Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00142",
+   "rank": 148,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:32:48.575Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00108",
+   "rank": 149,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:32:56.994Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00122",
+   "rank": 150,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:33:00.444Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00426",
+   "rank": 151,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:56.395Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00252",
+   "rank": 152,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:33:28.526Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00146",
+   "rank": 153,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:33:38.397Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00038",
+   "rank": 154,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:33:45.241Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00430",
+   "rank": 155,
+   "model_labels": [
+    "text",
+    "map"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "map"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:33:49.446Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00463",
+   "rank": 156,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:33:54.282Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00006",
+   "rank": 157,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:05.712Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00227",
+   "rank": 158,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:15.496Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00265",
+   "rank": 159,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:21.128Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00431",
+   "rank": 160,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:27.751Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00046",
+   "rank": 161,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:36.410Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00367",
+   "rank": 162,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:42.815Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00109",
+   "rank": 163,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:51.140Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00494",
+   "rank": 164,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:34:54.908Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00091",
+   "rank": 165,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:35:19.375Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00102",
+   "rank": 166,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:35:32.286Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00204",
+   "rank": 167,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:35:43.624Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00346",
+   "rank": 168,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:35:56.522Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00370",
+   "rank": 169,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:36:06.376Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00004",
+   "rank": 170,
+   "model_labels": [
+    "text",
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:36:29.021Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00437",
+   "rank": 171,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:36:46.494Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00354",
+   "rank": 172,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:37:28.485Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00084",
+   "rank": 173,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:38:17.743Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00205",
+   "rank": 174,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:38:26.565Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00130",
+   "rank": 175,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:38:41.986Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00305",
+   "rank": 176,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:44:18.139Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00228",
+   "rank": 177,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:45:02.315Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00276",
+   "rank": 178,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:45:10.454Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00376",
+   "rank": 179,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:50:49.408Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00144",
+   "rank": 180,
+   "model_labels": [
+    "text",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:51:00.026Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00394",
+   "rank": 181,
+   "model_labels": [
+    "table_list",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:51:17.841Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00011",
+   "rank": 182,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:51:37.815Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00471",
+   "rank": 183,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:51:41.598Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00395",
+   "rank": 184,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:51:47.324Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00101",
+   "rank": 185,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:51:55.259Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00007",
+   "rank": 186,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:52:01.377Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00481",
+   "rank": 187,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:52:04.466Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00124",
+   "rank": 188,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:52:10.282Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00461",
+   "rank": 189,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:52:28.550Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00326",
+   "rank": 190,
+   "model_labels": [
+    "table_list",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:52:32.530Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00366",
+   "rank": 191,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "text",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:52:43.129Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00182",
+   "rank": 192,
+   "model_labels": [
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:52:46.213Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00029",
+   "rank": 193,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:01.711Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00472",
+   "rank": 194,
+   "model_labels": [
+    "table_list"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:13.914Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00306",
+   "rank": 195,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:25.046Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00067",
+   "rank": 196,
+   "model_labels": [
+    "text",
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text",
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:44.195Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00408",
+   "rank": 197,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:48.023Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00213",
+   "rank": 198,
+   "model_labels": [
+    "figure"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "figure"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:50.660Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00028",
+   "rank": 199,
+   "model_labels": [
+    "text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:53.935Z"
+  },
+  {
+   "subset": "infovqa",
+   "qid": "infovqa_q00111",
+   "rank": 200,
+   "model_labels": [
+    "table_list",
+    "visual_object"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_list",
+    "visual_object"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:56.255Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00716",
+   "rank": 1,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:53:59.190Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00878",
+   "rank": 2,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:54:01.717Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01018",
+   "rank": 3,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:54:04.257Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00168",
+   "rank": 4,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:54:06.363Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00133",
+   "rank": 5,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:54:13.776Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00174",
+   "rank": 6,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:54:16.720Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00573",
+   "rank": 7,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-29T03:54:43.077Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00389",
+   "rank": 8,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:19:34.578Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00924",
+   "rank": 9,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:02:56.173Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00388",
+   "rank": 10,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:03:07.588Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00424",
+   "rank": 11,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:19:26.627Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00049",
+   "rank": 12,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:04:23.449Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00401",
+   "rank": 13,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:04:26.117Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00089",
+   "rank": 14,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:04:34.744Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00521",
+   "rank": 15,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:04:40.017Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00695",
+   "rank": 16,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:05:01.695Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00413",
+   "rank": 17,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:05:47.498Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00311",
+   "rank": 18,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:06:11.233Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00895",
+   "rank": 19,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:06:18.466Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00537",
+   "rank": 20,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:06:24.957Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00069",
+   "rank": 21,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:06:29.837Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00849",
+   "rank": 22,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:06:32.613Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00770",
+   "rank": 23,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:07:10.299Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00567",
+   "rank": 24,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:07:14.663Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00145",
+   "rank": 25,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:08:36.102Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00667",
+   "rank": 26,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:08:40.029Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00906",
+   "rank": 27,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:08:59.827Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00806",
+   "rank": 28,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:09:03.765Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00961",
+   "rank": 29,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:09:06.922Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00486",
+   "rank": 30,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:09:29.797Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00167",
+   "rank": 31,
+   "model_labels": [
+    "chart_figure_label",
+    "visual_only"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "chart_figure_label",
+    "visual_only"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:06.723Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00912",
+   "rank": 32,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:07.764Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00888",
+   "rank": 33,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:11.406Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00135",
+   "rank": 34,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:12.851Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00218",
+   "rank": 35,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:13.835Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00612",
+   "rank": 36,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:14.791Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00640",
+   "rank": 37,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:15.770Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00040",
+   "rank": 38,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:16.543Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00412",
+   "rank": 39,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:17.786Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00213",
+   "rank": 40,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:18.746Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00981",
+   "rank": 41,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:19.567Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00527",
+   "rank": 42,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:20.250Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01036",
+   "rank": 43,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:21.429Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00439",
+   "rank": 44,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:22.075Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00530",
+   "rank": 45,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:22.771Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00333",
+   "rank": 46,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:24.583Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00529",
+   "rank": 47,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:46.400Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01032",
+   "rank": 48,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:52.182Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00804",
+   "rank": 49,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:52.919Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00130",
+   "rank": 50,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:10:53.847Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00971",
+   "rank": 51,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:04.479Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01006",
+   "rank": 52,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:18.240Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00150",
+   "rank": 53,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:20.052Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00058",
+   "rank": 54,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:22.183Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00031",
+   "rank": 55,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:23.331Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00306",
+   "rank": 56,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:24.375Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00905",
+   "rank": 57,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:26.508Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00626",
+   "rank": 58,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:27.707Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00474",
+   "rank": 59,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:28.511Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00451",
+   "rank": 60,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:30.191Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00247",
+   "rank": 61,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:31.604Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00747",
+   "rank": 62,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:33.985Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00751",
+   "rank": 63,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:34.795Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00693",
+   "rank": 64,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:11:40.188Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01047",
+   "rank": 65,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:12:09.267Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00122",
+   "rank": 66,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:12:36.774Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00099",
+   "rank": 67,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:14:36.014Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00852",
+   "rank": 68,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:14:37.294Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00948",
+   "rank": 69,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:18:13.965Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00761",
+   "rank": 70,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:14:48.420Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00302",
+   "rank": 71,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:18:07.057Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00183",
+   "rank": 72,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:14:55.314Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00591",
+   "rank": 73,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:14:56.585Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00492",
+   "rank": 74,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:18:01.143Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00659",
+   "rank": 75,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:03.957Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00360",
+   "rank": 76,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:05.423Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00736",
+   "rank": 77,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:07.241Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00330",
+   "rank": 78,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:10.673Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00001",
+   "rank": 79,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:20.581Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00115",
+   "rank": 80,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:17:55.996Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00974",
+   "rank": 81,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:30.646Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00208",
+   "rank": 82,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:31.859Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00698",
+   "rank": 83,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:33.145Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00415",
+   "rank": 84,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:34.306Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00060",
+   "rank": 85,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:15:44.362Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00243",
+   "rank": 86,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:17:52.520Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00309",
+   "rank": 87,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:16:05.030Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00030",
+   "rank": 88,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:17:50.050Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00141",
+   "rank": 89,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:17:47.682Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00552",
+   "rank": 90,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:16:37.214Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00879",
+   "rank": 91,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:17:43.905Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00550",
+   "rank": 92,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:16:43.390Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00850",
+   "rank": 93,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:17:02.853Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01017",
+   "rank": 94,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:17:23.162Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00312",
+   "rank": 95,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:19:57.444Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00723",
+   "rank": 96,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:19:58.568Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00421",
+   "rank": 97,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:19:59.732Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00170",
+   "rank": 98,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:20:15.583Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00214",
+   "rank": 99,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:20:22.299Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00857",
+   "rank": 100,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:20:23.524Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00952",
+   "rank": 101,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:20:25.222Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00045",
+   "rank": 102,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:20:26.572Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00469",
+   "rank": 103,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:20:27.387Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00318",
+   "rank": 104,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:20:59.714Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00625",
+   "rank": 105,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:03.761Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00734",
+   "rank": 106,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:05.185Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00363",
+   "rank": 107,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:15.033Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00940",
+   "rank": 108,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:16.722Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00105",
+   "rank": 109,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:17.649Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00290",
+   "rank": 110,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:37.059Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00394",
+   "rank": 111,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:38.760Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00918",
+   "rank": 112,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:51.500Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00468",
+   "rank": 113,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:57.724Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00119",
+   "rank": 114,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:58.433Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00686",
+   "rank": 115,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:59.024Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00157",
+   "rank": 116,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:21:59.456Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00110",
+   "rank": 117,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:00.194Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00332",
+   "rank": 118,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:04.317Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00432",
+   "rank": 119,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:25.085Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00043",
+   "rank": 120,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:28.229Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00148",
+   "rank": 121,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:29.349Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00890",
+   "rank": 122,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:29.945Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01028",
+   "rank": 123,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:35.254Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00165",
+   "rank": 124,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:39.817Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00935",
+   "rank": 125,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:41.345Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00627",
+   "rank": 126,
+   "model_labels": [
+    "chart_figure_label",
+    "visual_only"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "chart_figure_label",
+    "visual_only"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:22:50.730Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00960",
+   "rank": 127,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:23:47.802Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00113",
+   "rank": 128,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:23:55.690Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00229",
+   "rank": 129,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:23:56.838Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00674",
+   "rank": 130,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:23:57.834Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00756",
+   "rank": 131,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:23:58.759Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00079",
+   "rank": 132,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:03.045Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00724",
+   "rank": 133,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:10.524Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00889",
+   "rank": 134,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:13.486Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01019",
+   "rank": 135,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:14.294Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00283",
+   "rank": 136,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:15.074Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00009",
+   "rank": 137,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:15.918Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00111",
+   "rank": 138,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:16.450Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00813",
+   "rank": 139,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:17.338Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00028",
+   "rank": 140,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:19.334Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00284",
+   "rank": 141,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:20.190Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00042",
+   "rank": 142,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:27.581Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00400",
+   "rank": 143,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:24:40.498Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00727",
+   "rank": 144,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:33:40.954Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00056",
+   "rank": 145,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:33:44.389Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00129",
+   "rank": 146,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:33:49.556Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01010",
+   "rank": 147,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:33:58.175Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00358",
+   "rank": 148,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:34:37.847Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00245",
+   "rank": 149,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:34:43.983Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00901",
+   "rank": 150,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:34:56.720Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00331",
+   "rank": 151,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:35:00.948Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00607",
+   "rank": 152,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:35:05.020Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00398",
+   "rank": 153,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:35:18.804Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00087",
+   "rank": 154,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:35:22.910Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00982",
+   "rank": 155,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:35:25.202Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00841",
+   "rank": 156,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:35:26.239Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00015",
+   "rank": 157,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:16.396Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00645",
+   "rank": 158,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:17.601Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00574",
+   "rank": 159,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:18.944Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00953",
+   "rank": 160,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:23.925Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00109",
+   "rank": 161,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:28.104Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00787",
+   "rank": 162,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:34.373Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00272",
+   "rank": 163,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:49.921Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00584",
+   "rank": 164,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:51.186Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00877",
+   "rank": 165,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:52.173Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00228",
+   "rank": 166,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:53.060Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00542",
+   "rank": 167,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:54.294Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00795",
+   "rank": 168,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:55.221Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00922",
+   "rank": 169,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:56.357Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00010",
+   "rank": 170,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:57.261Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00837",
+   "rank": 171,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:58.061Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00160",
+   "rank": 172,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:58.980Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00227",
+   "rank": 173,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:36:59.813Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00556",
+   "rank": 174,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:37:04.905Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00364",
+   "rank": 175,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:37:11.509Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00814",
+   "rank": 176,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:37:12.527Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00485",
+   "rank": 177,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:37:44.104Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00916",
+   "rank": 178,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:01.821Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00153",
+   "rank": 179,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:06.183Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00405",
+   "rank": 180,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:07.830Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00946",
+   "rank": 181,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:09.122Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00025",
+   "rank": 182,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:11.130Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q01004",
+   "rank": 183,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:15.205Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00847",
+   "rank": 184,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:18.066Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00282",
+   "rank": 185,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:24.569Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00018",
+   "rank": 186,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:29.518Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00872",
+   "rank": 187,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:32.724Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00328",
+   "rank": 188,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:34.464Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00016",
+   "rank": 189,
+   "model_labels": [
+    "body_text"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:44.374Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00834",
+   "rank": 190,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:46.066Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00777",
+   "rank": 191,
+   "model_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell",
+    "chart_figure_label"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:53.570Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00408",
+   "rank": 192,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:54.646Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00064",
+   "rank": 193,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:38:55.726Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00995",
+   "rank": 194,
+   "model_labels": [
+    "body_text",
+    "chart_figure_label"
+   ],
+   "verdict": "wrong",
+   "author_labels": [
+    "body_text"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:04.833Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00808",
+   "rank": 195,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:15.498Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00151",
+   "rank": 196,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:20.251Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00339",
+   "rank": 197,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:21.323Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00555",
+   "rank": 198,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:25.790Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00078",
+   "rank": 199,
+   "model_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "body_text",
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:31.446Z"
+  },
+  {
+   "subset": "realmmrag_finslides",
+   "qid": "realmmrag_finslides_q00314",
+   "rank": 200,
+   "model_labels": [
+    "table_cell"
+   ],
+   "verdict": "correct",
+   "author_labels": [
+    "table_cell"
+   ],
+   "mode": "verify",
+   "blind_labels": null,
+   "overridden_after_reveal": null,
+   "note": "",
+   "ts": "2026-09-30T01:39:39.790Z"
+  }
+ ]
+}

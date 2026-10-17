@@ -1,0 +1,16 @@
+<image>
+You are labelling the evidence type of a question about this infographic.
+
+Question: {{QUESTION}}
+
+Step 1. Find the part of the infographic that answers the question.
+Step 2. Decide which kinds of element on the infographic contain the information needed to answer it. Use one or more of these labels:
+- "text": ordinary printed text outside tables, lists, charts and maps: headings, sentences, captions, or a stand-alone phrase or number.
+- "table/list": a table, or an itemised list (bullets, numbered items, rows of label-value pairs).
+- "figure": a chart or plot that encodes data (bar, pie, donut, line, area, scatter), including the numbers and labels printed on it.
+- "map": a geographic map, including the labels and values placed on it.
+- "visual object": pictures, icons, pictograms, logos or illustrations whose appearance (what they show, how many there are, their colour, size or position) is needed for the answer.
+Give several labels only if the answer needs information from several of these elements.
+
+Reply with one line of JSON and nothing else:
+{"answer": "<short answer as read from the infographic>", "evidence": ["<label>", ...]}

@@ -1,0 +1,121 @@
+{
+  "subset_key": "shiftproject",
+  "hf_repo": "vidore/shiftproject_test",
+  "tier": "redistributable",
+  "registry_expected_license_tag": "mit",
+  "audited_at": "2026-07-02T01:39:04.892107+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "mit"
+  ],
+  "revision_sha": "6e6223b3839a3f4e62d676e70a1b715ee520cc66",
+  "last_modified": "2025-06-20T15:43:22+00:00",
+  "gated": false,
+  "downloads": 1693,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "mit"
+  ],
+  "likes": 1,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "language:fr",
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2407.01449",
+    "region:us",
+    "environment",
+    "document retrieval",
+    "visualqa",
+    "qa"
+  ],
+  "card_yaml": {
+    "language": [
+      "fr"
+    ],
+    "license": "mit",
+    "size_categories": [
+      "n<1K"
+    ],
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "dataset_info": {
+      "features": [
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "answer",
+          "dtype": "string"
+        },
+        {
+          "name": "page",
+          "dtype": "string"
+        },
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 429379568,
+          "num_examples": 1000
+        }
+      ],
+      "download_size": 397960570,
+      "dataset_size": 429379568
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "environment",
+      "document retrieval",
+      "visualqa",
+      "qa"
+    ]
+  },
+  "card_sha256": "f116b06b69cf10cc06c8697984da3f30f08e8c13fe84b037ca177a535f3b833e",
+  "registry_upstream_note": "Shift Project reports via ViDoRe; MIT tag on card",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

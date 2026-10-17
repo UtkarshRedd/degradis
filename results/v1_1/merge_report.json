@@ -1,0 +1,755 @@
+{
+ "schema": "docrobust.merge_report.v1",
+ "created_at": "2026-09-29T20:37:52.142046+00:00",
+ "inputs": [
+  {
+   "label": "existing:<home>\\Downloads\\GenAI Research Project\\docrobust\\results\\v1_1",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\results\\v1_1\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\results\\v1_1\\matrices",
+   "rows": 112,
+   "matrices": 112,
+   "rows_contributed": 112,
+   "rows_collapsed": 0,
+   "matrices_contributed": 112,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-3cc64b3f",
+    "pod-1684a4e7",
+    "pod-dcc26299",
+    "pod-d03ff865"
+   ],
+   "run_names": [
+    "v11a1f-p2",
+    "v11a1h-p1",
+    "v11a1r-p1",
+    "v11a1r-p2"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1p\\_ops\\runs\\v11a1p-p3\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1p\\_ops\\runs\\v11a1p-p3\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1p\\_ops\\runs\\v11a1p-p3\\campaign\\matrices",
+   "rows": 44,
+   "matrices": 44,
+   "rows_contributed": 44,
+   "rows_collapsed": 0,
+   "matrices_contributed": 44,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-462aa82a"
+   ],
+   "run_names": [
+    "v11a1p-p3"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1o\\_ops\\runs\\v11a1o-p4\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1o\\_ops\\runs\\v11a1o-p4\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1o\\_ops\\runs\\v11a1o-p4\\campaign\\matrices",
+   "rows": 44,
+   "matrices": 44,
+   "rows_contributed": 44,
+   "rows_collapsed": 0,
+   "matrices_contributed": 44,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-2a8168d6"
+   ],
+   "run_names": [
+    "v11a1o-p4"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1m\\_ops\\runs\\v11a1m-p5\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1m\\_ops\\runs\\v11a1m-p5\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1m\\_ops\\runs\\v11a1m-p5\\campaign\\matrices",
+   "rows": 44,
+   "matrices": 44,
+   "rows_contributed": 44,
+   "rows_collapsed": 0,
+   "matrices_contributed": 44,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-73344996"
+   ],
+   "run_names": [
+    "v11a1m-p5"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1k\\_ops\\runs\\v11a1k-p6\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1k\\_ops\\runs\\v11a1k-p6\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1k\\_ops\\runs\\v11a1k-p6\\campaign\\matrices",
+   "rows": 44,
+   "matrices": 44,
+   "rows_contributed": 44,
+   "rows_collapsed": 0,
+   "matrices_contributed": 44,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-f18eea3d"
+   ],
+   "run_names": [
+    "v11a1k-p6"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1w\\_ops\\runs\\v11a1w-p7\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1w\\_ops\\runs\\v11a1w-p7\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1w\\_ops\\runs\\v11a1w-p7\\campaign\\matrices",
+   "rows": 21,
+   "matrices": 21,
+   "rows_contributed": 21,
+   "rows_collapsed": 0,
+   "matrices_contributed": 21,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-cdb29ad9"
+   ],
+   "run_names": [
+    "v11a1w-p7"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1x\\_ops\\runs\\v11a1x-p8\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1x\\_ops\\runs\\v11a1x-p8\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1x\\_ops\\runs\\v11a1x-p8\\campaign\\matrices",
+   "rows": 77,
+   "matrices": 77,
+   "rows_contributed": 77,
+   "rows_collapsed": 0,
+   "matrices_contributed": 77,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-1faf02cb"
+   ],
+   "run_names": [
+    "v11a1x-p8"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1z\\_ops\\runs\\v11a1z-p9\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1z\\_ops\\runs\\v11a1z-p9\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1z\\_ops\\runs\\v11a1z-p9\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-364637d3"
+   ],
+   "run_names": [
+    "v11a1z-p9"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p10\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p10\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p10\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-16e4fbc8"
+   ],
+   "run_names": [
+    "v11a1s-p10"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p11\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p11\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p11\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-ae33d221"
+   ],
+   "run_names": [
+    "v11a1s-p11"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1y\\_ops\\runs\\v11a1y-p12\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1y\\_ops\\runs\\v11a1y-p12\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1y\\_ops\\runs\\v11a1y-p12\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-a85d0ef4"
+   ],
+   "run_names": [
+    "v11a1y-p12"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p13\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p13\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1s\\_ops\\runs\\v11a1s-p13\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-d3cebab2"
+   ],
+   "run_names": [
+    "v11a1s-p13"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1i\\_ops\\runs\\v11a1i-p14\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1i\\_ops\\runs\\v11a1i-p14\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1i\\_ops\\runs\\v11a1i-p14\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-e7bb4b78"
+   ],
+   "run_names": [
+    "v11a1i-p14"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1i\\_ops\\runs\\v11a1i-p15\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1i\\_ops\\runs\\v11a1i-p15\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1i\\_ops\\runs\\v11a1i-p15\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-4ef036a8"
+   ],
+   "run_names": [
+    "v11a1i-p15"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p16\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p16\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p16\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-3f9f3f72"
+   ],
+   "run_names": [
+    "v11a1q-p16"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1u\\_ops\\runs\\v11a1u-p17\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1u\\_ops\\runs\\v11a1u-p17\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1u\\_ops\\runs\\v11a1u-p17\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-5fb0ec44"
+   ],
+   "run_names": [
+    "v11a1u-p17"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p18\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p18\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p18\\campaign\\matrices",
+   "rows": 132,
+   "matrices": 132,
+   "rows_contributed": 132,
+   "rows_collapsed": 0,
+   "matrices_contributed": 132,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-756443f0"
+   ],
+   "run_names": [
+    "v11a1q-p18"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p19\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p19\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p19\\campaign\\matrices",
+   "rows": 132,
+   "matrices": 132,
+   "rows_contributed": 132,
+   "rows_collapsed": 0,
+   "matrices_contributed": 132,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-9e8ba265"
+   ],
+   "run_names": [
+    "v11a1q-p19"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p20\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p20\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p20\\campaign\\matrices",
+   "rows": 65,
+   "matrices": 65,
+   "rows_contributed": 65,
+   "rows_collapsed": 0,
+   "matrices_contributed": 65,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-ccaf5291"
+   ],
+   "run_names": [
+    "v11a1q-p20"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p21\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p21\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p21\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-11a0fdc4"
+   ],
+   "run_names": [
+    "v11a1q-p21"
+   ]
+  },
+  {
+   "label": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p22\\campaign",
+   "results_path": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p22\\campaign\\results.jsonl",
+   "matrices_root": "<home>\\Downloads\\GenAI Research Project\\docrobust\\data_cache\\v1_1_campaign_a\\pulled_v11a1q\\_ops\\runs\\v11a1q-p22\\campaign\\matrices",
+   "rows": 88,
+   "matrices": 88,
+   "rows_contributed": 88,
+   "rows_collapsed": 0,
+   "matrices_contributed": 88,
+   "matrices_collapsed": 0,
+   "pod_ids": [
+    "pod-a24a7bf5"
+   ],
+   "run_names": [
+    "v11a1q-p22"
+   ]
+  }
+ ],
+ "rows_in": 1683,
+ "rows_out": 1683,
+ "rows_collapsed_identical": 0,
+ "rows_collapsed_unverified": 0,
+ "matrices_in": 1683,
+ "matrices_out": 1683,
+ "matrices_collapsed": 0,
+ "conflicts": [],
+ "rows_without_matrices": [],
+ "matrices_without_rows": [],
+ "rows_synthesized_from_matrices": [],
+ "anchor_validation": {
+  "resolved_order_matrices": 0,
+  "cells_checked": 0,
+  "failures": [],
+  "unanchored_resolved_cells": []
+ },
+ "coverage": {
+  "expected_cells": 45,
+  "complete_cells": 45,
+  "incomplete_cells": 0,
+  "missing_conditions_total": 0,
+  "cells": [
+   {
+    "row_key": "colmodernvbert",
+    "model_id": "ModernVBERT/colmodernvbert",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colmodernvbert",
+    "model_id": "ModernVBERT/colmodernvbert",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colmodernvbert",
+    "model_id": "ModernVBERT/colmodernvbert",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colpali-v1.3",
+    "model_id": "vidore/colpali-v1.3",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colpali-v1.3",
+    "model_id": "vidore/colpali-v1.3",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colpali-v1.3",
+    "model_id": "vidore/colpali-v1.3",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colqwen2",
+    "model_id": "vidore/colqwen2-v1.0",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colqwen2",
+    "model_id": "vidore/colqwen2-v1.0",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colqwen2",
+    "model_id": "vidore/colqwen2-v1.0",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colqwen2.5",
+    "model_id": "vidore/colqwen2.5-v0.2",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colqwen2.5",
+    "model_id": "vidore/colqwen2.5-v0.2",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "colqwen2.5",
+    "model_id": "vidore/colqwen2.5-v0.2",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "dse",
+    "model_id": "MrLight/dse-qwen2-2b-mrl-v1",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "dse",
+    "model_id": "MrLight/dse-qwen2-2b-mrl-v1",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "dse",
+    "model_id": "MrLight/dse-qwen2-2b-mrl-v1",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "gme",
+    "model_id": "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "gme",
+    "model_id": "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "gme",
+    "model_id": "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "jina-v4-multi",
+    "model_id": "jinaai/jina-embeddings-v4#multi",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "jina-v4-multi",
+    "model_id": "jinaai/jina-embeddings-v4#multi",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "jina-v4-multi",
+    "model_id": "jinaai/jina-embeddings-v4#multi",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "jina-v4-single",
+    "model_id": "jinaai/jina-embeddings-v4#single",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "jina-v4-single",
+    "model_id": "jinaai/jina-embeddings-v4#single",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "jina-v4-single",
+    "model_id": "jinaai/jina-embeddings-v4#single",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "nemotron_colembed_3b_v2",
+    "model_id": "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "subset": "vidore_v3_finance_en",
+    "expected": 25,
+    "present": 25,
+    "missing": []
+   },
+   {
+    "row_key": "nemotron_colembed_3b_v2",
+    "model_id": "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "subset": "realmmrag_finslides",
+    "expected": 25,
+    "present": 25,
+    "missing": []
+   },
+   {
+    "row_key": "nemotron_colembed_3b_v2",
+    "model_id": "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "subset": "template_collapse_v1_1",
+    "expected": 25,
+    "present": 25,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_bm25_surya",
+    "model_id": "ocr/bm25-surya",
+    "subset": "vidore_v3_finance_en",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_bm25_surya",
+    "model_id": "ocr/bm25-surya",
+    "subset": "realmmrag_finslides",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_bm25_surya",
+    "model_id": "ocr/bm25-surya",
+    "subset": "template_collapse_v1_1",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_bm25_tesseract",
+    "model_id": "ocr/bm25-tesseract",
+    "subset": "vidore_v3_finance_en",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_bm25_tesseract",
+    "model_id": "ocr/bm25-tesseract",
+    "subset": "realmmrag_finslides",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_bm25_tesseract",
+    "model_id": "ocr/bm25-tesseract",
+    "subset": "template_collapse_v1_1",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_dense_surya",
+    "model_id": "ocr/bge-m3-surya",
+    "subset": "vidore_v3_finance_en",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_dense_surya",
+    "model_id": "ocr/bge-m3-surya",
+    "subset": "realmmrag_finslides",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ocr_dense_surya",
+    "model_id": "ocr/bge-m3-surya",
+    "subset": "template_collapse_v1_1",
+    "expected": 7,
+    "present": 7,
+    "missing": []
+   },
+   {
+    "row_key": "ops-colqwen3",
+    "model_id": "OpenSearch-AI/Ops-Colqwen3-4B",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "ops-colqwen3",
+    "model_id": "OpenSearch-AI/Ops-Colqwen3-4B",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "ops-colqwen3",
+    "model_id": "OpenSearch-AI/Ops-Colqwen3-4B",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "qwen3_vl_embedding",
+    "model_id": "Qwen/Qwen3-VL-Embedding-2B",
+    "subset": "vidore_v3_finance_en",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "qwen3_vl_embedding",
+    "model_id": "Qwen/Qwen3-VL-Embedding-2B",
+    "subset": "realmmrag_finslides",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "qwen3_vl_embedding",
+    "model_id": "Qwen/Qwen3-VL-Embedding-2B",
+    "subset": "template_collapse_v1_1",
+    "expected": 49,
+    "present": 49,
+    "missing": []
+   },
+   {
+    "row_key": "tomoro_colqwen3_8b",
+    "model_id": "TomoroAI/tomoro-colqwen3-embed-8b",
+    "subset": "vidore_v3_finance_en",
+    "expected": 25,
+    "present": 25,
+    "missing": []
+   },
+   {
+    "row_key": "tomoro_colqwen3_8b",
+    "model_id": "TomoroAI/tomoro-colqwen3-embed-8b",
+    "subset": "realmmrag_finslides",
+    "expected": 25,
+    "present": 25,
+    "missing": []
+   },
+   {
+    "row_key": "tomoro_colqwen3_8b",
+    "model_id": "TomoroAI/tomoro-colqwen3-embed-8b",
+    "subset": "template_collapse_v1_1",
+    "expected": 25,
+    "present": 25,
+    "missing": []
+   }
+  ],
+  "unexpected_model_ids": []
+ }
+}

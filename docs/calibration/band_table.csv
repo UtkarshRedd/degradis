@@ -1,0 +1,5 @@
+severity,n_types,min_dcer,min_type,median_dcer,max_dcer,max_type,max_over_min,iqr_lo,iqr_hi
+s1,13,0.001245,bad_photocopy,0.009637,0.224442,rotation,180.337497,0.007402,0.021184
+s2,13,0.001752,bad_photocopy,0.013031,0.463520,rotation,264.516402,0.009876,0.056425
+s3,13,0.002881,bad_photocopy,0.022630,0.606925,rotation,210.696597,0.018443,0.262831
+s4,13,0.006303,bad_photocopy,0.105644,0.859225,motion_blur,136.321674,0.031462,0.684606

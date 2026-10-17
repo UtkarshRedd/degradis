@@ -1,0 +1,30 @@
+# v11a1i-p3 pre-go checks, 2026-09-27T19:53Z (Secure RTX 5090; each tabfquad smoke cell within 0.01 of v1.0)
+
+== v11a1i-p3 (5090, pod pod-83cb5acc)
+model | condition | v1.0 nDCG@5 | pod nDCG@5 | diff | pod batch
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | clean | 0.9295 | 0.9295 | +0.0000 | 4
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | jpeg_compression:2 | 0.9316 | 0.9316 | +0.0000 | 4
+ModernVBERT/colmodernvbert | clean | 0.7616 | 0.7616 | +0.0000 | 16
+ModernVBERT/colmodernvbert | jpeg_compression:2 | 0.7582 | 0.7582 | +0.0000 | 16
+MrLight/dse-qwen2-2b-mrl-v1 | clean | 0.9300 | 0.9300 | +0.0000 | 16
+MrLight/dse-qwen2-2b-mrl-v1 | jpeg_compression:2 | 0.9370 | 0.9370 | +0.0000 | 16
+OpenSearch-AI/Ops-Colqwen3-4B | clean | 0.9367 | 0.9367 | +0.0000 | 4
+OpenSearch-AI/Ops-Colqwen3-4B | jpeg_compression:2 | 0.9436 | 0.9436 | +0.0000 | 4
+Qwen/Qwen3-VL-Embedding-2B | clean | 0.9373 | 0.9373 | +0.0000 | 4
+Qwen/Qwen3-VL-Embedding-2B | jpeg_compression:2 | 0.9306 | 0.9306 | +0.0000 | 4
+TomoroAI/tomoro-colqwen3-embed-8b | clean | 0.9410 | 0.9405 | -0.0005 | 1
+TomoroAI/tomoro-colqwen3-embed-8b | jpeg_compression:2 | 0.9497 | 0.9470 | -0.0026 | 1
+jinaai/jina-embeddings-v4#multi | clean | 0.9583 | 0.9585 | +0.0002 | 4
+jinaai/jina-embeddings-v4#multi | jpeg_compression:2 | 0.9617 | 0.9608 | -0.0009 | 4
+jinaai/jina-embeddings-v4#single | clean | 0.9494 | 0.9499 | +0.0005 | 4
+jinaai/jina-embeddings-v4#single | jpeg_compression:2 | 0.9505 | 0.9457 | -0.0048 | 4
+nvidia/llama-nemotron-colembed-vl-3b-v2 | clean | 0.9711 | 0.9711 | +0.0000 | 16
+nvidia/llama-nemotron-colembed-vl-3b-v2 | jpeg_compression:2 | 0.9740 | 0.9740 | +0.0000 | 16
+vidore/colpali-v1.3 | clean | 0.8518 | 0.8518 | +0.0000 | 4
+vidore/colpali-v1.3 | jpeg_compression:2 | 0.8549 | 0.8549 | +0.0000 | 4
+vidore/colqwen2-v1.0 | clean | 0.9003 | 0.9003 | +0.0000 | 8
+vidore/colqwen2-v1.0 | jpeg_compression:2 | 0.9065 | 0.9065 | +0.0000 | 8
+vidore/colqwen2.5-v0.2 | clean | 0.8904 | 0.8904 | +0.0000 | 8
+vidore/colqwen2.5-v0.2 | jpeg_compression:2 | 0.8957 | 0.8957 | +0.0000 | 8
+cells: 24; max |diff| = 0.0048; no v1.0 value: none; EQUIVALENCE CHECK: PASS
+OVERALL: PASS

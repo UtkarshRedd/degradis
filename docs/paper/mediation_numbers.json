@@ -1,0 +1,50 @@
+{
+ "_readme": "DocRobust FREEZE mediation numbers - identical to the 'mediation' section of canonical_numbers.json; regenerate with scratchpad/freeze/build_canonical.py",
+ "provenance": {
+  "store_path": "results/merged_v2/results.jsonl",
+  "store_sha256": "a39d03b202004e9f7f66eed75c2e23525cf3143557627aeebb3c9dcad99adea9",
+  "store_rows": 5952,
+  "generated_utc": "2026-07-25T19:15:05.129609+00:00",
+  "calibration_table": "docs/calibration/calibration_table.csv"
+ },
+ "mediation": {
+  "definition": "cells joined to docs/calibration/calibration_table.csv on (corruption, severity); dCER = held-out docTR cer_mean, SSIM = ssim_mean; pooled Pearson over corrupted cells; partials are first-order partial correlations",
+  "visual10": {
+   "n": 4800,
+   "r_R_dCER": -0.573915,
+   "r_R_SSIM": 0.256865,
+   "r_SSIM_dCER": -0.70132,
+   "partial_R_SSIM_given_CER": -0.249475,
+   "partial_R_CER_given_SSIM": -0.57157,
+   "unjoined_cells": 0
+  },
+  "visual12": {
+   "n": 5280,
+   "r_R_dCER": -0.563345,
+   "r_R_SSIM": 0.254326,
+   "r_SSIM_dCER": -0.701919,
+   "partial_R_SSIM_given_CER": -0.239764,
+   "partial_R_CER_given_SSIM": -0.558665,
+   "unjoined_cells": 0,
+   "note": "all corrupted cells of the 12 systems (reduced systems contribute s2/s4 only)"
+  },
+  "incl_ocr_visual10": {
+   "n": 5328,
+   "r_R_dCER": -0.534635,
+   "r_R_SSIM": 0.249043,
+   "r_SSIM_dCER": -0.701704,
+   "partial_R_SSIM_given_CER": -0.209456,
+   "partial_R_CER_given_SSIM": -0.52155,
+   "unjoined_cells": 0
+  },
+  "incl_ocr_visual12": {
+   "n": 5808,
+   "r_R_dCER": -0.524667,
+   "r_R_SSIM": 0.245982,
+   "r_SSIM_dCER": -0.702319,
+   "partial_R_SSIM_given_CER": -0.202145,
+   "partial_R_CER_given_SSIM": -0.510022,
+   "unjoined_cells": 0
+  }
+ }
+}

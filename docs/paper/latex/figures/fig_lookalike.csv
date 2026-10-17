@@ -1,0 +1,72 @@
+system,level,within_family_accuracy
+Nemotron,clean,0.993576
+Nemotron,s2,0.989236
+Nemotron,s4,0.243990
+Tomoro,clean,0.698993
+Tomoro,s2,0.665625
+Tomoro,s4,0.167552
+ColModernVBERT,clean,0.686198
+ColModernVBERT,s1,0.671493
+ColModernVBERT,s2,0.617594
+ColModernVBERT,s3,0.340590
+ColModernVBERT,s4,0.128854
+Ops-Colqwen3-4B,clean,0.685729
+Ops-Colqwen3-4B,s1,0.712500
+Ops-Colqwen3-4B,s2,0.702726
+Ops-Colqwen3-4B,s3,0.574931
+Ops-Colqwen3-4B,s4,0.176736
+jina-v4 multi,clean,0.590677
+jina-v4 multi,s1,0.606597
+jina-v4 multi,s2,0.597986
+jina-v4 multi,s3,0.436354
+jina-v4 multi,s4,0.155451
+ColQwen2.5,clean,0.460000
+ColQwen2.5,s1,0.455007
+ColQwen2.5,s2,0.448733
+ColQwen2.5,s3,0.315069
+ColQwen2.5,s4,0.132778
+ColQwen2,clean,0.399132
+ColQwen2,s1,0.421840
+ColQwen2,s2,0.420712
+ColQwen2,s3,0.321007
+ColQwen2,s4,0.140590
+ColPali,clean,0.289323
+ColPali,s1,0.297142
+ColPali,s2,0.289792
+ColPali,s3,0.235538
+ColPali,s4,0.144722
+DSE,clean,0.124722
+DSE,s1,0.124774
+DSE,s2,0.126076
+DSE,s3,0.126215
+DSE,s4,0.124375
+GME,clean,0.128125
+GME,s1,0.127222
+GME,s2,0.128854
+GME,s3,0.127396
+GME,s4,0.124063
+Qwen3-VL-Emb.,clean,0.145493
+Qwen3-VL-Emb.,s1,0.144323
+Qwen3-VL-Emb.,s2,0.146042
+Qwen3-VL-Emb.,s3,0.142083
+Qwen3-VL-Emb.,s4,0.131233
+jina-v4 single,clean,0.130840
+jina-v4 single,s1,0.135521
+jina-v4 single,s2,0.130903
+jina-v4 single,s3,0.130903
+jina-v4 single,s4,0.124826
+Surya → BM25,clean,0.941875
+Surya → BM25,s1,0.940486
+Surya → BM25,s2,0.939531
+Surya → BM25,s3,0.758437
+Surya → BM25,s4,0.164271
+Tesseract → BM25,clean,0.889219
+Tesseract → BM25,s1,0.693793
+Tesseract → BM25,s2,0.582830
+Tesseract → BM25,s3,0.146979
+Tesseract → BM25,s4,0.123776
+Surya → BGE-M3,clean,0.142361
+Surya → BGE-M3,s1,0.144965
+Surya → BGE-M3,s2,0.143247
+Surya → BGE-M3,s3,0.133333
+Surya → BGE-M3,s4,0.126111

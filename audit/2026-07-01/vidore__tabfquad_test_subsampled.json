@@ -1,0 +1,116 @@
+{
+  "subset_key": "tabfquad",
+  "hf_repo": "vidore/tabfquad_test_subsampled",
+  "tier": "redistributable",
+  "registry_expected_license_tag": "mit",
+  "audited_at": "2026-07-02T01:39:05.725483+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "mit"
+  ],
+  "revision_sha": "16c8e633612fbda7400bfcbbc31d61a7534f580f",
+  "last_modified": "2025-06-20T15:42:42+00:00",
+  "gated": false,
+  "downloads": 2047,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "mit"
+  ],
+  "likes": 0,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "language:fr",
+    "language:en",
+    "license:mit",
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "region:us",
+    "retrieval",
+    "multimodal",
+    "table retrieval",
+    "visual qa",
+    "qa"
+  ],
+  "card_yaml": {
+    "language": [
+      "fr",
+      "en"
+    ],
+    "license": "mit",
+    "size_categories": [
+      "n<1K"
+    ],
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "dataset_info": {
+      "features": [
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "generated_by",
+          "dtype": "string"
+        },
+        {
+          "name": "GPT4 caption",
+          "dtype": "string"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 36916696.161572054,
+          "num_examples": 280
+        }
+      ],
+      "download_size": 23197538,
+      "dataset_size": 36916696.161572054
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "retrieval",
+      "multimodal",
+      "table retrieval",
+      "visual qa",
+      "qa"
+    ]
+  },
+  "card_sha256": "82b9db132611e2394dc094820d893e6813c190848547050188e213cc177a5b92",
+  "registry_upstream_note": "TabFQuAD French tables via ViDoRe; MIT tag on card",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

@@ -1,0 +1,123 @@
+{
+  "subset_key": "syntheticdocqa_healthcare_industry",
+  "hf_repo": "vidore/syntheticDocQA_healthcare_industry_test",
+  "tier": "redistributable",
+  "registry_expected_license_tag": "mit",
+  "audited_at": "2026-07-02T01:39:05.571302+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "mit"
+  ],
+  "revision_sha": "d973f3da3e60c8eaf566efa2f7d2a1515cba40ed",
+  "last_modified": "2025-06-20T15:44:14+00:00",
+  "gated": false,
+  "downloads": 1669,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "mit"
+  ],
+  "likes": 1,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "language:en",
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2407.01449",
+    "region:us",
+    "multimodal",
+    "retrieval",
+    "Document Retrieval",
+    "medical",
+    "healthcare industry"
+  ],
+  "card_yaml": {
+    "language": [
+      "en"
+    ],
+    "license": "mit",
+    "size_categories": [
+      "n<1K"
+    ],
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "dataset_info": {
+      "features": [
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "answer",
+          "dtype": "string"
+        },
+        {
+          "name": "page",
+          "dtype": "string"
+        },
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 357157600,
+          "num_examples": 1000
+        }
+      ],
+      "download_size": 309735309,
+      "dataset_size": 357157600
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "multimodal",
+      "retrieval",
+      "Document Retrieval",
+      "medical",
+      "healthcare industry"
+    ]
+  },
+  "card_sha256": "89e8069e4fcdaa8aa939f544ab53c04347de491320a3d3ffe4e3a36d495ae7ef",
+  "registry_upstream_note": "ILLUIN synthetic pages (ViDoRe); MIT tag on card",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

@@ -1,0 +1,209 @@
+{
+ "definition": "POST-HOC diagnostic (not in the twenty-third note; added after the results showed R > 1",
+ "J_conditions": [
+  "bad_photocopy:2",
+  "shadow_lighting:2"
+ ],
+ "container_ratio": {
+  "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+   "vidore_v3_finance_en": 1.006639,
+   "realmmrag_finslides": 0.953729,
+   "template_collapse_v1_1": 1.039965,
+   "v10_median": 0.997147,
+   "v10_min": 0.976907,
+   "v10_max": 1.024345
+  },
+  "ModernVBERT/colmodernvbert": {
+   "vidore_v3_finance_en": 1.00878,
+   "realmmrag_finslides": 0.988178,
+   "template_collapse_v1_1": 0.959206,
+   "v10_median": 0.997672,
+   "v10_min": 0.987311,
+   "v10_max": 1.012435
+  },
+  "MrLight/dse-qwen2-2b-mrl-v1": {
+   "vidore_v3_finance_en": 1.018393,
+   "realmmrag_finslides": 1.044116,
+   "template_collapse_v1_1": 1.025963,
+   "v10_median": 0.999313,
+   "v10_min": 0.967822,
+   "v10_max": 1.011173
+  },
+  "OpenSearch-AI/Ops-Colqwen3-4B": {
+   "vidore_v3_finance_en": 1.004325,
+   "realmmrag_finslides": 1.008611,
+   "template_collapse_v1_1": 0.982461,
+   "v10_median": 0.999135,
+   "v10_min": 0.989588,
+   "v10_max": 1.005325
+  },
+  "vidore/colpali-v1.3": {
+   "vidore_v3_finance_en": 1.015438,
+   "realmmrag_finslides": 0.983897,
+   "template_collapse_v1_1": 0.959447,
+   "v10_median": 0.997931,
+   "v10_min": 0.981304,
+   "v10_max": 1.001819
+  },
+  "vidore/colqwen2-v1.0": {
+   "vidore_v3_finance_en": 1.085336,
+   "realmmrag_finslides": 1.160437,
+   "template_collapse_v1_1": 1.002505,
+   "v10_median": 1.003397,
+   "v10_min": 0.98611,
+   "v10_max": 1.010643
+  },
+  "vidore/colqwen2.5-v0.2": {
+   "vidore_v3_finance_en": 0.998762,
+   "realmmrag_finslides": 0.978885,
+   "template_collapse_v1_1": 0.95649,
+   "v10_median": 1.0017,
+   "v10_min": 0.992582,
+   "v10_max": 1.007264
+  },
+  "Qwen/Qwen3-VL-Embedding-2B": {
+   "vidore_v3_finance_en": 1.005755,
+   "realmmrag_finslides": 1.033469,
+   "template_collapse_v1_1": 0.975827,
+   "v10_median": 1.004418,
+   "v10_min": 0.994492,
+   "v10_max": 1.048515
+  },
+  "jinaai/jina-embeddings-v4#multi": {
+   "vidore_v3_finance_en": 0.992214,
+   "realmmrag_finslides": 0.993309,
+   "template_collapse_v1_1": 0.967473,
+   "v10_median": 0.998766,
+   "v10_min": 0.993253,
+   "v10_max": 1.010189
+  },
+  "jinaai/jina-embeddings-v4#single": {
+   "vidore_v3_finance_en": 0.983715,
+   "realmmrag_finslides": 0.964867,
+   "template_collapse_v1_1": 0.98978,
+   "v10_median": 1.000719,
+   "v10_min": 0.987385,
+   "v10_max": 1.009738
+  },
+  "nvidia/llama-nemotron-colembed-vl-3b-v2": {
+   "vidore_v3_finance_en": 0.994088,
+   "realmmrag_finslides": 1.000247,
+   "template_collapse_v1_1": 0.998768,
+   "v10_median": 0.999865,
+   "v10_min": 0.994993,
+   "v10_max": 1.010093
+  },
+  "TomoroAI/tomoro-colqwen3-embed-8b": {
+   "vidore_v3_finance_en": 0.999783,
+   "realmmrag_finslides": 0.989562,
+   "template_collapse_v1_1": 0.971695,
+   "v10_median": 1.001714,
+   "v10_min": 0.991986,
+   "v10_max": 1.015242
+  }
+ },
+ "DH1_on_jpeg_path": {
+  "hard_fleet_RJ": 0.09771,
+  "v10_fleet_RJ": 0.553583,
+  "delta": -0.455873,
+  "p_signflip_exact": 0.001953,
+  "n_negative": 10
+ },
+ "s4_drop_pct_on_jpeg_path": {
+  "bad_photocopy": 0.498511,
+  "brightness": 1.252763,
+  "contrast": 6.187984,
+  "defocus_blur": 90.229,
+  "ink_bleed": 52.182741,
+  "jpeg_compression": -1.118592,
+  "motion_blur": 64.406711,
+  "perspective": 5.023472,
+  "pixelate": 28.044811,
+  "resolution_loss": 22.37979,
+  "rotation": 8.493567,
+  "shadow_lighting": 0.709178
+ },
+ "s4_drop_pct_v10_on_jpeg_path": {
+  "bad_photocopy": 0.127239,
+  "brightness": 1.775128,
+  "contrast": 2.078304,
+  "defocus_blur": 44.641668,
+  "ink_bleed": 12.035188,
+  "jpeg_compression": 0.462941,
+  "motion_blur": 20.091052,
+  "perspective": 1.863862,
+  "pixelate": 3.536564,
+  "resolution_loss": 2.191042,
+  "rotation": 3.173491,
+  "shadow_lighting": 0.176934
+ },
+ "league_flat_RJ": {
+  "hard": {
+   "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": 0.949883,
+   "ModernVBERT/colmodernvbert": 0.876405,
+   "MrLight/dse-qwen2-2b-mrl-v1": 0.942892,
+   "OpenSearch-AI/Ops-Colqwen3-4B": 0.929899,
+   "vidore/colpali-v1.3": 0.886757,
+   "vidore/colqwen2-v1.0": 0.942933,
+   "vidore/colqwen2.5-v0.2": 0.909142,
+   "Qwen/Qwen3-VL-Embedding-2B": 0.905557,
+   "jinaai/jina-embeddings-v4#multi": 0.912726,
+   "jinaai/jina-embeddings-v4#single": 0.929705
+  },
+  "v10": {
+   "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": 0.979207,
+   "ModernVBERT/colmodernvbert": 0.945999,
+   "MrLight/dse-qwen2-2b-mrl-v1": 0.986464,
+   "OpenSearch-AI/Ops-Colqwen3-4B": 0.984549,
+   "vidore/colpali-v1.3": 0.962939,
+   "vidore/colqwen2-v1.0": 0.981031,
+   "vidore/colqwen2.5-v0.2": 0.973197,
+   "Qwen/Qwen3-VL-Embedding-2B": 0.973943,
+   "jinaai/jina-embeddings-v4#multi": 0.977372,
+   "jinaai/jina-embeddings-v4#single": 0.977158
+  },
+  "rho": 0.866667,
+  "hard_rank": [
+   "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+   "vidore/colqwen2-v1.0",
+   "MrLight/dse-qwen2-2b-mrl-v1",
+   "OpenSearch-AI/Ops-Colqwen3-4B",
+   "jinaai/jina-embeddings-v4#single",
+   "jinaai/jina-embeddings-v4#multi",
+   "vidore/colqwen2.5-v0.2",
+   "Qwen/Qwen3-VL-Embedding-2B",
+   "vidore/colpali-v1.3",
+   "ModernVBERT/colmodernvbert"
+  ],
+  "v10_rank": [
+   "MrLight/dse-qwen2-2b-mrl-v1",
+   "OpenSearch-AI/Ops-Colqwen3-4B",
+   "vidore/colqwen2-v1.0",
+   "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+   "jinaai/jina-embeddings-v4#multi",
+   "jinaai/jina-embeddings-v4#single",
+   "Qwen/Qwen3-VL-Embedding-2B",
+   "vidore/colqwen2.5-v0.2",
+   "vidore/colpali-v1.3",
+   "ModernVBERT/colmodernvbert"
+  ]
+ },
+ "H1_on_jpeg_path": {
+  "colqwen2_minus_dse": {
+   "hard_pts": 0.004126,
+   "v10_pts": -0.543324
+  },
+  "colqwen2_minus_gme": {
+   "hard_pts": -0.695031,
+   "v10_pts": 0.182326
+  },
+  "jina_multi_minus_single": {
+   "hard_pts": -1.697841,
+   "v10_pts": 0.021361
+  }
+ },
+ "fleet_s1_R_hard": {
+  "on_clean": 1.016127,
+  "on_jpeg_path": 1.004547
+ }
+}

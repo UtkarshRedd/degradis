@@ -1,0 +1,84 @@
+{
+ "conditions": [
+  "clean",
+  "defocus_blur:3",
+  "defocus_blur:4"
+ ],
+ "tolerance": 1e-06,
+ "subsets": {
+  "arxivqa": {
+   "n_cells": 38,
+   "n_queries": 500,
+   "n_docs": 500,
+   "max_abs_dev": 0.0,
+   "n_systems": 14
+  },
+  "docvqa": {
+   "n_cells": 38,
+   "n_queries": 500,
+   "n_docs": 500,
+   "max_abs_dev": 0.0,
+   "n_systems": 14
+  },
+  "infovqa": {
+   "n_cells": 34,
+   "n_queries": 500,
+   "n_docs": 500,
+   "max_abs_dev": 0.0,
+   "n_systems": 12
+  },
+  "shiftproject": {
+   "n_cells": 37,
+   "n_queries": 100,
+   "n_docs": 1000,
+   "max_abs_dev": 0.0,
+   "n_systems": 13
+  },
+  "syntheticdocqa_artificial_intelligence": {
+   "n_cells": 41,
+   "n_queries": 100,
+   "n_docs": 968,
+   "max_abs_dev": 0.0,
+   "n_systems": 15
+  },
+  "syntheticdocqa_energy": {
+   "n_cells": 37,
+   "n_queries": 100,
+   "n_docs": 977,
+   "max_abs_dev": 0.0,
+   "n_systems": 13
+  },
+  "syntheticdocqa_government_reports": {
+   "n_cells": 38,
+   "n_queries": 100,
+   "n_docs": 972,
+   "max_abs_dev": 0.0,
+   "n_systems": 14
+  },
+  "syntheticdocqa_healthcare_industry": {
+   "n_cells": 38,
+   "n_queries": 100,
+   "n_docs": 965,
+   "max_abs_dev": 0.0,
+   "n_systems": 14
+  },
+  "tabfquad": {
+   "n_cells": 39,
+   "n_queries": 280,
+   "n_docs": 70,
+   "max_abs_dev": 0.0,
+   "n_systems": 15
+  },
+  "tatdqa": {
+   "n_cells": 41,
+   "n_queries": 1663,
+   "n_docs": 277,
+   "max_abs_dev": 0.0,
+   "n_systems": 15
+  }
+ },
+ "max_abs_dev": 0.0,
+ "pass": true,
+ "n_cells": 381,
+ "seconds": 49.4
+}

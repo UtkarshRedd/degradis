@@ -1,0 +1,11 @@
+{
+ "schema": "degradis.generated_corpus.v1",
+ "subset": "template_collapse_v1_1",
+ "path_in_repo": "_ops/corpora/template_collapse_v1_1.b9d2966ed18f.tar",
+ "sha256": "b9d2966ed18ff2c127f80430cfc2cfaf167351871ae3004d0c164d542464cb1e",
+ "bytes": 362086400,
+ "members": 1607,
+ "pages": 1600,
+ "pixel_manifest_sha256": "031db6deea418befe3d96660acbe26da9fda27753cd54050c76d210d9e390f08",
+ "local_tar": "data_cache/v1_1_campaign_a/generated/template_collapse_v1_1.b9d2966ed18f.tar"
+}

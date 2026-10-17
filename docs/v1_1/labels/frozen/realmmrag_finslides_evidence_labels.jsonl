@@ -1,0 +1,1052 @@
+{"qid": "realmmrag_finslides_q00000", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00001", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00002", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00003", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00004", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00005", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00006", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00007", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00008", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00009", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00010", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00011", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00012", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00013", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00014", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00015", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00016", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00017", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00018", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00019", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00020", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00021", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00022", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00023", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00024", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00025", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00026", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00027", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00028", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00029", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00030", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00031", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00032", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00033", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00034", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00035", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00036", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00037", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00038", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00039", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00040", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00041", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00042", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00043", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00044", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00045", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00046", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00047", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00048", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00049", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00050", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00051", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00052", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00053", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00054", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00055", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00056", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00057", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00058", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00059", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00060", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00061", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00062", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00063", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00064", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00065", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00066", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00067", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00068", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00069", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00070", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00071", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00072", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00073", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00074", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00075", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00076", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00077", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00078", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00079", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00080", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00081", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00082", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00083", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00084", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00085", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00086", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00087", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00088", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00089", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00090", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00091", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00092", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00093", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00094", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00095", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00096", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00097", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00098", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00099", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00100", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00101", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00102", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00103", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00104", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00105", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00106", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00107", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00108", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00109", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00110", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00111", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00112", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00113", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00114", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00115", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00116", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00117", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00118", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00119", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00120", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00121", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00122", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00123", "labels": ["table_cell", "visual_only"], "primary": "visual_only", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00124", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00125", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00126", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00127", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00128", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00129", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00130", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00131", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00132", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00133", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00134", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00135", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00136", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00137", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00138", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00139", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00140", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00141", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00142", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00143", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00144", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00145", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00146", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00147", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00148", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00149", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00150", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00151", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00152", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00153", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00154", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00155", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00156", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00157", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00158", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00159", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00160", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00161", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00162", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00163", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00164", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00165", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00166", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00167", "labels": ["chart_figure_label", "visual_only"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00168", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00169", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00170", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00171", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00172", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00173", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00174", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "lenient"}
+{"qid": "realmmrag_finslides_q00175", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00176", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00177", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00178", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00179", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00180", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00181", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00182", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00183", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00184", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00185", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00186", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00187", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00188", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00189", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00190", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00191", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00192", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00193", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00194", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00195", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00196", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00197", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00198", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00199", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00200", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00201", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00202", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00203", "labels": ["body_text", "visual_only"], "primary": "visual_only", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00204", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00205", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00206", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00207", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00208", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00209", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00210", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00211", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00212", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00213", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00214", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00215", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00216", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00217", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00218", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00219", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00220", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00221", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00222", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00223", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00224", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00225", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00226", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00227", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00228", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00229", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00230", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00231", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00232", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00233", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00234", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00235", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00236", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00237", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00238", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00239", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00240", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00241", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00242", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00243", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00244", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00245", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00246", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00247", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00248", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00249", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00250", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00251", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00252", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00253", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00254", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00255", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00256", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00257", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00258", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00259", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00260", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00261", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00262", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00263", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00264", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00265", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00266", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00267", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00268", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00269", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00270", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00271", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00272", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00273", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00274", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00275", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00276", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00277", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00278", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00279", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00280", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00281", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00282", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00283", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00284", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00285", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00286", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00287", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00288", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00289", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00290", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00291", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00292", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00293", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00294", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00295", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00296", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00297", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00298", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00299", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00300", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00301", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00302", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00303", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00304", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00305", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00306", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00307", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00308", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00309", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00310", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00311", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00312", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00313", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00314", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00315", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00316", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00317", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00318", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00319", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00320", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00321", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00322", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00323", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00324", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00325", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00326", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00327", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00328", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00329", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00330", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00331", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00332", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00333", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00334", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00335", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00336", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00337", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00338", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00339", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00340", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00341", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00342", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00343", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00344", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00345", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00346", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00347", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00348", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00349", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00350", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00351", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00352", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00353", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00354", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00355", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00356", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00357", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00358", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00359", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00360", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00361", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00362", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00363", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00364", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00365", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00366", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00367", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00368", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00369", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "lenient"}
+{"qid": "realmmrag_finslides_q00370", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00371", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00372", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00373", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00374", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00375", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00376", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00377", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00378", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00379", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00380", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00381", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00382", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00383", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00384", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00385", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00386", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00387", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00388", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00389", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00390", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00391", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00392", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00393", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00394", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00395", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00396", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00397", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00398", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00399", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00400", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00401", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00402", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00403", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00404", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00405", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00406", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00407", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00408", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00409", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00410", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00411", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00412", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00413", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00414", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00415", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00416", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00417", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00418", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00419", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00420", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00421", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00422", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00423", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00424", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00425", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00426", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00427", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00428", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00429", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "lenient"}
+{"qid": "realmmrag_finslides_q00430", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00431", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00432", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00433", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00434", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00435", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00436", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00437", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00438", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00439", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00440", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00441", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00442", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00443", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00444", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00445", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00446", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00447", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00448", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00449", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00450", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00451", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00452", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00453", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00454", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00455", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00456", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00457", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00458", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00459", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00460", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00461", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00462", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00463", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00464", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00465", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00466", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00467", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00468", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00469", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00470", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00471", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00472", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00473", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00474", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00475", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00476", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00477", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00478", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00479", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00480", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00481", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00482", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00483", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00484", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00485", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00486", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00487", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00488", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00489", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00490", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00491", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00492", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00493", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00494", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00495", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00496", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00497", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00498", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00499", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00500", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00501", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00502", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00503", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00504", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00505", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00506", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00507", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00508", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00509", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00510", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00511", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00512", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00513", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00514", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00515", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00516", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00517", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00518", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00519", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00520", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00521", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00522", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00523", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00524", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00525", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00526", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00527", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00528", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00529", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00530", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00531", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00532", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00533", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00534", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00535", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00536", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00537", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00538", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00539", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00540", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00541", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00542", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00543", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00544", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00545", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00546", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00547", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00548", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00549", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00550", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00551", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00552", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00553", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00554", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00555", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00556", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00557", "labels": ["table_cell", "visual_only"], "primary": "visual_only", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00558", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00559", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00560", "labels": ["table_cell", "visual_only"], "primary": "visual_only", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00561", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00562", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00563", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00564", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00565", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00566", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00567", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00568", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00569", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00570", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00571", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00572", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00573", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00574", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00575", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00576", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00577", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00578", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00579", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00580", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00581", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00582", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00583", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00584", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00585", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00586", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00587", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00588", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00589", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00590", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00591", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00592", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00593", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00594", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00595", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00596", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00597", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00598", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00599", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00600", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00601", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00602", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00603", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00604", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00605", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00606", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00607", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00608", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00609", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00610", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00611", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00612", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00613", "labels": ["table_cell", "visual_only"], "primary": "visual_only", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00614", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00615", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00616", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00617", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00618", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00619", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00620", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00621", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "lenient"}
+{"qid": "realmmrag_finslides_q00622", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00623", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00624", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00625", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00626", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00627", "labels": ["chart_figure_label", "visual_only"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00628", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00629", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00630", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00631", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00632", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00633", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00634", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00635", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00636", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00637", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00638", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00639", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00640", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00641", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00642", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00643", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00644", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00645", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00646", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00647", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00648", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00649", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00650", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00651", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00652", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00653", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00654", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00655", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00656", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00657", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00658", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00659", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00660", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00661", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00662", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00663", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00664", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00665", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00666", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00667", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00668", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00669", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00670", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00671", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00672", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00673", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00674", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00675", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00676", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00677", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00678", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00679", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00680", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00681", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00682", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00683", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00684", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00685", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00686", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00687", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00688", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00689", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00690", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00691", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00692", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00693", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00694", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00695", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00696", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00697", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00698", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00699", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00700", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00701", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00702", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00703", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00704", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00705", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00706", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00707", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00708", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00709", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00710", "labels": ["body_text", "visual_only"], "primary": "visual_only", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00711", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00712", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00713", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00714", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00715", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00716", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00717", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00718", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00719", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00720", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00721", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00722", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00723", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00724", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00725", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00726", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00727", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00728", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00729", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00730", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00731", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00732", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00733", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00734", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00735", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00736", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00737", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00738", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00739", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00740", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00741", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00742", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00743", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00744", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00745", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00746", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00747", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00748", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00749", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00750", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00751", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00752", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00753", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00754", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00755", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00756", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00757", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00758", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00759", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00760", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00761", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00762", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00763", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00764", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00765", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00766", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "lenient"}
+{"qid": "realmmrag_finslides_q00767", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00768", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00769", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00770", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00771", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00772", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00773", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00774", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00775", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00776", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00777", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00778", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00779", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00780", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00781", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00782", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00783", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00784", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00785", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00786", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00787", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00788", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00789", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00790", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00791", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00792", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00793", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00794", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00795", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00796", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00797", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00798", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00799", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00800", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00801", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00802", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00803", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00804", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00805", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00806", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00807", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00808", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00809", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00810", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00811", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00812", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00813", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00814", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00815", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00816", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00817", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00818", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00819", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00820", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00821", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00822", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00823", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00824", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00825", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00826", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00827", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00828", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00829", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00830", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00831", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00832", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00833", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00834", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00835", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00836", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00837", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00838", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00839", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00840", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00841", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00842", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00843", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00844", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00845", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00846", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00847", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00848", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00849", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00850", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00851", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00852", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00853", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00854", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00855", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00856", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00857", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00858", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00859", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00860", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00861", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00862", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00863", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00864", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00865", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00866", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00867", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00868", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00869", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00870", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00871", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00872", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00873", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00874", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00875", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00876", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00877", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00878", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00879", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00880", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00881", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00882", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00883", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00884", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00885", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00886", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00887", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00888", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00889", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00890", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00891", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00892", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00893", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00894", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00895", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00896", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00897", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00898", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00899", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00900", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00901", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00902", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00903", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00904", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00905", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00906", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00907", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00908", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00909", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00910", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00911", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00912", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00913", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00914", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00915", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00916", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00917", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00918", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00919", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00920", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00921", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00922", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00923", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00924", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00925", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00926", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00927", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00928", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00929", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00930", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00931", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00932", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00933", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00934", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00935", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00936", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00937", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00938", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "lenient"}
+{"qid": "realmmrag_finslides_q00939", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00940", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00941", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00942", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00943", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00944", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00945", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00946", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00947", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00948", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00949", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00950", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00951", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00952", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00953", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00954", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00955", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00956", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00957", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00958", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00959", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00960", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00961", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00962", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00963", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00964", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00965", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00966", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00967", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00968", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00969", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00970", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00971", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00972", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00973", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00974", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00975", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00976", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00977", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00978", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00979", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00980", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00981", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00982", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00983", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00984", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00985", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00986", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00987", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00988", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00989", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00990", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00991", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00992", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00993", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00994", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00995", "labels": ["body_text", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00996", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00997", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00998", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q00999", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01000", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01001", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01002", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01003", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01004", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01005", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01006", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01007", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01008", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01009", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01010", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01011", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01012", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01013", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01014", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01015", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01016", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01017", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01018", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01019", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01020", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01021", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01022", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01023", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01024", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01025", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01026", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01027", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01028", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01029", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01030", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01031", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01032", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01033", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01034", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01035", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01036", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01037", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01038", "labels": ["table_cell", "chart_figure_label"], "primary": "chart_figure_label", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01039", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01040", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01041", "labels": ["body_text"], "primary": "body_text", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01042", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01043", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01044", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01045", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01046", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01047", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01048", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01049", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01050", "labels": ["body_text", "table_cell"], "primary": "table_cell", "parse_mode": "json"}
+{"qid": "realmmrag_finslides_q01051", "labels": ["table_cell"], "primary": "table_cell", "parse_mode": "json"}

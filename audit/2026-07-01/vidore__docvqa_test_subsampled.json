@@ -1,0 +1,129 @@
+{
+  "subset_key": "docvqa",
+  "hf_repo": "vidore/docvqa_test_subsampled",
+  "tier": "loader_only",
+  "registry_expected_license_tag": "mit",
+  "audited_at": "2026-07-02T01:39:04.533923+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "mit"
+  ],
+  "revision_sha": "49bf8f13e13c41dd8cdb0cae5314e31c1da1e0d6",
+  "last_modified": "2025-06-20T15:49:00+00:00",
+  "gated": false,
+  "downloads": 3022,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "mit"
+  ],
+  "likes": 5,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "language:en",
+    "license:mit",
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2007.00398",
+    "region:us",
+    "multimodal",
+    "retrieval",
+    "documents",
+    "QA"
+  ],
+  "card_yaml": {
+    "language": [
+      "en"
+    ],
+    "license": "mit",
+    "size_categories": [
+      "n<1K"
+    ],
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "dataset_info": {
+      "features": [
+        {
+          "name": "questionId",
+          "dtype": "string"
+        },
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "question_types",
+          "dtype": "null"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "docId",
+          "dtype": "int64"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "page",
+          "dtype": "string"
+        },
+        {
+          "name": "answer",
+          "dtype": "null"
+        },
+        {
+          "name": "data_split",
+          "dtype": "string"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 292646894,
+          "num_examples": 500
+        }
+      ],
+      "download_size": 292321841,
+      "dataset_size": 292646894
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "multimodal",
+      "retrieval",
+      "documents",
+      "QA"
+    ]
+  },
+  "card_sha256": "608422496797712fb2c66debfc148dd6221c7522db1dc90e88285aef1986b4e1",
+  "registry_upstream_note": "Tag covers ILLUIN compilation; page images under UCSF Industry Documents Library terms",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

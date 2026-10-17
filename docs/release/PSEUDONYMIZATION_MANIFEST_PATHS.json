@@ -1,0 +1,161 @@
+{
+  "schema": "degradis.pseudonymization_manifest.v1",
+  "rule": {
+    "paths": "user-profile prefixes of absolute paths become '<home>' (C:\\\\Users\\\\<name>, C:/Users/<name>, /c/Users/<name>); session folder names C--Users-<name>- become C--Users-<user>-",
+    "everything_else": "byte-identical"
+  },
+  "script_sha256": "9e1e71913ffbf759af4c33d1f392e709b6386bf22ad10bff33a967c2db55ac79",
+  "files": {
+    "docs/v1_1/labels/build_review_page.py": {
+      "private_sha256": "d710e00a46b47068094a745128c038addbefa4ec8956600118d4dd63d17a94d4",
+      "public_sha256": "23d0e461fbb4e0942b043da2e4199a44844eb71529020a78ebcb15b808a565fb",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/labels/draw_review_sample.py": {
+      "private_sha256": "1e5a15f70143b94acb6a8be47ce21d4f2bf415ef01ccd02e91db31a6d4275063",
+      "public_sha256": "5d5ad850f258e1721600873307f787cd6b77eb7b2b36471c843fdae33c180148",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/labels/freeze_labels.py": {
+      "private_sha256": "e694fe8641adc92806bac1d96ed1203fc1448ae67421e7ad556d7032b6340b5f",
+      "public_sha256": "e7884e03af7212672920ea0e1e510f53f3629dd0330b6372de7a7826106427a3",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/labels/label_evidence.py": {
+      "private_sha256": "c9d65779dfbeae360a24dcda5db6ef77e70714aece63b525fc3375ca7aecff74",
+      "public_sha256": "165f1bc6403e09fa023988b495d9a1165f82a585c47fe055235201995eb8cee8",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_doclevel/common.py": {
+      "private_sha256": "28f15d91f84891df2dd5acf00cafeae1b72d165ce1da8404206d1cbbef286ab9",
+      "public_sha256": "af145f9be05e13b9427d0582c8cc4a90828afcfe05859315190081e3b977fc76",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 3
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_doclevel/doc_structure.json": {
+      "private_sha256": "0b781572655ac2ea806618a76f20015893d668e154e5b8214eafaf4fbdf60c31",
+      "public_sha256": "00a3c3fd6ab5a1d927bc4827029b0f393e4f448dd1420e04fb3307204aef4d2f",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 2
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_doclevel/doclevel_results.json": {
+      "private_sha256": "f1719b5c099b3bf1c36542c459c69fc838e409a4beefe83e77631dabf0deb685",
+      "public_sha256": "9bda32e4654cee14d45af54772d27355c364373bb5ea0df0b84e621d668714e9",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 2
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_fusion/common_fusion.py": {
+      "private_sha256": "3511b5aa4f36b8a25b930d04575f38b1ae4ec225f680f86c02b9c724c0afb03f",
+      "public_sha256": "2b1c39a6d13b9747a10d250dcd52282548662ece606a9afe3f5da15938dd0104",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 3
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_fusion/peek_matrices.py": {
+      "private_sha256": "b79d0088d6d08213acefb5eb8b0af23fa2cd62f43d482a023baef4d6761cf82e",
+      "public_sha256": "c46ebba3d218fa07003e2bcca61750c4332a66b1ec4c08d7a70c2b8ef5a44f7c",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_glyph/common_glyph.py": {
+      "private_sha256": "73550178e748233380cf765fd84f5ab4040e77dc4c07c3e7951a5de020fa96ed",
+      "public_sha256": "f3c2de448aafe8753e336b86f4fd0b0fcf0fb06e1f60c36d49abd07183c37671",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_tatdqa_strata/aggregate_strata.py": {
+      "private_sha256": "cf1bbd69ccc9d4ac5eeacec4f11b8ad0fb2f1d54d1269ace2f666245ee72ec07",
+      "public_sha256": "82c1117df0b353a93b38c9183003e00a9ce75b3136f44d6e7d7997437c974653",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_tatdqa_strata/build_strata.py": {
+      "private_sha256": "c13198548234dd8b2c1a5b2a6668fce378a487cb437d14db9ccbb02cedb51c8f",
+      "public_sha256": "9d199b38626f5a746fcedde6460cef7e766a14e4e2a3e36e08156bc6bc406825",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws0_tatdqa_strata/compute_per_query.py": {
+      "private_sha256": "93fa2639133020b35c567a27787c5931e6707c6c01ca4d999d36bc23270769b7",
+      "public_sha256": "01cd3201d2b1e425056d329fd0e1d4540ebd6840ba226bcfc299eac4c9236691",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws_d/calibration/run_d_calibration.py": {
+      "private_sha256": "a6457921587ac60a40cbc16bd33f8a881f49412c3cb0e38d2af17fd730a1db62",
+      "public_sha256": "7faf498bae4f86bf84388bc55da301c291488e9fc24166fd942fd7588538be7a",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    },
+    "docs/v1_1/ws_d/calibration/select_panel.py": {
+      "private_sha256": "58311d7b00ab82af781029249a0d391a1458f1ce328c06eb91545a14f82efc90",
+      "public_sha256": "506aa9bff6789179d6460809db0d2f738672e94c49fa7a687e2249be1607d570",
+      "records": null,
+      "replacements": {
+        "identifier_tokens": 0,
+        "path_prefixes": 1
+      },
+      "verification": "ok"
+    }
+  },
+  "verified": true
+}

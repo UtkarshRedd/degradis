@@ -1,0 +1,142 @@
+# Degradis / docrobust -- requirements-default.lock
+#
+# Exact transitive closure of the `default` retrieval environment, generated 2026-09-07
+# by `pip freeze` from a fresh venv built step-by-step from the POD RECIPE
+# (scripts/matrix_pod.sh step 2 + 3a, scripts/pod_bootstrap.sh hub extras,
+# pyproject.toml). Full derivation, verification record and the run->environment
+# table: docs/ENVIRONMENTS.md.
+#
+# INSTALL (exact set, no resolver -- the pods also used --no-deps for the two
+# packages whose declared bounds conflict with the validated pins):
+#     python -m venv .venv-default
+#     .venv-default/bin/python -m pip install --upgrade pip
+#     .venv-default/bin/python -m pip install --no-deps -r requirements-default.lock
+#     .venv-default/bin/python -m pip install --no-deps -e .
+# `pip check` afterwards reports only the known, deliberate deviations listed in
+# docs/ENVIRONMENTS.md (section "pip check").
+#
+# TORCH BUILD: this file pins the CPU wheels (torch==2.12.1+cpu, torchvision==0.27.1+cpu)
+# so the lock resolves on any machine. The pods ran the SAME versions as CUDA
+# builds -- 2.12.1+cu126 / 0.27.1+cu126 on RTX 4090 hosts and 2.12.1+cu130 /
+# 0.27.1+cu130 on RTX 5090 (Blackwell) hosts, exactly as stamped on every result
+# row. For a GPU install replace the two torch lines with
+#     torch==2.12.1+cu126   torchvision==0.27.1+cu126   (index .../whl/cu126)  or
+#     torch==2.12.1+cu130   torchvision==0.27.1+cu130   (index .../whl/cu130)
+# and change the index URL below accordingly; on Linux the CUDA wheels also pull
+# the nvidia-*-cu12/cu13 runtime wheels and triton, which are platform-conditional
+# and therefore NOT listed here. torchaudio is deliberately ABSENT (fleet contract).
+#
+# RESOLUTION PLATFORM: CPython 3.12.3 / Windows 11 (the only interpreter on the
+# build machine); the pods ran CPython 3.11.11 (runpod/pytorch:2.8.0-py3.11 image).
+# Top-level pins are identical on both; see docs/ENVIRONMENTS.md for the two
+# version consequences of the interpreter difference (scipy; Linux-only CUDA runtime wheels).
+#
+# ROLE: the transformers-5 stack -- 12 of the 15 result rows (ColPali v1.3, ColQwen2,
+# ColQwen2.5, ColModernVBERT, Ops-Colqwen3-4B, Qwen3-VL-Embedding-2B, DSE, GME,
+# Nemotron ColEmbed 3B v2, OCR-BM25 Tesseract, and the cache-only scoring of the two
+# Surya OCR rows). colpali-engine 0.3.17 declares torch<2.12.0 and is installed
+# --no-deps by the recipe (pyproject [retrieval] contract); the base-weight
+# key-mapping repair it needs lives in docrobust.retrieval.colpali_family
+# (base_key_mapping_fix + assert_base_norm_loaded). Surya EXTRACTION is NOT in this
+# environment (surya-ocr pins pillow<11 / opencv 4.11 -- isolated venv, see docs).
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+accelerate==1.14.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.1
+aiosignal==1.4.0
+annotated-doc==0.0.4
+anyio==4.14.1
+attrs==26.1.0
+augraphy==8.2.6
+bm25s==0.3.9
+certifi==2026.6.17
+charset-normalizer==3.4.7
+click==8.4.2
+colorama==0.4.6
+colpali_engine==0.3.17
+contourpy==1.3.3
+cycler==0.12.1
+datasets==5.0.0
+dill==0.4.1
+filelock==3.29.4
+fonttools==4.63.0
+frozenlist==1.8.0
+fsspec==2026.4.0
+h11==0.16.0
+hf-xet==1.5.1
+hf_transfer==0.1.9
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==1.21.0
+idna==3.18
+ImageIO==2.37.3
+Jinja2==3.1.6
+jiwer==4.0.0
+joblib==1.5.3
+kiwisolver==1.5.0
+lazy-loader==0.5
+llvmlite==0.47.0
+markdown-it-py==4.2.0
+MarkupSafe==3.0.3
+matplotlib==3.11.0
+mdurl==0.1.2
+mpmath==1.3.0
+multidict==6.7.1
+multiprocess==0.70.19
+narwhals==2.23.0
+networkx==3.6.1
+numba==0.65.1
+numpy==2.4.6
+opencv-python-headless==4.13.0.92
+packaging==26.2
+pandas==3.0.3
+peft==0.19.1
+pillow==12.3.0
+propcache==0.5.2
+psutil==7.2.2
+pyarrow==24.0.0
+Pygments==2.20.0
+pyparsing==3.3.2
+pytesseract==0.3.13
+python-dateutil==2.9.0.post0
+pytrec_eval-terrier==0.5.10
+PyYAML==6.0.3
+RapidFuzz==3.14.5
+regex==2026.6.28
+requests==2.34.2
+rich==15.0.0
+safetensors==0.8.0
+scikit-image==0.26.0
+scikit-learn==1.9.0
+scipy==1.18.0
+sentence-transformers==5.6.0
+setuptools==70.2.0
+shellingham==1.5.4
+six==1.17.0
+sympy==1.14.0
+threadpoolctl==3.6.0
+tifffile==2026.6.1
+tokenizers==0.22.2
+torch==2.12.1+cpu
+torchvision==0.27.1+cpu
+tqdm==4.68.3
+transformers==5.12.1
+typer==0.25.1
+typing_extensions==4.15.0
+tzdata==2026.2
+urllib3==2.7.0
+xxhash==3.8.0
+yarl==1.24.2
+
+# --- TEST DEPENDENCIES (appended 2026-09-12; NOT part of the pod recipe above) ---
+# Needed only for `python -m pytest` after the --no-deps install; produced no result
+# row. Versions = the ones the clean-checkout verification of 2026-09-06 installed
+# by hand (pyproject `dev` extra = pytest==9.1.1). pytest's other requirements on
+# this platform -- packaging, colorama (win32) -- are recipe pins above.
+# Release gate: python -m pytest -q -m "not slow"   (docs/ENVIRONMENTS.md section 1)
+# (Pygments is a recipe pin above in this file.)
+iniconfig==2.3.0
+pluggy==1.6.0
+pytest==9.1.1

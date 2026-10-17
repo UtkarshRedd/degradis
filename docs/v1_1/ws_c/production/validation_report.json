@@ -1,0 +1,431 @@
+{
+ "set": "<main checkout>/data_cache/corpora/template_collapse_v1_1/source",
+ "validator": "docs/v1_1/ws_c/validate.py",
+ "config": {
+  "generator_version": "ws_c_gen-1.0.0",
+  "master_seed": 20260926,
+  "n_families": 200,
+  "siblings_per_family": 8,
+  "font_pool": "portable",
+  "production": true
+ },
+ "A_uniqueness": {
+  "queries": 4800,
+  "violations": 0,
+  "violations_by_stratum": {},
+  "examples": [],
+  "primary_variant_corpus_unique_violations": 0,
+  "primary_variant_corpus_unique_examples": [],
+  "corpus_wide_value_collisions": 1604,
+  "corpus_collisions_by_stratum_type": {
+   "body:money": 62,
+   "figure:int": 213,
+   "table:money": 69,
+   "table:int": 130,
+   "figure:decimal": 612,
+   "body:int": 153,
+   "body:decimal": 65,
+   "table:decimal": 299,
+   "table:datetime": 1
+  },
+  "corpus_collision_examples": [
+   [
+    "F000_S0_body",
+    "F171"
+   ],
+   [
+    "F000_S1_figure",
+    "F055"
+   ],
+   [
+    "F000_S3_figure",
+    "F145"
+   ],
+   [
+    "F000_S4_figure",
+    "F050"
+   ],
+   [
+    "F000_S6_table",
+    "F192"
+   ],
+   [
+    "F001_S2_figure",
+    "F005"
+   ],
+   [
+    "F001_S3_figure",
+    "F026"
+   ],
+   [
+    "F001_S5_table",
+    "F115"
+   ],
+   [
+    "F002_S3_figure",
+    "F125"
+   ],
+   [
+    "F003_S0_table",
+    "F167"
+   ]
+  ],
+  "exact_item_collisions_other_family": 829,
+  "exact_item_collisions_same_genre_other_family": 676,
+  "nonqueried_varying_values": 45552,
+  "nonqueried_duplicates_within_family": 187
+ },
+ "B_answer_in_source": {
+  "queries": 4800,
+  "violations": 0,
+  "examples": []
+ },
+ "C_disambiguators": {
+  "queries": 4800,
+  "violations": 0,
+  "examples": [],
+  "violations_pilot_style": 0,
+  "examples_pilot_style": [],
+  "family_cue_tokens_per_query": {
+   "min": 8,
+   "median": 11.0,
+   "max": 17
+  },
+  "family_cue_strings_per_query": {
+   "min": 3,
+   "median": 3.0,
+   "max": 3
+  },
+  "non_entity_cue_strings_per_query": {
+   "min": 1,
+   "median": 1.0,
+   "max": 2
+  },
+  "queries_whose_only_family_specific_tokens_are_entity_names": 0
+ },
+ "D_glyph_size": {
+  "table": {
+   "n": 1600,
+   "ink_box_h_px": {
+    "min": 18,
+    "median": 21.0,
+    "mean": 21.3,
+    "max": 28
+   },
+   "ink_box_w_px": {
+    "min": 64,
+    "median": 97.0,
+    "mean": 109.2,
+    "max": 286
+   },
+   "tight_h_px_gray_lt_128": {
+    "min": 18,
+    "median": 21.0,
+    "mean": 21.3,
+    "max": 28
+   },
+   "digit_h_px": {
+    "min": 18,
+    "median": 20.0,
+    "mean": 19.5,
+    "max": 21
+   },
+   "font_px": {
+    "min": 24,
+    "median": 27.0,
+    "mean": 26.7,
+    "max": 29
+   },
+   "chars": {
+    "min": 5,
+    "median": 6.0,
+    "mean": 7.2,
+    "max": 17
+   },
+   "digit_h_pt_at_200dpi": {
+    "min": 6.5,
+    "median": 7.2,
+    "mean": 7.0,
+    "max": 7.6
+   },
+   "by_genre_median_digit_h": {
+    "invoice": 19.0,
+    "kpi_sheet": 20.0,
+    "lab_report": 20.0,
+    "purchase_order": 19.0,
+    "statement": 20.0
+   },
+   "fonts": {
+    "DejaVuSerif.ttf": 584,
+    "DejaVuSans.ttf": 616,
+    "DejaVuSansMono.ttf": 400
+   }
+  },
+  "figure": {
+   "n": 1600,
+   "ink_box_h_px": {
+    "min": 15,
+    "median": 19.0,
+    "mean": 18.9,
+    "max": 23
+   },
+   "ink_box_w_px": {
+    "min": 46,
+    "median": 77.0,
+    "mean": 76.2,
+    "max": 115
+   },
+   "tight_h_px_gray_lt_128": {
+    "min": 15,
+    "median": 19.0,
+    "mean": 18.9,
+    "max": 23
+   },
+   "digit_h_px": {
+    "min": 15,
+    "median": 17.0,
+    "mean": 16.8,
+    "max": 19
+   },
+   "font_px": {
+    "min": 20,
+    "median": 23.0,
+    "mean": 23.0,
+    "max": 26
+   },
+   "chars": {
+    "min": 4,
+    "median": 6.0,
+    "mean": 5.4,
+    "max": 7
+   },
+   "digit_h_pt_at_200dpi": {
+    "min": 5.4,
+    "median": 6.1,
+    "mean": 6.0,
+    "max": 6.8
+   },
+   "by_genre_median_digit_h": {
+    "invoice": 16.0,
+    "kpi_sheet": 17.5,
+    "lab_report": 17.0,
+    "purchase_order": 17.0,
+    "statement": 17.0
+   },
+   "fonts": {
+    "DejaVuSerif-Bold.ttf": 792,
+    "DejaVuSans-Bold.ttf": 808
+   }
+  },
+  "body": {
+   "n": 1600,
+   "ink_box_h_px": {
+    "min": 19,
+    "median": 22.0,
+    "mean": 22.5,
+    "max": 26
+   },
+   "ink_box_w_px": {
+    "min": 72,
+    "median": 108.5,
+    "mean": 114.8,
+    "max": 169
+   },
+   "tight_h_px_gray_lt_128": {
+    "min": 19,
+    "median": 22.0,
+    "mean": 22.5,
+    "max": 26
+   },
+   "digit_h_px": {
+    "min": 19,
+    "median": 20.0,
+    "mean": 20.4,
+    "max": 22
+   },
+   "font_px": {
+    "min": 26,
+    "median": 28.0,
+    "mean": 28.0,
+    "max": 30
+   },
+   "chars": {
+    "min": 5,
+    "median": 7.0,
+    "mean": 7.4,
+    "max": 10
+   },
+   "digit_h_pt_at_200dpi": {
+    "min": 6.8,
+    "median": 7.2,
+    "mean": 7.3,
+    "max": 7.9
+   },
+   "by_genre_median_digit_h": {
+    "invoice": 20.5,
+    "kpi_sheet": 20.0,
+    "lab_report": 20.0,
+    "purchase_order": 20.0,
+    "statement": 20.0
+   },
+   "fonts": {
+    "DejaVuSerif.ttf": 792,
+    "DejaVuSans.ttf": 808
+   }
+  },
+  "queried_values_drawn_below_family_font_px": 3
+ },
+ "E_pixels": {
+  "pages": 1600,
+  "checksum_mismatch": 0,
+  "shape_bad": 0,
+  "sibling_pairs_vs_sibling0": 1400,
+  "note": "each sibling is compared with sibling 0 of its family; zero differences outside the union of varying regions against sibling 0 implies zero for every sibling pair",
+  "pixels_differing_outside_varying_regions_total": 0,
+  "worst_pair": [
+   0,
+   null
+  ],
+  "mean_fraction_of_pixels_differing_between_siblings": 0.01813,
+  "mean_fraction_of_page_in_varying_regions": 0.186
+ },
+ "G_regeneration": {
+  "sample_seed": 20260926,
+  "families": [
+   "F156",
+   "F166",
+   "F186",
+   "F191",
+   "F038",
+   "F098",
+   "F148",
+   "F188",
+   "F029",
+   "F109",
+   "F114",
+   "F179",
+   "F092",
+   "F162",
+   "F182",
+   "F187",
+   "F035",
+   "F040",
+   "F070",
+   "F155"
+  ],
+  "pages": 160,
+  "pixel_checksum_mismatches": 0,
+  "png_byte_mismatches": 0,
+  "manifest_row_mismatches": 0,
+  "query_mismatches": 0,
+  "font_files_match_recorded_sha256": true,
+  "entity_names_match": true,
+  "examples": []
+ },
+ "H_layout": {
+  "items_outside_page": 0,
+  "queried_value_overlaps": 0,
+  "examples": [],
+  "chart_plot_height_px": {
+   "min": 471,
+   "median": 479.0,
+   "max": 541
+  },
+  "chart_plots_below_250px": 0
+ },
+ "I_provenance": {
+  "families": 200,
+  "pages": 1600,
+  "queries": 4800,
+  "siblings_per_family_all_equal_k": true,
+  "families_per_genre": {
+   "invoice": 40,
+   "kpi_sheet": 40,
+   "lab_report": 40,
+   "purchase_order": 40,
+   "statement": 40
+  },
+  "queries_per_stratum": {
+   "body": 1600,
+   "figure": 1600,
+   "table": 1600
+  },
+  "one_per_page_queries_per_stratum": {
+   "body": 533,
+   "figure": 534,
+   "table": 533
+  },
+  "font_pool": "portable",
+  "font_files_recorded": [
+   "DejaVuSans-Bold.ttf",
+   "DejaVuSans.ttf",
+   "DejaVuSansMono-Bold.ttf",
+   "DejaVuSansMono.ttf",
+   "DejaVuSerif-Bold.ttf",
+   "DejaVuSerif.ttf"
+  ],
+  "dejavu_only": true,
+  "queried_value_fonts": {
+   "DejaVuSans-Bold.ttf": 808,
+   "DejaVuSans.ttf": 1424,
+   "DejaVuSansMono.ttf": 400,
+   "DejaVuSerif-Bold.ttf": 792,
+   "DejaVuSerif.ttf": 1376
+  },
+  "generator_version": "ws_c_gen-1.0.0",
+  "master_seed": 20260926,
+  "export": {
+   "dir": "<main checkout>/data_cache/corpora/template_collapse_v1_1",
+   "pages": 1600,
+   "queries": 9600,
+   "qrels": 9600,
+   "pixel_manifest_sha256": "031db6deea418befe3d96660acbe26da9fda27753cd54050c76d210d9e390f08",
+   "pages_sha256_mismatches": 0,
+   "exported_pixel_mismatches": 0,
+   "load_dataset_dir": {
+    "attempted": true,
+    "pages": 1600,
+    "queries": 9600,
+    "qrels": 9600,
+    "upstream_revision": "generated:ws_c_gen-1.0.0:seed=20260926:pixels=031db6deea418bef",
+    "registry_import": "<worktree>/src/docrobust"
+   },
+   "problems": []
+  },
+  "problems": [],
+  "violations": 0
+ },
+ "gate": {
+  "counts": {
+   "A_uniqueness": 0,
+   "B_answer_in_source": 0,
+   "C_primary": 0,
+   "C_pilot_style": 0,
+   "E_checksums": 0,
+   "E_pixels_outside_varying_regions": 0,
+   "H_layout": 0,
+   "I_provenance": 0,
+   "G_regeneration": 0
+  },
+  "passed": true
+ },
+ "log": [
+  "set: <main checkout>/data_cache/corpora/template_collapse_v1_1/source  pages=1600 queries=4800 families=200 k=8",
+  "A uniqueness: 0 violations / 4800 queries (primary variant not unique at corpus level: 0); informational: corpus-wide raw substring collisions 1604 {'body:money': 62, 'figure:int': 213, 'table:money': 69, 'table:int': 130, 'figure:decimal': 612, 'body:int': 153, 'body:decimal': 65, 'table:decimal': 299, 'table:datetime': 1}, exact whole-item collisions with another family 829 (same genre 676); non-queried duplicates within family: 187/45552",
+  "B answer-in-source: 0 violations",
+  "C disambiguator-free: primary 0 violations, pilot-style 0 violations; family-cue strings/query min/median/max = 3/3.0/3 (non-entity 1/1.0/2); family-cue tokens 8/11.0/17; entity-stem-only queries: 0",
+  "A-C done in 24.6s",
+  "D glyph [table ] n=1600 digit height px median 20 (min 18, max 21) = 7.2 pt@200dpi; ink box h median 21, w median 97; font px median 27",
+  "D glyph [figure] n=1600 digit height px median 17 (min 15, max 19) = 6.1 pt@200dpi; ink box h median 19, w median 77; font px median 23",
+  "D glyph [body  ] n=1600 digit height px median 20 (min 19, max 22) = 7.2 pt@200dpi; ink box h median 22, w median 108; font px median 28",
+  "D queried values drawn below the family font size: 3",
+  "E pixels: checksum mismatches 0/1600, shape bad 0; sibling pairs (vs sibling 0) 1400, pixels differing OUTSIDE varying regions: 0 (worst pair (0, None)); mean fraction of pixels differing between siblings 0.01813; varying regions cover 0.186 of the page",
+  "D-E done in 66.2s",
+  "G regeneration: 20 families / 160 pages re-rendered (sample seed 20260926): pixel mismatches 0, PNG byte mismatches 0, manifest-row mismatches 0, query mismatches 0; font files match recorded SHA-256: True; entity names match: True",
+  "G done in 17.8s",
+  "H layout: items outside page 0, queried-value overlaps 0, chart plot height px {'min': 471, 'median': 479.0, 'max': 541}, plots below 250 px 0",
+  "I provenance: families 200, pages 1600, queries 4800, per genre {'invoice': 40, 'kpi_sheet': 40, 'lab_report': 40, 'purchase_order': 40, 'statement': 40}, per stratum {'body': 1600, 'figure': 1600, 'table': 1600}, one-per-page {'body': 533, 'figure': 534, 'table': 533}, DejaVu only True; problems: none",
+  "I export: 1600 pages, 9600 queries, 9600 qrels in <main checkout>/data_cache/corpora/template_collapse_v1_1; pixel manifest sha256 031db6deea418befe3d96660acbe26da9fda27753cd54050c76d210d9e390f08; load_dataset_dir {'attempted': True, 'pages': 1600, 'queries': 9600, 'qrels': 9600, 'upstream_revision': 'generated:ws_c_gen-1.0.0:seed=20260926:pixels=031db6deea418bef', 'registry_import': '<worktree>/src/docrobust'}",
+  "GATE PASSED: {'A_uniqueness': 0, 'B_answer_in_source': 0, 'C_primary': 0, 'C_pilot_style': 0, 'E_checksums': 0, 'E_pixels_outside_varying_regions': 0, 'H_layout': 0, 'I_provenance': 0, 'G_regeneration': 0}"
+ ]
+}

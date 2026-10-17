@@ -1,0 +1,30 @@
+# v11a1i-p15 pre-go checks, 2026-09-28T02:57Z (Secure RTX 4090, >= 90 GB host; each tabfquad smoke cell within 0.01 of v1.0)
+
+== v11a1i-p15 (4090, pod pod-4ef036a8)
+model | condition | v1.0 nDCG@5 | pod nDCG@5 | diff | pod batch
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | clean | 0.9295 | 0.9293 | -0.0002 | 4
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | jpeg_compression:2 | 0.9316 | 0.9318 | +0.0002 | 4
+ModernVBERT/colmodernvbert | clean | 0.7616 | 0.7613 | -0.0003 | 16
+ModernVBERT/colmodernvbert | jpeg_compression:2 | 0.7582 | 0.7592 | +0.0011 | 16
+MrLight/dse-qwen2-2b-mrl-v1 | clean | 0.9300 | 0.9313 | +0.0013 | 16
+MrLight/dse-qwen2-2b-mrl-v1 | jpeg_compression:2 | 0.9370 | 0.9317 | -0.0053 | 16
+OpenSearch-AI/Ops-Colqwen3-4B | clean | 0.9367 | 0.9353 | -0.0014 | 4
+OpenSearch-AI/Ops-Colqwen3-4B | jpeg_compression:2 | 0.9436 | 0.9447 | +0.0011 | 4
+Qwen/Qwen3-VL-Embedding-2B | clean | 0.9373 | 0.9368 | -0.0005 | 4
+Qwen/Qwen3-VL-Embedding-2B | jpeg_compression:2 | 0.9306 | 0.9292 | -0.0015 | 4
+TomoroAI/tomoro-colqwen3-embed-8b | clean | 0.9410 | 0.9408 | -0.0002 | 1
+TomoroAI/tomoro-colqwen3-embed-8b | jpeg_compression:2 | 0.9497 | 0.9461 | -0.0036 | 1
+jinaai/jina-embeddings-v4#multi | clean | 0.9583 | 0.9577 | -0.0005 | 4
+jinaai/jina-embeddings-v4#multi | jpeg_compression:2 | 0.9617 | 0.9581 | -0.0036 | 4
+jinaai/jina-embeddings-v4#single | clean | 0.9494 | 0.9499 | +0.0005 | 4
+jinaai/jina-embeddings-v4#single | jpeg_compression:2 | 0.9505 | 0.9465 | -0.0040 | 4
+nvidia/llama-nemotron-colembed-vl-3b-v2 | clean | 0.9711 | 0.9726 | +0.0014 | 16
+nvidia/llama-nemotron-colembed-vl-3b-v2 | jpeg_compression:2 | 0.9740 | 0.9742 | +0.0002 | 16
+vidore/colpali-v1.3 | clean | 0.8518 | 0.8496 | -0.0022 | 4
+vidore/colpali-v1.3 | jpeg_compression:2 | 0.8549 | 0.8523 | -0.0026 | 4
+vidore/colqwen2-v1.0 | clean | 0.9003 | 0.9010 | +0.0006 | 8
+vidore/colqwen2-v1.0 | jpeg_compression:2 | 0.9065 | 0.9067 | +0.0002 | 8
+vidore/colqwen2.5-v0.2 | clean | 0.8904 | 0.8872 | -0.0031 | 8
+vidore/colqwen2.5-v0.2 | jpeg_compression:2 | 0.8957 | 0.8930 | -0.0027 | 8
+cells: 24; max |diff| = 0.0053; no v1.0 value: none; EQUIVALENCE CHECK: PASS
+OVERALL: PASS

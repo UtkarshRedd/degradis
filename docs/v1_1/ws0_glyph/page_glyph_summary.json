@@ -1,0 +1,232 @@
+{
+ "n_pages": 6729,
+ "per_subset": {
+  "arxivqa": {
+   "tiled": {
+    "n_pages": 500,
+    "n_valid": 476,
+    "median_of_median_h_px": 35.0,
+    "iqr_median_h_px": [
+     25.0,
+     45.625
+    ],
+    "mean_share_lt12": 0.0556853781512605
+   },
+   "page": {
+    "n_pages": 500,
+    "n_valid": 476,
+    "median_of_median_h_px": 41.3,
+    "iqr_median_h_px": [
+     31.5,
+     51.2
+    ],
+    "mean_share_lt12": 0.02041172268907563
+   }
+  },
+  "docvqa": {
+   "tiled": {
+    "n_pages": 500,
+    "n_valid": 500,
+    "median_of_median_h_px": 25.0,
+    "iqr_median_h_px": [
+     23.0,
+     27.0
+    ],
+    "mean_share_lt12": 0.01754926
+   },
+   "page": {
+    "n_pages": 500,
+    "n_valid": 500,
+    "median_of_median_h_px": 32.3,
+    "iqr_median_h_px": [
+     30.2,
+     34.425
+    ],
+    "mean_share_lt12": 0.0032562199999999998
+   }
+  },
+  "infovqa": {
+   "tiled": {
+    "n_pages": 500,
+    "n_valid": 500,
+    "median_of_median_h_px": 18.0,
+    "iqr_median_h_px": [
+     15.0,
+     21.0
+    ],
+    "mean_share_lt12": 0.0629308
+   },
+   "page": {
+    "n_pages": 500,
+    "n_valid": 500,
+    "median_of_median_h_px": 28.05,
+    "iqr_median_h_px": [
+     19.9875,
+     42.2
+    ],
+    "mean_share_lt12": 0.040409959999999995
+   }
+  },
+  "shiftproject": {
+   "tiled": {
+    "n_pages": 1000,
+    "n_valid": 998,
+    "median_of_median_h_px": 24.0,
+    "iqr_median_h_px": [
+     23.0,
+     25.0
+    ],
+    "mean_share_lt12": 0.005192444889779559
+   },
+   "page": {
+    "n_pages": 1000,
+    "n_valid": 998,
+    "median_of_median_h_px": 32.0,
+    "iqr_median_h_px": [
+     32.0,
+     32.0
+    ],
+    "mean_share_lt12": 0.0
+   }
+  },
+  "syntheticdocqa_artificial_intelligence": {
+   "tiled": {
+    "n_pages": 968,
+    "n_valid": 960,
+    "median_of_median_h_px": 24.0,
+    "iqr_median_h_px": [
+     23.0,
+     26.0
+    ],
+    "mean_share_lt12": 0.00932003125
+   },
+   "page": {
+    "n_pages": 968,
+    "n_valid": 958,
+    "median_of_median_h_px": 32.2,
+    "iqr_median_h_px": [
+     30.1,
+     33.2375
+    ],
+    "mean_share_lt12": 5.2223382045929016e-05
+   }
+  },
+  "syntheticdocqa_energy": {
+   "tiled": {
+    "n_pages": 977,
+    "n_valid": 969,
+    "median_of_median_h_px": 23.0,
+    "iqr_median_h_px": [
+     22.0,
+     25.0
+    ],
+    "mean_share_lt12": 0.005333044375644995
+   },
+   "page": {
+    "n_pages": 977,
+    "n_valid": 969,
+    "median_of_median_h_px": 30.1,
+    "iqr_median_h_px": [
+     29.9,
+     32.2
+    ],
+    "mean_share_lt12": 6.405572755417956e-05
+   }
+  },
+  "syntheticdocqa_government_reports": {
+   "tiled": {
+    "n_pages": 972,
+    "n_valid": 969,
+    "median_of_median_h_px": 24.0,
+    "iqr_median_h_px": [
+     23.0,
+     26.0
+    ],
+    "mean_share_lt12": 0.0032245923632610936
+   },
+   "page": {
+    "n_pages": 972,
+    "n_valid": 969,
+    "median_of_median_h_px": 32.2,
+    "iqr_median_h_px": [
+     30.1,
+     32.3
+    ],
+    "mean_share_lt12": 4.584107327141383e-05
+   }
+  },
+  "syntheticdocqa_healthcare_industry": {
+   "tiled": {
+    "n_pages": 965,
+    "n_valid": 958,
+    "median_of_median_h_px": 24.0,
+    "iqr_median_h_px": [
+     21.0,
+     26.0
+    ],
+    "mean_share_lt12": 0.004900125260960334
+   },
+   "page": {
+    "n_pages": 965,
+    "n_valid": 958,
+    "median_of_median_h_px": 31.25,
+    "iqr_median_h_px": [
+     30.0,
+     32.3
+    ],
+    "mean_share_lt12": 0.00023297494780793318
+   }
+  },
+  "tabfquad": {
+   "tiled": {
+    "n_pages": 70,
+    "n_valid": 70,
+    "median_of_median_h_px": 23.0,
+    "iqr_median_h_px": [
+     20.25,
+     24.0
+    ],
+    "mean_share_lt12": 0.002398142857142857
+   },
+   "page": {
+    "n_pages": 70,
+    "n_valid": 70,
+    "median_of_median_h_px": 24.0,
+    "iqr_median_h_px": [
+     22.7,
+     26.275
+    ],
+    "mean_share_lt12": 0.004398285714285714
+   }
+  },
+  "tatdqa": {
+   "tiled": {
+    "n_pages": 277,
+    "n_valid": 277,
+    "median_of_median_h_px": 21.0,
+    "iqr_median_h_px": [
+     20.0,
+     23.0
+    ],
+    "mean_share_lt12": 0.0008536823104693141
+   },
+   "page": {
+    "n_pages": 277,
+    "n_valid": 277,
+    "median_of_median_h_px": 29.7,
+    "iqr_median_h_px": [
+     28.7,
+     30.1
+    ],
+    "mean_share_lt12": 0.0
+   }
+  }
+ },
+ "page_glyph_csv_sha256": "bcc500b8e9777e91c70d073e22dd59caaae507900f14d95eee2ed64a7a99913d",
+ "definition": {
+  "min_words": 5,
+  "small_px": 12,
+  "vertical_rule": ">= 3 chars and h > 2.0 w",
+  "filter": "value has >= 1 alphanumeric character; no confidence filter"
+ }
+}

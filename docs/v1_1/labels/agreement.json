@@ -1,0 +1,140 @@
+{
+ "computed_at": "2026-09-30T01:41:54+00:00",
+ "dry_run": false,
+ "threshold": 0.85,
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20260925
+ },
+ "exports_sha256": [
+  "6f2e41f993603643e1441acef355cf54cdfe05ece7a62389bbc4a89f0756e57a"
+ ],
+ "subsets": {
+  "infovqa": {
+   "n_sample": 200,
+   "n_judged": 200,
+   "n_cannot_judge": 0,
+   "n_unmarked": 0,
+   "n_wrong_without_labels": 0,
+   "raw_agreement_exact_set": 0.95,
+   "agreement_primary": 0.95,
+   "kappa_primary": 0.926844434690369,
+   "kappa_primary_ci95": [
+    0.87815896352409,
+    0.9650501952904508
+   ],
+   "kappa_pooled_binary": 0.9742704382773544,
+   "per_label": {
+    "text": {
+     "kappa": 1.0,
+     "agreement": 1.0,
+     "model_positive": 147,
+     "author_positive": 147
+    },
+    "table_list": {
+     "kappa": 1.0,
+     "agreement": 1.0,
+     "model_positive": 29,
+     "author_positive": 29
+    },
+    "figure": {
+     "kappa": 0.9396426846933847,
+     "agreement": 0.975,
+     "model_positive": 56,
+     "author_positive": 61
+    },
+    "map": {
+     "kappa": 1.0,
+     "agreement": 1.0,
+     "model_positive": 7,
+     "author_positive": 7
+    },
+    "visual_object": {
+     "kappa": 0.8749999999999999,
+     "agreement": 0.975,
+     "model_positive": 20,
+     "author_positive": 25
+    }
+   },
+   "primary_confusion": {
+    "figure->figure": 56,
+    "map->map": 7,
+    "table_list->table_list": 22,
+    "text->figure": 5,
+    "text->text": 86,
+    "text->visual_object": 5,
+    "visual_object->visual_object": 19
+   },
+   "modes": {
+    "verify": 195,
+    "blind": 5
+   },
+   "blind_first": {
+    "n": 5,
+    "kappa_primary_vs_pre_reveal": 0.11764705882352945,
+    "n_overridden_after_reveal": 3
+   },
+   "verdict": "evidence labels"
+  },
+  "realmmrag_finslides": {
+   "n_sample": 200,
+   "n_judged": 200,
+   "n_cannot_judge": 0,
+   "n_unmarked": 0,
+   "n_wrong_without_labels": 0,
+   "raw_agreement_exact_set": 0.845,
+   "agreement_primary": 0.845,
+   "kappa_primary": 0.5978204462895692,
+   "kappa_primary_ci95": [
+    0.4743807394175119,
+    0.7159846418506491
+   ],
+   "kappa_pooled_binary": 0.9128043033640869,
+   "per_label": {
+    "body_text": {
+     "kappa": 0.968937668254297,
+     "agreement": 0.985,
+     "model_positive": 119,
+     "author_positive": 118
+    },
+    "table_cell": {
+     "kappa": 0.9248873309964947,
+     "agreement": 0.985,
+     "model_positive": 178,
+     "author_positive": 177
+    },
+    "chart_figure_label": {
+     "kappa": 0.5483870967741936,
+     "agreement": 0.86,
+     "model_positive": 50,
+     "author_positive": 24
+    },
+    "visual_only": {
+     "kappa": 1.0,
+     "agreement": 1.0,
+     "model_positive": 2,
+     "author_positive": 2
+    }
+   },
+   "primary_confusion": {
+    "body_text->body_text": 7,
+    "body_text->table_cell": 1,
+    "chart_figure_label->body_text": 3,
+    "chart_figure_label->chart_figure_label": 23,
+    "chart_figure_label->table_cell": 24,
+    "table_cell->body_text": 2,
+    "table_cell->chart_figure_label": 1,
+    "table_cell->table_cell": 139
+   },
+   "modes": {
+    "verify": 200
+   },
+   "blind_first": {
+    "n": 0,
+    "kappa_primary_vs_pre_reveal": null,
+    "n_overridden_after_reveal": 0
+   },
+   "verdict": "model-assigned"
+  }
+ }
+}

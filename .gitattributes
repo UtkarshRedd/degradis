@@ -1,0 +1,20 @@
+
+# Hash-pinned pre-registration artefacts (docs/paper/V1_1_PRESPEC.md PS-V): never convert line endings,
+# so a checkout on any OS stays byte-identical to the recorded SHA-256.
+docs/v1_1/ws_v/** -text
+# Same for the first group's local GPU jobs (proposed PS-0.1d, PS-D.b, PS-0.4a, PS-D.c; docs/v1_1/PREREG_HASHES.txt).
+docs/v1_1/labels/** -text
+docs/v1_1/ws0_glyph/** -text
+docs/v1_1/ws_d/calibration/** -text
+docs/v1_1/PREREG_HASHES.txt -text
+
+# Data and provenance artefacts are stored byte-exact. Their SHA-256 values are recorded
+# (canonical_numbers.json provenance.store_sha256, docs/release/PSEUDONYMIZATION_MANIFEST.json,
+# pre-registration hashes); line-ending conversion would change them in non-Windows checkouts
+# and in release archives built with git archive.
+*.json -text
+*.jsonl -text
+*.csv -text
+
+# Shell scripts run on Linux pods (and the B1 payload is assembled from a working copy): keep LF on every checkout.
+*.sh text eol=lf

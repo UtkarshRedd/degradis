@@ -1,0 +1,122 @@
+{
+  "subset_key": "tatdqa",
+  "hf_repo": "vidore/tatdqa_test",
+  "tier": "redistributable",
+  "registry_expected_license_tag": "cc-by-4.0",
+  "audited_at": "2026-07-02T01:39:05.908802+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "cc-by-4.0"
+  ],
+  "revision_sha": "b46fea43695e14697510104a3331d9e88683a416",
+  "last_modified": "2025-06-20T15:43:08+00:00",
+  "gated": false,
+  "downloads": 1987,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "cc-by-4.0"
+  ],
+  "likes": 3,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:1K<n<10K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:mlcroissant",
+    "library:polars",
+    "region:us",
+    "Document Retrieval",
+    "VisualQA",
+    "QA"
+  ],
+  "card_yaml": {
+    "language": [
+      "en"
+    ],
+    "license": "cc-by-4.0",
+    "size_categories": [
+      "1K<n<10K"
+    ],
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "dataset_info": {
+      "features": [
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "answer",
+          "dtype": "string"
+        },
+        {
+          "name": "answer_type",
+          "dtype": "string"
+        },
+        {
+          "name": "page",
+          "dtype": "string"
+        },
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 774039186.125,
+          "num_examples": 1663
+        }
+      ],
+      "download_size": 136066416,
+      "dataset_size": 774039186.125
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Document Retrieval",
+      "VisualQA",
+      "QA"
+    ]
+  },
+  "card_sha256": "e67ca29402cd4b5a17b049b724b592f2260518dbd5ba00a080915769c0710409",
+  "registry_upstream_note": "TAT-DQA financial reports; CC-BY-4.0 modification notice per §3(a)(1)(B)",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

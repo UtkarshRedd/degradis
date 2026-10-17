@@ -1,0 +1,2567 @@
+{
+ "note_ref": "sixth note on PS-0.1d and PS-D.b (commit ee71cbe)",
+ "B": 2000,
+ "infovqa": {
+  "strata_sizes": {
+   "map": 18,
+   "figure": 130,
+   "visual_object": 53,
+   "table_list": 55,
+   "text": 244
+  },
+  "clean_fleet_ndcg5": {
+   "map": 0.959788,
+   "figure": 0.895826,
+   "visual_object": 0.768073,
+   "table_list": 0.886342,
+   "text": 0.895641
+  },
+  "figure_minus_text": {
+   "defocus_blur:2": {
+    "R_a": 0.969995,
+    "R_b": 0.941665,
+    "dR": 0.02833,
+    "ci95": [
+     0.001547,
+     0.05436
+    ],
+    "p_signflip_exact": 0.003906,
+    "n_systems_negative": 1,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.98753,
+      "R_b": 0.9702,
+      "dR": 0.01733
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.868281,
+      "R_b": 0.797759,
+      "dR": 0.070522
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.997117,
+      "R_b": 0.983246,
+      "dR": 0.013871
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.96837,
+      "R_b": 0.972252,
+      "dR": -0.003882
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.946847,
+      "R_b": 0.883359,
+      "dR": 0.063488
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.98342,
+      "R_b": 0.961374,
+      "dR": 0.022047
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.977913,
+      "R_b": 0.954096,
+      "dR": 0.023818
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 1.005192,
+      "R_b": 0.967379,
+      "dR": 0.037813
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.98433,
+      "R_b": 0.950631,
+      "dR": 0.033699
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.980948,
+      "R_b": 0.976355,
+      "dR": 0.004592
+     }
+    },
+    "p_perm": 0.051974,
+    "q_bh": 0.181909
+   },
+   "defocus_blur:3": {
+    "R_a": 0.874661,
+    "R_b": 0.826591,
+    "dR": 0.04807,
+    "ci95": [
+     -0.006025,
+     0.101744
+    ],
+    "p_signflip_exact": 0.001953,
+    "n_systems_negative": 0,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.921179,
+      "R_b": 0.872978,
+      "dR": 0.048202
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.678753,
+      "R_b": 0.63244,
+      "dR": 0.046313
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.93753,
+      "R_b": 0.883764,
+      "dR": 0.053766
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.88332,
+      "R_b": 0.866063,
+      "dR": 0.017257
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.82624,
+      "R_b": 0.780188,
+      "dR": 0.046051
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.900423,
+      "R_b": 0.85476,
+      "dR": 0.045663
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.868978,
+      "R_b": 0.813509,
+      "dR": 0.055469
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.93097,
+      "R_b": 0.87834,
+      "dR": 0.05263
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.898863,
+      "R_b": 0.833965,
+      "dR": 0.064898
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.900353,
+      "R_b": 0.849902,
+      "dR": 0.050451
+     }
+    },
+    "p_perm": 0.090955,
+    "q_bh": 0.181909
+   },
+   "defocus_blur:4": {
+    "R_a": 0.637705,
+    "R_b": 0.629462,
+    "dR": 0.008244,
+    "ci95": [
+     -0.073109,
+     0.089182
+    ],
+    "p_signflip_exact": 0.505859,
+    "n_systems_negative": 4,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.71565,
+      "R_b": 0.729569,
+      "dR": -0.013919
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.404635,
+      "R_b": 0.417891,
+      "dR": -0.013256
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.731837,
+      "R_b": 0.717281,
+      "dR": 0.014556
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.647039,
+      "R_b": 0.687192,
+      "dR": -0.040153
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.576782,
+      "R_b": 0.62164,
+      "dR": -0.044859
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.658742,
+      "R_b": 0.653701,
+      "dR": 0.005041
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.632514,
+      "R_b": 0.573732,
+      "dR": 0.058782
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.711616,
+      "R_b": 0.690057,
+      "dR": 0.021559
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.646384,
+      "R_b": 0.576191,
+      "dR": 0.070193
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.651852,
+      "R_b": 0.62736,
+      "dR": 0.024492
+     }
+    },
+    "p_perm": 0.836582,
+    "q_bh": 0.836582
+   },
+   "motion_blur:4": {
+    "R_a": 0.791998,
+    "R_b": 0.753697,
+    "dR": 0.038301,
+    "ci95": [
+     -0.021187,
+     0.095876
+    ],
+    "p_signflip_exact": 0.068359,
+    "n_systems_negative": 2,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.863415,
+      "R_b": 0.835541,
+      "dR": 0.027874
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.455297,
+      "R_b": 0.502981,
+      "dR": -0.047684
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.876603,
+      "R_b": 0.849082,
+      "dR": 0.027521
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.884627,
+      "R_b": 0.867274,
+      "dR": 0.017353
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.594606,
+      "R_b": 0.643241,
+      "dR": -0.048635
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.855304,
+      "R_b": 0.778185,
+      "dR": 0.077119
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.801484,
+      "R_b": 0.722441,
+      "dR": 0.079042
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.899806,
+      "R_b": 0.868221,
+      "dR": 0.031584
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.859862,
+      "R_b": 0.716039,
+      "dR": 0.143824
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.828975,
+      "R_b": 0.753967,
+      "dR": 0.075008
+     }
+    },
+    "p_perm": 0.221389,
+    "q_bh": 0.295186
+   }
+  },
+  "map_minus_text": {
+   "defocus_blur:2": {
+    "R_a": 0.952857,
+    "R_b": 0.941665,
+    "dR": 0.011192,
+    "ci95": [
+     -0.045708,
+     0.054525
+    ],
+    "p_signflip_exact": 0.376953,
+    "n_systems_negative": 3,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.971429,
+      "R_b": 0.9702,
+      "dR": 0.001228
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.886563,
+      "R_b": 0.797759,
+      "dR": 0.088804
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.996039,
+      "R_b": 0.983246,
+      "dR": 0.012792
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.931923,
+      "R_b": 0.972252,
+      "dR": -0.040329
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.927168,
+      "R_b": 0.883359,
+      "dR": 0.043809
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.9448,
+      "R_b": 0.961374,
+      "dR": -0.016573
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 1.0,
+      "R_b": 0.954096,
+      "dR": 0.045904
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.970588,
+      "R_b": 0.967379,
+      "dR": 0.003209
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.921767,
+      "R_b": 0.950631,
+      "dR": -0.028864
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.97829,
+      "R_b": 0.976355,
+      "dR": 0.001935
+     }
+    }
+   },
+   "defocus_blur:3": {
+    "R_a": 0.891088,
+    "R_b": 0.826591,
+    "dR": 0.064497,
+    "ci95": [
+     -0.07046,
+     0.155033
+    ],
+    "p_signflip_exact": 0.001953,
+    "n_systems_negative": 0,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.914286,
+      "R_b": 0.872978,
+      "dR": 0.041308
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.767045,
+      "R_b": 0.63244,
+      "dR": 0.134605
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.893196,
+      "R_b": 0.883764,
+      "dR": 0.009432
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.907496,
+      "R_b": 0.866063,
+      "dR": 0.041433
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.919466,
+      "R_b": 0.780188,
+      "dR": 0.139278
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.905109,
+      "R_b": 0.85476,
+      "dR": 0.050349
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.941176,
+      "R_b": 0.813509,
+      "dR": 0.127667
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.882353,
+      "R_b": 0.87834,
+      "dR": 0.004013
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.839573,
+      "R_b": 0.833965,
+      "dR": 0.005609
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.941176,
+      "R_b": 0.849902,
+      "dR": 0.091274
+     }
+    }
+   },
+   "defocus_blur:4": {
+    "R_a": 0.672952,
+    "R_b": 0.629462,
+    "dR": 0.043491,
+    "ci95": [
+     -0.099997,
+     0.177948
+    ],
+    "p_signflip_exact": 0.148438,
+    "n_systems_negative": 3,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.79489,
+      "R_b": 0.729569,
+      "dR": 0.065321
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.291019,
+      "R_b": 0.417891,
+      "dR": -0.126872
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.664625,
+      "R_b": 0.717281,
+      "dR": -0.052657
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.67669,
+      "R_b": 0.687192,
+      "dR": -0.010502
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.780109,
+      "R_b": 0.62164,
+      "dR": 0.158469
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.721286,
+      "R_b": 0.653701,
+      "dR": 0.067585
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.721286,
+      "R_b": 0.573732,
+      "dR": 0.147553
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.781155,
+      "R_b": 0.690057,
+      "dR": 0.091098
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.622445,
+      "R_b": 0.576191,
+      "dR": 0.046254
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.676017,
+      "R_b": 0.62736,
+      "dR": 0.048656
+     }
+    }
+   },
+   "motion_blur:4": {
+    "R_a": 0.843723,
+    "R_b": 0.753697,
+    "dR": 0.090026,
+    "ci95": [
+     -0.035599,
+     0.184377
+    ],
+    "p_signflip_exact": 0.007812,
+    "n_systems_negative": 1,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.914286,
+      "R_b": 0.835541,
+      "dR": 0.078745
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.450825,
+      "R_b": 0.502981,
+      "dR": -0.052156
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.914286,
+      "R_b": 0.849082,
+      "dR": 0.065204
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.907496,
+      "R_b": 0.867274,
+      "dR": 0.040222
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.941176,
+      "R_b": 0.643241,
+      "dR": 0.297936
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.882353,
+      "R_b": 0.778185,
+      "dR": 0.104168
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.860643,
+      "R_b": 0.722441,
+      "dR": 0.138202
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.897756,
+      "R_b": 0.868221,
+      "dR": 0.029535
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.782431,
+      "R_b": 0.716039,
+      "dR": 0.066392
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.885977,
+      "R_b": 0.753967,
+      "dR": 0.13201
+     }
+    }
+   }
+  },
+  "visual_object_minus_text": {
+   "defocus_blur:2": {
+    "R_a": 0.962503,
+    "R_b": 0.941665,
+    "dR": 0.020837,
+    "ci95": [
+     -0.021978,
+     0.059059
+    ],
+    "p_signflip_exact": 0.019531,
+    "n_systems_negative": 2,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.987612,
+      "R_b": 0.9702,
+      "dR": 0.017412
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.84747,
+      "R_b": 0.797759,
+      "dR": 0.049711
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.969661,
+      "R_b": 0.983246,
+      "dR": -0.013586
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.989564,
+      "R_b": 0.972252,
+      "dR": 0.017312
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.935353,
+      "R_b": 0.883359,
+      "dR": 0.051994
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.001475,
+      "R_b": 0.961374,
+      "dR": 0.040101
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.936834,
+      "R_b": 0.954096,
+      "dR": -0.017261
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.983341,
+      "R_b": 0.967379,
+      "dR": 0.015961
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.973277,
+      "R_b": 0.950631,
+      "dR": 0.022645
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 1.00044,
+      "R_b": 0.976355,
+      "dR": 0.024085
+     }
+    }
+   },
+   "defocus_blur:3": {
+    "R_a": 0.852301,
+    "R_b": 0.826591,
+    "dR": 0.025711,
+    "ci95": [
+     -0.055265,
+     0.1022
+    ],
+    "p_signflip_exact": 0.021484,
+    "n_systems_negative": 2,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.895187,
+      "R_b": 0.872978,
+      "dR": 0.022209
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.699906,
+      "R_b": 0.63244,
+      "dR": 0.067466
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.888048,
+      "R_b": 0.883764,
+      "dR": 0.004285
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.862276,
+      "R_b": 0.866063,
+      "dR": -0.003787
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.808834,
+      "R_b": 0.780188,
+      "dR": 0.028645
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.899282,
+      "R_b": 0.85476,
+      "dR": 0.044522
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.796478,
+      "R_b": 0.813509,
+      "dR": -0.017031
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.940595,
+      "R_b": 0.87834,
+      "dR": 0.062255
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.835806,
+      "R_b": 0.833965,
+      "dR": 0.001842
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.896602,
+      "R_b": 0.849902,
+      "dR": 0.0467
+     }
+    }
+   },
+   "defocus_blur:4": {
+    "R_a": 0.652154,
+    "R_b": 0.629462,
+    "dR": 0.022692,
+    "ci95": [
+     -0.095616,
+     0.136987
+    ],
+    "p_signflip_exact": 0.021484,
+    "n_systems_negative": 2,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.778978,
+      "R_b": 0.729569,
+      "dR": 0.049409
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.458843,
+      "R_b": 0.417891,
+      "dR": 0.040952
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.738212,
+      "R_b": 0.717281,
+      "dR": 0.020931
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.698678,
+      "R_b": 0.687192,
+      "dR": 0.011486
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.612262,
+      "R_b": 0.62164,
+      "dR": -0.009378
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.717684,
+      "R_b": 0.653701,
+      "dR": 0.063983
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.563814,
+      "R_b": 0.573732,
+      "dR": -0.009918
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.732623,
+      "R_b": 0.690057,
+      "dR": 0.042565
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.592631,
+      "R_b": 0.576191,
+      "dR": 0.01644
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.627811,
+      "R_b": 0.62736,
+      "dR": 0.00045
+     }
+    }
+   },
+   "motion_blur:4": {
+    "R_a": 0.754483,
+    "R_b": 0.753697,
+    "dR": 0.000786,
+    "ci95": [
+     -0.091485,
+     0.088505
+    ],
+    "p_signflip_exact": 0.957031,
+    "n_systems_negative": 6,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.79892,
+      "R_b": 0.835541,
+      "dR": -0.036621
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.471111,
+      "R_b": 0.502981,
+      "dR": -0.03187
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.803673,
+      "R_b": 0.849082,
+      "dR": -0.045409
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.864303,
+      "R_b": 0.867274,
+      "dR": -0.002971
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.578965,
+      "R_b": 0.643241,
+      "dR": -0.064276
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.860998,
+      "R_b": 0.778185,
+      "dR": 0.082813
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.752431,
+      "R_b": 0.722441,
+      "dR": 0.02999
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.88277,
+      "R_b": 0.868221,
+      "dR": 0.014548
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.788367,
+      "R_b": 0.716039,
+      "dR": 0.072329
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.743294,
+      "R_b": 0.753967,
+      "dR": -0.010673
+     }
+    }
+   }
+  },
+  "table_list_minus_text": {
+   "defocus_blur:2": {
+    "R_a": 0.981566,
+    "R_b": 0.941665,
+    "dR": 0.039901,
+    "ci95": [
+     0.010375,
+     0.066486
+    ],
+    "p_signflip_exact": 0.003906,
+    "n_systems_negative": 1,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.98639,
+      "R_b": 0.9702,
+      "dR": 0.01619
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.888592,
+      "R_b": 0.797759,
+      "dR": 0.090833
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 1.001938,
+      "R_b": 0.983246,
+      "dR": 0.018692
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.968299,
+      "R_b": 0.972252,
+      "dR": -0.003953
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.983224,
+      "R_b": 0.883359,
+      "dR": 0.099864
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.976355,
+      "R_b": 0.961374,
+      "dR": 0.014982
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 1.010388,
+      "R_b": 0.954096,
+      "dR": 0.056293
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 1.004271,
+      "R_b": 0.967379,
+      "dR": 0.036892
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 1.004916,
+      "R_b": 0.950631,
+      "dR": 0.054285
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.991288,
+      "R_b": 0.976355,
+      "dR": 0.014933
+     }
+    }
+   },
+   "defocus_blur:3": {
+    "R_a": 0.864706,
+    "R_b": 0.826591,
+    "dR": 0.038115,
+    "ci95": [
+     -0.020899,
+     0.101132
+    ],
+    "p_signflip_exact": 0.007812,
+    "n_systems_negative": 1,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.920829,
+      "R_b": 0.872978,
+      "dR": 0.047851
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.706335,
+      "R_b": 0.63244,
+      "dR": 0.073895
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.945449,
+      "R_b": 0.883764,
+      "dR": 0.061685
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.92654,
+      "R_b": 0.866063,
+      "dR": 0.060477
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.808925,
+      "R_b": 0.780188,
+      "dR": 0.028736
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.897008,
+      "R_b": 0.85476,
+      "dR": 0.042248
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.832839,
+      "R_b": 0.813509,
+      "dR": 0.01933
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.923353,
+      "R_b": 0.87834,
+      "dR": 0.045013
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.798907,
+      "R_b": 0.833965,
+      "dR": -0.035057
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.886874,
+      "R_b": 0.849902,
+      "dR": 0.036972
+     }
+    }
+   },
+   "defocus_blur:4": {
+    "R_a": 0.63054,
+    "R_b": 0.629462,
+    "dR": 0.001079,
+    "ci95": [
+     -0.104937,
+     0.105756
+    ],
+    "p_signflip_exact": 0.90625,
+    "n_systems_negative": 5,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.706085,
+      "R_b": 0.729569,
+      "dR": -0.023484
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.382494,
+      "R_b": 0.417891,
+      "dR": -0.035397
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.678029,
+      "R_b": 0.717281,
+      "dR": -0.039253
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.671538,
+      "R_b": 0.687192,
+      "dR": -0.015655
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.598154,
+      "R_b": 0.62164,
+      "dR": -0.023486
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.669479,
+      "R_b": 0.653701,
+      "dR": 0.015779
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.609195,
+      "R_b": 0.573732,
+      "dR": 0.035463
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.72255,
+      "R_b": 0.690057,
+      "dR": 0.032493
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.628981,
+      "R_b": 0.576191,
+      "dR": 0.05279
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.638896,
+      "R_b": 0.62736,
+      "dR": 0.011536
+     }
+    }
+   },
+   "motion_blur:4": {
+    "R_a": 0.758897,
+    "R_b": 0.753697,
+    "dR": 0.0052,
+    "ci95": [
+     -0.077813,
+     0.088354
+    ],
+    "p_signflip_exact": 0.421875,
+    "n_systems_negative": 5,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.85515,
+      "R_b": 0.835541,
+      "dR": 0.019609
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.501462,
+      "R_b": 0.502981,
+      "dR": -0.001519
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.838379,
+      "R_b": 0.849082,
+      "dR": -0.010703
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.87102,
+      "R_b": 0.867274,
+      "dR": 0.003746
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.638267,
+      "R_b": 0.643241,
+      "dR": -0.004974
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.818361,
+      "R_b": 0.778185,
+      "dR": 0.040175
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.745818,
+      "R_b": 0.722441,
+      "dR": 0.023377
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.884649,
+      "R_b": 0.868221,
+      "dR": 0.016428
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.689406,
+      "R_b": 0.716039,
+      "dR": -0.026633
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.74646,
+      "R_b": 0.753967,
+      "dR": -0.007507
+     }
+    }
+   }
+  },
+  "multilabel_figure_minus_text": {
+   "defocus_blur:2": 0.018998,
+   "defocus_blur:3": 0.036179,
+   "defocus_blur:4": -0.000755,
+   "motion_blur:4": 0.027312
+  },
+  "multilabel_sizes": {
+   "figure": 131,
+   "text": 348
+  },
+  "ladders": {
+   "defocus_blur": {
+    "s1": {
+     "map": 0.96839,
+     "figure": 0.987915,
+     "visual_object": 0.976419,
+     "table_list": 0.998828,
+     "text": 0.971018
+    },
+    "s2": {
+     "map": 0.952857,
+     "figure": 0.969995,
+     "visual_object": 0.962503,
+     "table_list": 0.981566,
+     "text": 0.941665
+    },
+    "s3": {
+     "map": 0.891088,
+     "figure": 0.874661,
+     "visual_object": 0.852301,
+     "table_list": 0.864706,
+     "text": 0.826591
+    },
+    "s4": {
+     "map": 0.672952,
+     "figure": 0.637705,
+     "visual_object": 0.652154,
+     "table_list": 0.63054,
+     "text": 0.629462
+    }
+   },
+   "motion_blur": {
+    "s1": {
+     "map": 1.005117,
+     "figure": 0.993455,
+     "visual_object": 0.987426,
+     "table_list": 0.994276,
+     "text": 0.983202
+    },
+    "s2": {
+     "map": 0.972423,
+     "figure": 0.981823,
+     "visual_object": 0.978114,
+     "table_list": 0.997732,
+     "text": 0.967289
+    },
+    "s3": {
+     "map": 0.947577,
+     "figure": 0.944881,
+     "visual_object": 0.914769,
+     "table_list": 0.946253,
+     "text": 0.9105
+    },
+    "s4": {
+     "map": 0.843723,
+     "figure": 0.791998,
+     "visual_object": 0.754483,
+     "table_list": 0.758897,
+     "text": 0.753697
+    }
+   },
+   "ink_bleed": {
+    "s1": {
+     "map": 1.002195,
+     "figure": 0.998208,
+     "visual_object": 1.003289,
+     "table_list": 0.998576,
+     "text": 0.993712
+    },
+    "s2": {
+     "map": 1.001618,
+     "figure": 1.000095,
+     "visual_object": 1.002425,
+     "table_list": 1.001633,
+     "text": 0.989455
+    },
+    "s3": {
+     "map": 0.968221,
+     "figure": 0.98433,
+     "visual_object": 0.989651,
+     "table_list": 0.98402,
+     "text": 0.967479
+    },
+    "s4": {
+     "map": 0.906865,
+     "figure": 0.884362,
+     "visual_object": 0.857462,
+     "table_list": 0.927778,
+     "text": 0.854273
+    }
+   }
+  },
+  "prediction_b": {
+   "figure_loses_more_at_s2": false,
+   "s2_ci_excludes_0": false,
+   "text_retains_less_at_s4": true,
+   "s4_ci_excludes_0": false
+  }
+ },
+ "realmmrag_finslides": {
+  "strata_sizes": {
+   "chart_figure_label": 243,
+   "visual_only": 6,
+   "table_cell": 742,
+   "body_text": 61
+  },
+  "clean_fleet_ndcg5": {
+   "chart_figure_label": 0.714385,
+   "visual_only": 0.787105,
+   "table_cell": 0.671197,
+   "body_text": 0.680431
+  },
+  "label_status": "model-assigned (kappa 0.598 < 0.85): indicative only",
+  "table_minus_text": {
+   "defocus_blur:3": {
+    "R_a": 0.319589,
+    "R_b": 0.555133,
+    "dR": -0.235543,
+    "ci95": [
+     -0.333864,
+     -0.136158
+    ],
+    "p_signflip_exact": 0.001953,
+    "n_systems_negative": 10,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.385291,
+      "R_b": 0.770891,
+      "dR": -0.3856
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.156645,
+      "R_b": 0.40677,
+      "dR": -0.250126
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.39169,
+      "R_b": 0.679955,
+      "dR": -0.288265
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.380676,
+      "R_b": 0.692582,
+      "dR": -0.311906
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.310673,
+      "R_b": 0.57128,
+      "dR": -0.260607
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.461282,
+      "R_b": 0.66612,
+      "dR": -0.204838
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.243645,
+      "R_b": 0.507471,
+      "dR": -0.263826
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.299506,
+      "R_b": 0.31447,
+      "dR": -0.014965
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.256,
+      "R_b": 0.488183,
+      "dR": -0.232183
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.310486,
+      "R_b": 0.453605,
+      "dR": -0.14312
+     }
+    },
+    "p_perm": 0.0005
+   },
+   "motion_blur:4": {
+    "R_a": 0.183072,
+    "R_b": 0.322561,
+    "dR": -0.139489,
+    "ci95": [
+     -0.233233,
+     -0.048167
+    ],
+    "p_signflip_exact": 0.001953,
+    "n_systems_negative": 10,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.225053,
+      "R_b": 0.356844,
+      "dR": -0.131791
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.032998,
+      "R_b": 0.108809,
+      "dR": -0.075811
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.237303,
+      "R_b": 0.472743,
+      "dR": -0.23544
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.314759,
+      "R_b": 0.577385,
+      "dR": -0.262627
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.082243,
+      "R_b": 0.203243,
+      "dR": -0.121
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.36732,
+      "R_b": 0.512493,
+      "dR": -0.145173
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.101246,
+      "R_b": 0.219362,
+      "dR": -0.118116
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.225009,
+      "R_b": 0.271712,
+      "dR": -0.046703
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.114869,
+      "R_b": 0.206907,
+      "dR": -0.092038
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.129919,
+      "R_b": 0.296116,
+      "dR": -0.166197
+     }
+    },
+    "p_perm": 0.0005
+   }
+  },
+  "chart_minus_text": {
+   "defocus_blur:1": {
+    "R_a": 0.984674,
+    "R_b": 0.971478,
+    "dR": 0.013196,
+    "ci95": [
+     -0.029607,
+     0.053529
+    ],
+    "p_signflip_exact": 0.697266,
+    "n_systems_negative": 7,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.975302,
+      "R_b": 1.001419,
+      "dR": -0.026117
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.748936,
+      "R_b": 0.864176,
+      "dR": -0.11524
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 1.107903,
+      "R_b": 1.052366,
+      "dR": 0.055537
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.982504,
+      "R_b": 0.999966,
+      "dR": -0.017462
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.965011,
+      "R_b": 0.990449,
+      "dR": -0.025438
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.287498,
+      "R_b": 1.067152,
+      "dR": 0.220346
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.967332,
+      "R_b": 0.974168,
+      "dR": -0.006837
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.880487,
+      "R_b": 0.782551,
+      "dR": 0.097936
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.984579,
+      "R_b": 1.011351,
+      "dR": -0.026772
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.947191,
+      "R_b": 0.971181,
+      "dR": -0.02399
+     }
+    },
+    "p_perm": 0.549725
+   },
+   "defocus_blur:2": {
+    "R_a": 0.825157,
+    "R_b": 0.8647,
+    "dR": -0.039543,
+    "ci95": [
+     -0.095518,
+     0.017583
+    ],
+    "p_signflip_exact": 0.423828,
+    "n_systems_negative": 6,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.874799,
+      "R_b": 0.866655,
+      "dR": 0.008145
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.427615,
+      "R_b": 0.650862,
+      "dR": -0.223247
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.997922,
+      "R_b": 0.991913,
+      "dR": 0.006009
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.881863,
+      "R_b": 0.972454,
+      "dR": -0.090591
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.706618,
+      "R_b": 0.890794,
+      "dR": -0.184176
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.131025,
+      "R_b": 0.993572,
+      "dR": 0.137453
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.734719,
+      "R_b": 0.887953,
+      "dR": -0.153235
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.871228,
+      "R_b": 0.600214,
+      "dR": 0.271014
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.834415,
+      "R_b": 0.940654,
+      "dR": -0.106239
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.791369,
+      "R_b": 0.851927,
+      "dR": -0.060558
+     }
+    },
+    "p_perm": 0.211394
+   },
+   "defocus_blur:3": {
+    "R_a": 0.310158,
+    "R_b": 0.555133,
+    "dR": -0.244975,
+    "ci95": [
+     -0.343057,
+     -0.143756
+    ],
+    "p_signflip_exact": 0.001953,
+    "n_systems_negative": 10,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.382454,
+      "R_b": 0.770891,
+      "dR": -0.388438
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.11818,
+      "R_b": 0.40677,
+      "dR": -0.28859
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.403681,
+      "R_b": 0.679955,
+      "dR": -0.276274
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.371151,
+      "R_b": 0.692582,
+      "dR": -0.321431
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.251337,
+      "R_b": 0.57128,
+      "dR": -0.319943
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.502863,
+      "R_b": 0.66612,
+      "dR": -0.163257
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.227959,
+      "R_b": 0.507471,
+      "dR": -0.279512
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.267685,
+      "R_b": 0.31447,
+      "dR": -0.046785
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.260431,
+      "R_b": 0.488183,
+      "dR": -0.227752
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.31584,
+      "R_b": 0.453605,
+      "dR": -0.137766
+     }
+    },
+    "p_perm": 0.0005
+   },
+   "defocus_blur:4": {
+    "R_a": 0.04676,
+    "R_b": 0.107083,
+    "dR": -0.060324,
+    "ci95": [
+     -0.12069,
+     -0.009741
+    ],
+    "p_signflip_exact": 0.001953,
+    "n_systems_negative": 10,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.074979,
+      "R_b": 0.205282,
+      "dR": -0.130303
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.034811,
+      "R_b": 0.089696,
+      "dR": -0.054885
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.065965,
+      "R_b": 0.17339,
+      "dR": -0.107425
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.067852,
+      "R_b": 0.092742,
+      "dR": -0.02489
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.054931,
+      "R_b": 0.099468,
+      "dR": -0.044537
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.067385,
+      "R_b": 0.135427,
+      "dR": -0.068042
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.047868,
+      "R_b": 0.063456,
+      "dR": -0.015589
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.012508,
+      "R_b": 0.09844,
+      "dR": -0.085931
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.015145,
+      "R_b": 0.026519,
+      "dR": -0.011374
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.026153,
+      "R_b": 0.086413,
+      "dR": -0.06026
+     }
+    },
+    "p_perm": 0.004998
+   },
+   "motion_blur:1": {
+    "R_a": 0.996335,
+    "R_b": 0.969419,
+    "dR": 0.026916,
+    "ci95": [
+     -0.008473,
+     0.060308
+    ],
+    "p_signflip_exact": 0.392578,
+    "n_systems_negative": 6,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.959084,
+      "R_b": 0.898355,
+      "dR": 0.060729
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.914706,
+      "R_b": 0.966529,
+      "dR": -0.051824
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 1.090616,
+      "R_b": 1.054872,
+      "dR": 0.035744
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.96226,
+      "R_b": 0.991575,
+      "dR": -0.029315
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.978276,
+      "R_b": 0.981445,
+      "dR": -0.003169
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.274797,
+      "R_b": 1.048727,
+      "dR": 0.22607
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 1.002656,
+      "R_b": 1.007294,
+      "dR": -0.004638
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.884681,
+      "R_b": 0.77364,
+      "dR": 0.111041
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.982313,
+      "R_b": 1.007833,
+      "dR": -0.02552
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.913964,
+      "R_b": 0.963919,
+      "dR": -0.049955
+     }
+    },
+    "p_perm": 0.158921
+   },
+   "motion_blur:2": {
+    "R_a": 0.943488,
+    "R_b": 0.931277,
+    "dR": 0.012211,
+    "ci95": [
+     -0.030041,
+     0.052227
+    ],
+    "p_signflip_exact": 0.724609,
+    "n_systems_negative": 5,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.936747,
+      "R_b": 0.947023,
+      "dR": -0.010277
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.677821,
+      "R_b": 0.881914,
+      "dR": -0.204093
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 1.078241,
+      "R_b": 1.036984,
+      "dR": 0.041257
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.96887,
+      "R_b": 0.992996,
+      "dR": -0.024126
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.889757,
+      "R_b": 0.88789,
+      "dR": 0.001867
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.270566,
+      "R_b": 1.022724,
+      "dR": 0.247842
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.958184,
+      "R_b": 0.964084,
+      "dR": -0.0059
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.769517,
+      "R_b": 0.654873,
+      "dR": 0.114644
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.957441,
+      "R_b": 0.996851,
+      "dR": -0.03941
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.927736,
+      "R_b": 0.927432,
+      "dR": 0.000304
+     }
+    },
+    "p_perm": 0.581709
+   },
+   "motion_blur:3": {
+    "R_a": 0.713456,
+    "R_b": 0.790098,
+    "dR": -0.076642,
+    "ci95": [
+     -0.140991,
+     -0.00826
+    ],
+    "p_signflip_exact": 0.134766,
+    "n_systems_negative": 7,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.807572,
+      "R_b": 0.766952,
+      "dR": 0.04062
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.337058,
+      "R_b": 0.550482,
+      "dR": -0.213424
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.943316,
+      "R_b": 0.870129,
+      "dR": 0.073186
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.821366,
+      "R_b": 0.987223,
+      "dR": -0.165857
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.52825,
+      "R_b": 0.685183,
+      "dR": -0.156933
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.143637,
+      "R_b": 0.909146,
+      "dR": 0.234491
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.612054,
+      "R_b": 0.838154,
+      "dR": -0.226099
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.515641,
+      "R_b": 0.613135,
+      "dR": -0.097494
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.727153,
+      "R_b": 0.896487,
+      "dR": -0.169334
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.698517,
+      "R_b": 0.78409,
+      "dR": -0.085572
+     }
+    },
+    "p_perm": 0.024988
+   },
+   "motion_blur:4": {
+    "R_a": 0.211217,
+    "R_b": 0.322561,
+    "dR": -0.111345,
+    "ci95": [
+     -0.20512,
+     -0.016511
+    ],
+    "p_signflip_exact": 0.003906,
+    "n_systems_negative": 9,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.224908,
+      "R_b": 0.356844,
+      "dR": -0.131936
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.074365,
+      "R_b": 0.108809,
+      "dR": -0.034444
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.25324,
+      "R_b": 0.472743,
+      "dR": -0.219503
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.349993,
+      "R_b": 0.577385,
+      "dR": -0.227393
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.116387,
+      "R_b": 0.203243,
+      "dR": -0.086856
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.457474,
+      "R_b": 0.512493,
+      "dR": -0.055019
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.113836,
+      "R_b": 0.219362,
+      "dR": -0.105526
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.27239,
+      "R_b": 0.271712,
+      "dR": 0.000678
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.110383,
+      "R_b": 0.206907,
+      "dR": -0.096524
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.139189,
+      "R_b": 0.296116,
+      "dR": -0.156927
+     }
+    },
+    "p_perm": 0.005997
+   }
+  },
+  "chart_minus_table": {
+   "defocus_blur:1": {
+    "R_a": 0.984674,
+    "R_b": 0.976208,
+    "dR": 0.008466,
+    "ci95": [
+     -0.013094,
+     0.030394
+    ],
+    "p_signflip_exact": 0.701172,
+    "n_systems_negative": 6,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.975302,
+      "R_b": 0.99211,
+      "dR": -0.016808
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.748936,
+      "R_b": 0.759239,
+      "dR": -0.010302
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 1.107903,
+      "R_b": 1.014155,
+      "dR": 0.093748
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.982504,
+      "R_b": 1.002107,
+      "dR": -0.019603
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.965011,
+      "R_b": 0.964274,
+      "dR": 0.000737
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.287498,
+      "R_b": 1.139118,
+      "dR": 0.14838
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.967332,
+      "R_b": 1.009716,
+      "dR": -0.042385
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.880487,
+      "R_b": 0.873926,
+      "dR": 0.006561
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.984579,
+      "R_b": 0.992602,
+      "dR": -0.008024
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.947191,
+      "R_b": 1.01483,
+      "dR": -0.067639
+     }
+    },
+    "p_perm": 0.452774
+   },
+   "defocus_blur:2": {
+    "R_a": 0.825157,
+    "R_b": 0.796461,
+    "dR": 0.028696,
+    "ci95": [
+     -0.002671,
+     0.062284
+    ],
+    "p_signflip_exact": 0.220703,
+    "n_systems_negative": 4,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.874799,
+      "R_b": 0.87617,
+      "dR": -0.00137
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.427615,
+      "R_b": 0.417414,
+      "dR": 0.010201
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.997922,
+      "R_b": 0.889703,
+      "dR": 0.108219
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.881863,
+      "R_b": 0.849977,
+      "dR": 0.031886
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.706618,
+      "R_b": 0.746627,
+      "dR": -0.040009
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.131025,
+      "R_b": 0.978385,
+      "dR": 0.15264
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.734719,
+      "R_b": 0.805743,
+      "dR": -0.071024
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.871228,
+      "R_b": 0.791795,
+      "dR": 0.079433
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.834415,
+      "R_b": 0.800352,
+      "dR": 0.034063
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.791369,
+      "R_b": 0.808445,
+      "dR": -0.017076
+     }
+    },
+    "p_perm": 0.113443
+   },
+   "defocus_blur:3": {
+    "R_a": 0.310158,
+    "R_b": 0.319589,
+    "dR": -0.009431,
+    "ci95": [
+     -0.053702,
+     0.035827
+    ],
+    "p_signflip_exact": 0.332031,
+    "n_systems_negative": 6,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.382454,
+      "R_b": 0.385291,
+      "dR": -0.002837
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.11818,
+      "R_b": 0.156645,
+      "dR": -0.038465
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.403681,
+      "R_b": 0.39169,
+      "dR": 0.011991
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.371151,
+      "R_b": 0.380676,
+      "dR": -0.009525
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.251337,
+      "R_b": 0.310673,
+      "dR": -0.059336
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.502863,
+      "R_b": 0.461282,
+      "dR": 0.04158
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.227959,
+      "R_b": 0.243645,
+      "dR": -0.015686
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.267685,
+      "R_b": 0.299506,
+      "dR": -0.031821
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.260431,
+      "R_b": 0.256,
+      "dR": 0.004431
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.31584,
+      "R_b": 0.310486,
+      "dR": 0.005354
+     }
+    },
+    "p_perm": 0.718141
+   },
+   "defocus_blur:4": {
+    "R_a": 0.04676,
+    "R_b": 0.02754,
+    "dR": 0.01922,
+    "ci95": [
+     0.003077,
+     0.037306
+    ],
+    "p_signflip_exact": 0.003906,
+    "n_systems_negative": 1,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.074979,
+      "R_b": 0.038146,
+      "dR": 0.036833
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.034811,
+      "R_b": 0.01357,
+      "dR": 0.021241
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.065965,
+      "R_b": 0.037,
+      "dR": 0.028964
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.067852,
+      "R_b": 0.028891,
+      "dR": 0.038961
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.054931,
+      "R_b": 0.050755,
+      "dR": 0.004175
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.067385,
+      "R_b": 0.04642,
+      "dR": 0.020964
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.047868,
+      "R_b": 0.015417,
+      "dR": 0.032451
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.012508,
+      "R_b": 0.006262,
+      "dR": 0.006246
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.015145,
+      "R_b": 0.017005,
+      "dR": -0.001859
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.026153,
+      "R_b": 0.021935,
+      "dR": 0.004217
+     }
+    },
+    "p_perm": 0.02049
+   },
+   "motion_blur:1": {
+    "R_a": 0.996335,
+    "R_b": 1.006037,
+    "dR": -0.009702,
+    "ci95": [
+     -0.029944,
+     0.010269
+    ],
+    "p_signflip_exact": 0.496094,
+    "n_systems_negative": 7,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.959084,
+      "R_b": 0.977038,
+      "dR": -0.017954
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.914706,
+      "R_b": 0.921492,
+      "dR": -0.006786
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 1.090616,
+      "R_b": 1.0547,
+      "dR": 0.035916
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.96226,
+      "R_b": 1.025795,
+      "dR": -0.063535
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.978276,
+      "R_b": 0.987426,
+      "dR": -0.00915
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.274797,
+      "R_b": 1.210207,
+      "dR": 0.06459
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 1.002656,
+      "R_b": 0.999174,
+      "dR": 0.003482
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.884681,
+      "R_b": 0.898838,
+      "dR": -0.014157
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.982313,
+      "R_b": 0.984931,
+      "dR": -0.002617
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.913964,
+      "R_b": 1.000773,
+      "dR": -0.086809
+     }
+    },
+    "p_perm": 0.352824
+   },
+   "motion_blur:2": {
+    "R_a": 0.943488,
+    "R_b": 0.926748,
+    "dR": 0.01674,
+    "ci95": [
+     -0.006853,
+     0.039812
+    ],
+    "p_signflip_exact": 0.257812,
+    "n_systems_negative": 3,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.936747,
+      "R_b": 0.920349,
+      "dR": 0.016398
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.677821,
+      "R_b": 0.642242,
+      "dR": 0.035579
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 1.078241,
+      "R_b": 1.026816,
+      "dR": 0.051425
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.96887,
+      "R_b": 0.992152,
+      "dR": -0.023282
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.889757,
+      "R_b": 0.870037,
+      "dR": 0.01972
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.270566,
+      "R_b": 1.160235,
+      "dR": 0.110331
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.958184,
+      "R_b": 0.967411,
+      "dR": -0.009226
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.769517,
+      "R_b": 0.761366,
+      "dR": 0.008151
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.957441,
+      "R_b": 0.956533,
+      "dR": 0.000909
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.927736,
+      "R_b": 0.970336,
+      "dR": -0.0426
+     }
+    },
+    "p_perm": 0.191404
+   },
+   "motion_blur:3": {
+    "R_a": 0.713456,
+    "R_b": 0.688693,
+    "dR": 0.024763,
+    "ci95": [
+     -0.010139,
+     0.058934
+    ],
+    "p_signflip_exact": 0.341797,
+    "n_systems_negative": 5,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.807572,
+      "R_b": 0.769114,
+      "dR": 0.038458
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.337058,
+      "R_b": 0.316027,
+      "dR": 0.021032
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.943316,
+      "R_b": 0.854319,
+      "dR": 0.088997
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.821366,
+      "R_b": 0.837099,
+      "dR": -0.015733
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.52825,
+      "R_b": 0.539144,
+      "dR": -0.010894
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 1.143637,
+      "R_b": 0.95351,
+      "dR": 0.190126
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.612054,
+      "R_b": 0.641199,
+      "dR": -0.029145
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.515641,
+      "R_b": 0.545013,
+      "dR": -0.029372
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.727153,
+      "R_b": 0.714989,
+      "dR": 0.012164
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.698517,
+      "R_b": 0.716521,
+      "dR": -0.018004
+     }
+    },
+    "p_perm": 0.202399
+   },
+   "motion_blur:4": {
+    "R_a": 0.211217,
+    "R_b": 0.183072,
+    "dR": 0.028145,
+    "ci95": [
+     -0.005968,
+     0.064347
+    ],
+    "p_signflip_exact": 0.007812,
+    "n_systems_negative": 2,
+    "n_systems": 10,
+    "per_system": {
+     "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": {
+      "R_a": 0.224908,
+      "R_b": 0.225053,
+      "dR": -0.000145
+     },
+     "ModernVBERT/colmodernvbert": {
+      "R_a": 0.074365,
+      "R_b": 0.032998,
+      "dR": 0.041367
+     },
+     "MrLight/dse-qwen2-2b-mrl-v1": {
+      "R_a": 0.25324,
+      "R_b": 0.237303,
+      "dR": 0.015937
+     },
+     "OpenSearch-AI/Ops-Colqwen3-4B": {
+      "R_a": 0.349993,
+      "R_b": 0.314759,
+      "dR": 0.035234
+     },
+     "vidore/colpali-v1.3": {
+      "R_a": 0.116387,
+      "R_b": 0.082243,
+      "dR": 0.034144
+     },
+     "vidore/colqwen2-v1.0": {
+      "R_a": 0.457474,
+      "R_b": 0.36732,
+      "dR": 0.090154
+     },
+     "vidore/colqwen2.5-v0.2": {
+      "R_a": 0.113836,
+      "R_b": 0.101246,
+      "dR": 0.01259
+     },
+     "Qwen/Qwen3-VL-Embedding-2B": {
+      "R_a": 0.27239,
+      "R_b": 0.225009,
+      "dR": 0.047381
+     },
+     "jinaai/jina-embeddings-v4#multi": {
+      "R_a": 0.110383,
+      "R_b": 0.114869,
+      "dR": -0.004486
+     },
+     "jinaai/jina-embeddings-v4#single": {
+      "R_a": 0.139189,
+      "R_b": 0.129919,
+      "dR": 0.00927
+     }
+    },
+    "p_perm": 0.143428
+   }
+  },
+  "ocr_did_chart_minus_text": {
+   "ocr/bm25-tesseract|defocus_blur:1": {
+    "ocr_chart_minus_text": -0.391807,
+    "v10_chart_minus_text": 0.013196,
+    "did": -0.405003
+   },
+   "ocr/bm25-tesseract|defocus_blur:2": {
+    "ocr_chart_minus_text": -0.385632,
+    "v10_chart_minus_text": -0.039543,
+    "did": -0.346089
+   },
+   "ocr/bm25-tesseract|defocus_blur:3": {
+    "ocr_chart_minus_text": -0.004541,
+    "v10_chart_minus_text": -0.244975,
+    "did": 0.240434
+   },
+   "ocr/bm25-tesseract|defocus_blur:4": {
+    "ocr_chart_minus_text": 0.0,
+    "v10_chart_minus_text": -0.060324,
+    "did": 0.060324
+   },
+   "ocr/bm25-tesseract|motion_blur:4": {
+    "ocr_chart_minus_text": 0.0,
+    "v10_chart_minus_text": -0.111345,
+    "did": 0.111345
+   },
+   "ocr/bm25-tesseract|ink_bleed:4": {
+    "ocr_chart_minus_text": -0.076807,
+    "v10_chart_minus_text": -0.165983,
+    "did": 0.089176
+   },
+   "ocr/bm25-surya|defocus_blur:1": {
+    "ocr_chart_minus_text": 0.027105,
+    "v10_chart_minus_text": 0.013196,
+    "did": 0.013909
+   },
+   "ocr/bm25-surya|defocus_blur:2": {
+    "ocr_chart_minus_text": -0.029176,
+    "v10_chart_minus_text": -0.039543,
+    "did": 0.010367
+   },
+   "ocr/bm25-surya|defocus_blur:3": {
+    "ocr_chart_minus_text": -0.529542,
+    "v10_chart_minus_text": -0.244975,
+    "did": -0.284567
+   },
+   "ocr/bm25-surya|defocus_blur:4": {
+    "ocr_chart_minus_text": -0.010445,
+    "v10_chart_minus_text": -0.060324,
+    "did": 0.049879
+   },
+   "ocr/bm25-surya|motion_blur:4": {
+    "ocr_chart_minus_text": -0.063337,
+    "v10_chart_minus_text": -0.111345,
+    "did": 0.048007
+   },
+   "ocr/bm25-surya|ink_bleed:4": {
+    "ocr_chart_minus_text": -0.147915,
+    "v10_chart_minus_text": -0.165983,
+    "did": 0.018068
+   },
+   "ocr/bge-m3-surya|defocus_blur:1": {
+    "ocr_chart_minus_text": -0.015054,
+    "v10_chart_minus_text": 0.013196,
+    "did": -0.028251
+   },
+   "ocr/bge-m3-surya|defocus_blur:2": {
+    "ocr_chart_minus_text": -0.087684,
+    "v10_chart_minus_text": -0.039543,
+    "did": -0.048141
+   },
+   "ocr/bge-m3-surya|defocus_blur:3": {
+    "ocr_chart_minus_text": -0.47941,
+    "v10_chart_minus_text": -0.244975,
+    "did": -0.234435
+   },
+   "ocr/bge-m3-surya|defocus_blur:4": {
+    "ocr_chart_minus_text": -0.008161,
+    "v10_chart_minus_text": -0.060324,
+    "did": 0.052162
+   },
+   "ocr/bge-m3-surya|motion_blur:4": {
+    "ocr_chart_minus_text": -0.045012,
+    "v10_chart_minus_text": -0.111345,
+    "did": 0.066333
+   },
+   "ocr/bge-m3-surya|ink_bleed:4": {
+    "ocr_chart_minus_text": -0.010289,
+    "v10_chart_minus_text": -0.165983,
+    "did": 0.155694
+   }
+  },
+  "q_bh": {
+   "chart-table|defocus_blur:3": 0.718141,
+   "chart-text|motion_blur:2": 0.615927,
+   "chart-text|defocus_blur:1": 0.615927,
+   "chart-table|defocus_blur:1": 0.543328,
+   "chart-table|motion_blur:1": 0.45363,
+   "chart-text|defocus_blur:2": 0.2927,
+   "chart-table|motion_blur:3": 0.2927,
+   "chart-table|motion_blur:2": 0.2927,
+   "chart-text|motion_blur:1": 0.286057,
+   "chart-table|motion_blur:4": 0.286057,
+   "chart-table|defocus_blur:2": 0.255247,
+   "chart-text|motion_blur:3": 0.064254,
+   "chart-table|defocus_blur:4": 0.061469,
+   "chart-text|motion_blur:4": 0.021589,
+   "chart-text|defocus_blur:4": 0.021589,
+   "table-text|motion_blur:4": 0.002999,
+   "table-text|defocus_blur:3": 0.002999,
+   "chart-text|defocus_blur:3": 0.002999
+  },
+  "ladders": {
+   "defocus_blur": {
+    "s1": {
+     "chart_figure_label": 0.984674,
+     "visual_only": 0.79955,
+     "table_cell": 0.976208,
+     "body_text": 0.971478
+    },
+    "s2": {
+     "chart_figure_label": 0.825157,
+     "visual_only": 0.830329,
+     "table_cell": 0.796461,
+     "body_text": 0.8647
+    },
+    "s3": {
+     "chart_figure_label": 0.310158,
+     "visual_only": 0.29486,
+     "table_cell": 0.319589,
+     "body_text": 0.555133
+    },
+    "s4": {
+     "chart_figure_label": 0.04676,
+     "visual_only": 0.07155,
+     "table_cell": 0.02754,
+     "body_text": 0.107083
+    }
+   },
+   "motion_blur": {
+    "s1": {
+     "chart_figure_label": 0.996335,
+     "visual_only": 0.932675,
+     "table_cell": 1.006037,
+     "body_text": 0.969419
+    },
+    "s2": {
+     "chart_figure_label": 0.943488,
+     "visual_only": 0.919286,
+     "table_cell": 0.926748,
+     "body_text": 0.931277
+    },
+    "s3": {
+     "chart_figure_label": 0.713456,
+     "visual_only": 0.627146,
+     "table_cell": 0.688693,
+     "body_text": 0.790098
+    },
+    "s4": {
+     "chart_figure_label": 0.211217,
+     "visual_only": 0.196446,
+     "table_cell": 0.183072,
+     "body_text": 0.322561
+    }
+   },
+   "ink_bleed": {
+    "s1": {
+     "chart_figure_label": 1.026251,
+     "visual_only": 0.947583,
+     "table_cell": 1.032245,
+     "body_text": 1.011487
+    },
+    "s2": {
+     "chart_figure_label": 1.017048,
+     "visual_only": 0.950296,
+     "table_cell": 1.011567,
+     "body_text": 1.011715
+    },
+    "s3": {
+     "chart_figure_label": 0.939656,
+     "visual_only": 0.882399,
+     "table_cell": 0.910558,
+     "body_text": 0.944053
+    },
+    "s4": {
+     "chart_figure_label": 0.384407,
+     "visual_only": 0.351441,
+     "table_cell": 0.37311,
+     "body_text": 0.55039
+    }
+   }
+  },
+  "sensitivity_reviewed_200": {
+   "model_labels": {
+    "defocus_blur:3": -0.19382,
+    "motion_blur:4": -0.070925,
+    "n_table": 142,
+    "n_text": 8,
+    "n_chart": 50
+   },
+   "author_labels": {
+    "defocus_blur:3": -0.158973,
+    "motion_blur:4": -0.033522,
+    "n_table": 164,
+    "n_text": 12,
+    "n_chart": 24
+   }
+  }
+ }
+}

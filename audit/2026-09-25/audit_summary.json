@@ -1,0 +1,49 @@
+{
+  "audited_at": "2026-09-25T23:47:47.988403+00:00",
+  "out_dir": "audit\\2026-09-25",
+  "rows": [
+    {
+      "subset_key": "vidore_v3_finance_en",
+      "hf_repo": "vidore/vidore_v3_finance_en",
+      "tier": "loader_only",
+      "registry_expected_license_tag": "cc-by-4.0",
+      "audited_at": "2026-09-25T23:47:47.212131+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "cc-by-4.0"
+      ],
+      "revision_sha": "7f432c176d82e27546501ad8064a713ac3071809",
+      "last_modified": "2026-01-15T07:49:09+00:00",
+      "gated": false,
+      "downloads": 2555,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "cc-by-4.0"
+      ],
+      "likes": 17
+    },
+    {
+      "subset_key": "realmmrag_finslides",
+      "hf_repo": "ibm-research/REAL-MM-RAG_FinSlides",
+      "tier": "loader_only",
+      "registry_expected_license_tag": "cdla-permissive-2.0",
+      "audited_at": "2026-09-25T23:47:47.762868+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "cdla-permissive-2.0"
+      ],
+      "revision_sha": "a4fafbf2868cddcc79c4ee522e59b8f8b993cdde",
+      "last_modified": "2025-03-16T05:31:22+00:00",
+      "gated": false,
+      "downloads": 146,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "cdla-permissive-2.0"
+      ],
+      "likes": 2
+    }
+  ],
+  "skipped_no_hf_repo": []
+}

@@ -1,0 +1,764 @@
+{
+ "schema": "degradis.ws_c.query_check.v1.marks",
+ "set": "real_template",
+ "title": "WS-C real-template query check (FinSlides)",
+ "sample_seed": 20260926,
+ "exported_at": "2026-09-30T03:11:27.400Z",
+ "counts": {
+  "ok": 92,
+  "ambiguous": 7,
+  "wrong": 1,
+  "unmarked": 0
+ },
+ "marks": [
+  {
+   "n": 1,
+   "qid": "realmmrag_finslides_q00031",
+   "mark": "wrong",
+   "note": "Both page can answer the question, but the answer is actually wrong | Changed ambiguous -> wrong on 2026-09-30 by the author after reviewing the ambiguous marks with Claude: the currency and base cells for the \"Other (income)/expense\" row are empty on both slides, so the right slide cannot answer the question.",
+   "updated": "2026-09-30T03:25:00Z"
+  },
+  {
+   "n": 2,
+   "qid": "realmmrag_finslides_q00040",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:03:44.845Z"
+  },
+  {
+   "n": 3,
+   "qid": "realmmrag_finslides_q00052",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:04:18.642Z"
+  },
+  {
+   "n": 4,
+   "qid": "realmmrag_finslides_q00054",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:04:40.686Z"
+  },
+  {
+   "n": 5,
+   "qid": "realmmrag_finslides_q00056",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:05:16.008Z"
+  },
+  {
+   "n": 6,
+   "qid": "realmmrag_finslides_q00062",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:06:13.171Z"
+  },
+  {
+   "n": 7,
+   "qid": "realmmrag_finslides_q00063",
+   "mark": "ok",
+   "note": "Changed ambiguous -> ok on 2026-09-30 by the author after reviewing the ambiguous marks with Claude: only the 1Q13 slide has 1Q13 figures (total signings $16.9B; the 2Q13 look-alike shows $16.4B); the wording mixes up backlog and signings but still points to the right slide.",
+   "updated": "2026-09-30T03:25:00Z"
+  },
+  {
+   "n": 8,
+   "qid": "realmmrag_finslides_q00064",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:08:34.277Z"
+  },
+  {
+   "n": 9,
+   "qid": "realmmrag_finslides_q00065",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:08:47.784Z"
+  },
+  {
+   "n": 10,
+   "qid": "realmmrag_finslides_q00083",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:09:05.474Z"
+  },
+  {
+   "n": 11,
+   "qid": "realmmrag_finslides_q00101",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:09:27.914Z"
+  },
+  {
+   "n": 12,
+   "qid": "realmmrag_finslides_q00102",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:10:09.790Z"
+  },
+  {
+   "n": 13,
+   "qid": "realmmrag_finslides_q00103",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:10:22.505Z"
+  },
+  {
+   "n": 14,
+   "qid": "realmmrag_finslides_q00104",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:10:34.861Z"
+  },
+  {
+   "n": 15,
+   "qid": "realmmrag_finslides_q00107",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:10:48.356Z"
+  },
+  {
+   "n": 16,
+   "qid": "realmmrag_finslides_q00108",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:11:05.583Z"
+  },
+  {
+   "n": 17,
+   "qid": "realmmrag_finslides_q00109",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:11:24.470Z"
+  },
+  {
+   "n": 18,
+   "qid": "realmmrag_finslides_q00127",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:11:22.627Z"
+  },
+  {
+   "n": 19,
+   "qid": "realmmrag_finslides_q00128",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:11:43.296Z"
+  },
+  {
+   "n": 20,
+   "qid": "realmmrag_finslides_q00129",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:12:24.184Z"
+  },
+  {
+   "n": 21,
+   "qid": "realmmrag_finslides_q00130",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:13:24.738Z"
+  },
+  {
+   "n": 22,
+   "qid": "realmmrag_finslides_q00143",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:13:33.813Z"
+  },
+  {
+   "n": 23,
+   "qid": "realmmrag_finslides_q00193",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:14:05.802Z"
+  },
+  {
+   "n": 24,
+   "qid": "realmmrag_finslides_q00206",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:14:55.435Z"
+  },
+  {
+   "n": 25,
+   "qid": "realmmrag_finslides_q00208",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:15:00.236Z"
+  },
+  {
+   "n": 26,
+   "qid": "realmmrag_finslides_q00210",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:15:14.020Z"
+  },
+  {
+   "n": 27,
+   "qid": "realmmrag_finslides_q00230",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:15:25.146Z"
+  },
+  {
+   "n": 28,
+   "qid": "realmmrag_finslides_q00231",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:15:38.312Z"
+  },
+  {
+   "n": 29,
+   "qid": "realmmrag_finslides_q00258",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:16:03.485Z"
+  },
+  {
+   "n": 30,
+   "qid": "realmmrag_finslides_q00263",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:18:43.698Z"
+  },
+  {
+   "n": 31,
+   "qid": "realmmrag_finslides_q00276",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:19:09.405Z"
+  },
+  {
+   "n": 32,
+   "qid": "realmmrag_finslides_q00285",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:19:19.379Z"
+  },
+  {
+   "n": 33,
+   "qid": "realmmrag_finslides_q00286",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:19:46.554Z"
+  },
+  {
+   "n": 34,
+   "qid": "realmmrag_finslides_q00288",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:20:06.580Z"
+  },
+  {
+   "n": 35,
+   "qid": "realmmrag_finslides_q00301",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:20:23.670Z"
+  },
+  {
+   "n": 36,
+   "qid": "realmmrag_finslides_q00313",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:20:29.427Z"
+  },
+  {
+   "n": 37,
+   "qid": "realmmrag_finslides_q00336",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:20:33.513Z"
+  },
+  {
+   "n": 38,
+   "qid": "realmmrag_finslides_q00338",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:20:56.877Z"
+  },
+  {
+   "n": 39,
+   "qid": "realmmrag_finslides_q00374",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:21:06.097Z"
+  },
+  {
+   "n": 40,
+   "qid": "realmmrag_finslides_q00383",
+   "mark": "ambiguous",
+   "note": "Other pages can also incorrectly be retrieved and give the same answer",
+   "updated": "2026-09-30T02:22:06.833Z"
+  },
+  {
+   "n": 41,
+   "qid": "realmmrag_finslides_q00384",
+   "mark": "ambiguous",
+   "note": "Other pages can also incorrectly be retrieved and give the same answer",
+   "updated": "2026-09-30T02:22:18.586Z"
+  },
+  {
+   "n": 42,
+   "qid": "realmmrag_finslides_q00404",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:22:47.427Z"
+  },
+  {
+   "n": 43,
+   "qid": "realmmrag_finslides_q00412",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:25:31.977Z"
+  },
+  {
+   "n": 44,
+   "qid": "realmmrag_finslides_q00512",
+   "mark": "ambiguous",
+   "note": "The other 2 pages can be incorrectly retrieved and give the correct answer",
+   "updated": "2026-09-30T02:26:10.185Z"
+  },
+  {
+   "n": 45,
+   "qid": "realmmrag_finslides_q00513",
+   "mark": "ok",
+   "note": "The other 2 pages can be incorrectly retrieved and give the correct answer | Changed ambiguous -> ok on 2026-09-30 by the author after reviewing the ambiguous marks with Claude: the question names FY2024; the look-alike slide is about FY2023, and the ~0.5 pts matches only by chance.",
+   "updated": "2026-09-30T03:25:00Z"
+  },
+  {
+   "n": 46,
+   "qid": "realmmrag_finslides_q00521",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:28:10.629Z"
+  },
+  {
+   "n": 47,
+   "qid": "realmmrag_finslides_q00530",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:30:01.495Z"
+  },
+  {
+   "n": 48,
+   "qid": "realmmrag_finslides_q00533",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:30:13.024Z"
+  },
+  {
+   "n": 49,
+   "qid": "realmmrag_finslides_q00542",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:30:42.325Z"
+  },
+  {
+   "n": 50,
+   "qid": "realmmrag_finslides_q00546",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:30:56.429Z"
+  },
+  {
+   "n": 51,
+   "qid": "realmmrag_finslides_q00547",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:31:18.374Z"
+  },
+  {
+   "n": 52,
+   "qid": "realmmrag_finslides_q00559",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:34:52.359Z"
+  },
+  {
+   "n": 53,
+   "qid": "realmmrag_finslides_q00562",
+   "mark": "ambiguous",
+   "note": "",
+   "updated": "2026-09-30T02:39:35.137Z"
+  },
+  {
+   "n": 54,
+   "qid": "realmmrag_finslides_q00564",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:40:05.482Z"
+  },
+  {
+   "n": 55,
+   "qid": "realmmrag_finslides_q00565",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:40:21.677Z"
+  },
+  {
+   "n": 56,
+   "qid": "realmmrag_finslides_q00566",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:42:24.414Z"
+  },
+  {
+   "n": 57,
+   "qid": "realmmrag_finslides_q00567",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:43:01.210Z"
+  },
+  {
+   "n": 58,
+   "qid": "realmmrag_finslides_q00589",
+   "mark": "ok",
+   "note": "The slide retrieved is correct, though the reference answer is wrong. It should be 65% (Main + ITS + GTS Outsourcing)",
+   "updated": "2026-09-30T02:49:10.482Z"
+  },
+  {
+   "n": 59,
+   "qid": "realmmrag_finslides_q00594",
+   "mark": "ambiguous",
+   "note": "Though the header says fourth quarter of 2014, the slide still shows 2015 expectaions",
+   "updated": "2026-09-30T02:51:16.570Z"
+  },
+  {
+   "n": 60,
+   "qid": "realmmrag_finslides_q00598",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:52:23.523Z"
+  },
+  {
+   "n": 61,
+   "qid": "realmmrag_finslides_q00614",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:52:49.669Z"
+  },
+  {
+   "n": 62,
+   "qid": "realmmrag_finslides_q00616",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:53:00.136Z"
+  },
+  {
+   "n": 63,
+   "qid": "realmmrag_finslides_q00618",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:54:51.732Z"
+  },
+  {
+   "n": 64,
+   "qid": "realmmrag_finslides_q00620",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:55:20.207Z"
+  },
+  {
+   "n": 65,
+   "qid": "realmmrag_finslides_q00630",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:55:30.025Z"
+  },
+  {
+   "n": 66,
+   "qid": "realmmrag_finslides_q00660",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:55:38.602Z"
+  },
+  {
+   "n": 67,
+   "qid": "realmmrag_finslides_q00701",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:55:57.602Z"
+  },
+  {
+   "n": 68,
+   "qid": "realmmrag_finslides_q00711",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:56:38.846Z"
+  },
+  {
+   "n": 69,
+   "qid": "realmmrag_finslides_q00716",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:57:07.304Z"
+  },
+  {
+   "n": 70,
+   "qid": "realmmrag_finslides_q00718",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:57:58.930Z"
+  },
+  {
+   "n": 71,
+   "qid": "realmmrag_finslides_q00724",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:58:08.267Z"
+  },
+  {
+   "n": 72,
+   "qid": "realmmrag_finslides_q00771",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:58:25.238Z"
+  },
+  {
+   "n": 73,
+   "qid": "realmmrag_finslides_q00794",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:58:39.750Z"
+  },
+  {
+   "n": 74,
+   "qid": "realmmrag_finslides_q00795",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:59:18.452Z"
+  },
+  {
+   "n": 75,
+   "qid": "realmmrag_finslides_q00803",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:59:29.152Z"
+  },
+  {
+   "n": 76,
+   "qid": "realmmrag_finslides_q00804",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T02:59:41.914Z"
+  },
+  {
+   "n": 77,
+   "qid": "realmmrag_finslides_q00809",
+   "mark": "ok",
+   "note": "Both can be retrieved with the same answer | Changed ambiguous -> ok on 2026-09-30 by the author after reviewing the ambiguous marks with Claude: the right slide shows (0.2) for 3Q12; the look-alike shows +0.2 for 2Q12.",
+   "updated": "2026-09-30T03:25:00Z"
+  },
+  {
+   "n": 78,
+   "qid": "realmmrag_finslides_q00823",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:01:35.458Z"
+  },
+  {
+   "n": 79,
+   "qid": "realmmrag_finslides_q00825",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:01:56.001Z"
+  },
+  {
+   "n": 80,
+   "qid": "realmmrag_finslides_q00828",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:02:07.313Z"
+  },
+  {
+   "n": 81,
+   "qid": "realmmrag_finslides_q00831",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:02:21.945Z"
+  },
+  {
+   "n": 82,
+   "qid": "realmmrag_finslides_q00847",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:02:34.075Z"
+  },
+  {
+   "n": 83,
+   "qid": "realmmrag_finslides_q00854",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:02:48.425Z"
+  },
+  {
+   "n": 84,
+   "qid": "realmmrag_finslides_q00857",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:03:04.078Z"
+  },
+  {
+   "n": 85,
+   "qid": "realmmrag_finslides_q00859",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:03:15.109Z"
+  },
+  {
+   "n": 86,
+   "qid": "realmmrag_finslides_q00871",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:03:57.698Z"
+  },
+  {
+   "n": 87,
+   "qid": "realmmrag_finslides_q00876",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:04:18.478Z"
+  },
+  {
+   "n": 88,
+   "qid": "realmmrag_finslides_q00879",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:04:48.272Z"
+  },
+  {
+   "n": 89,
+   "qid": "realmmrag_finslides_q00880",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:05:06.440Z"
+  },
+  {
+   "n": 90,
+   "qid": "realmmrag_finslides_q00881",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:05:16.322Z"
+  },
+  {
+   "n": 91,
+   "qid": "realmmrag_finslides_q00889",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:05:30.174Z"
+  },
+  {
+   "n": 92,
+   "qid": "realmmrag_finslides_q00898",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:06:36.409Z"
+  },
+  {
+   "n": 93,
+   "qid": "realmmrag_finslides_q00900",
+   "mark": "ok",
+   "note": "All three slides can be retrieved to give the same answer | Changed ambiguous -> ok on 2026-09-30 by the author after reviewing the ambiguous marks with Claude: dividends were about $1.5B every quarter, but only the 3Q20 slide has a Q3 2020 column.",
+   "updated": "2026-09-30T03:25:00Z"
+  },
+  {
+   "n": 94,
+   "qid": "realmmrag_finslides_q00934",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:08:15.132Z"
+  },
+  {
+   "n": 95,
+   "qid": "realmmrag_finslides_q00969",
+   "mark": "ambiguous",
+   "note": "Both slides can be retrieved to answer the question",
+   "updated": "2026-09-30T03:08:59.616Z"
+  },
+  {
+   "n": 96,
+   "qid": "realmmrag_finslides_q00992",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:09:34.747Z"
+  },
+  {
+   "n": 97,
+   "qid": "realmmrag_finslides_q01003",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:09:53.999Z"
+  },
+  {
+   "n": 98,
+   "qid": "realmmrag_finslides_q01035",
+   "mark": "ambiguous",
+   "note": "Both slides can be retrieved to give the answer",
+   "updated": "2026-09-30T03:10:27.658Z"
+  },
+  {
+   "n": 99,
+   "qid": "realmmrag_finslides_q01049",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:10:43.895Z"
+  },
+  {
+   "n": 100,
+   "qid": "realmmrag_finslides_q01051",
+   "mark": "ok",
+   "note": "",
+   "updated": "2026-09-30T03:11:05.986Z"
+  }
+ ],
+ "revision": {
+  "revised_at": "2026-09-30T03:25:00Z",
+  "by": "the author, after reviewing the 12 ambiguous marks with Claude (2026-09-30)",
+  "original_export_sha256": "645feddf1f1bbca9b9769628245123d767968f748356cce95b9df9e6963de858",
+  "original_counts": {
+   "ok": 88,
+   "ambiguous": 12,
+   "wrong": 0,
+   "unmarked": 0
+  },
+  "rule": "Ambiguous when someone holding only the look-alike slide could honestly answer the question (a fact that does not change between quarters, or no quarter named); OK when the question names a quarter and the look-alike only has other quarters' numbers, even if a number happens to match.",
+  "changes": [
+   {
+    "n": 1,
+    "qid": "realmmrag_finslides_q00031",
+    "from": "ambiguous",
+    "to": "wrong",
+    "reason": "the currency and base cells for the \"Other (income)/expense\" row are empty on both slides, so the right slide cannot answer the question."
+   },
+   {
+    "n": 7,
+    "qid": "realmmrag_finslides_q00063",
+    "from": "ambiguous",
+    "to": "ok",
+    "reason": "only the 1Q13 slide has 1Q13 figures (total signings $16.9B; the 2Q13 look-alike shows $16.4B); the wording mixes up backlog and signings but still points to the right slide."
+   },
+   {
+    "n": 45,
+    "qid": "realmmrag_finslides_q00513",
+    "from": "ambiguous",
+    "to": "ok",
+    "reason": "the question names FY2024; the look-alike slide is about FY2023, and the ~0.5 pts matches only by chance."
+   },
+   {
+    "n": 77,
+    "qid": "realmmrag_finslides_q00809",
+    "from": "ambiguous",
+    "to": "ok",
+    "reason": "the right slide shows (0.2) for 3Q12; the look-alike shows +0.2 for 2Q12."
+   },
+   {
+    "n": 93,
+    "qid": "realmmrag_finslides_q00900",
+    "from": "ambiguous",
+    "to": "ok",
+    "reason": "dividends were about $1.5B every quarter, but only the 3Q20 slide has a Q3 2020 column."
+   }
+  ]
+ }
+}

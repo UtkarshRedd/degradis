@@ -1,0 +1,126 @@
+{
+  "subset_key": "arxivqa",
+  "hf_repo": "vidore/arxivqa_test_subsampled",
+  "tier": "loader_only",
+  "registry_expected_license_tag": "cc-by-sa-4.0",
+  "audited_at": "2026-07-02T01:39:04.117198+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "cc-by-sa-4.0"
+  ],
+  "revision_sha": "b8a106812c8682bab08935cf5d1b4566c82562de",
+  "last_modified": "2025-06-20T15:48:48+00:00",
+  "gated": false,
+  "downloads": 2294,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "cc-by-sa-4.0"
+  ],
+  "likes": 4,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "language:en",
+    "license:cc-by-sa-4.0",
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2403.00231",
+    "region:us",
+    "Figures",
+    "multimodal-retrieval",
+    "QA",
+    "Visual QA"
+  ],
+  "card_yaml": {
+    "language": [
+      "en"
+    ],
+    "license": "cc-by-sa-4.0",
+    "size_categories": [
+      "n<1K"
+    ],
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "pretty_name": "Creative Commons Attribution-ShareAlike 4.0 International License",
+    "dataset_info": {
+      "features": [
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "options",
+          "dtype": "string"
+        },
+        {
+          "name": "answer",
+          "dtype": "string"
+        },
+        {
+          "name": "page",
+          "dtype": "string"
+        },
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 90440203,
+          "num_examples": 500
+        }
+      ],
+      "download_size": 77173415,
+      "dataset_size": 90440203
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Figures",
+      "multimodal-retrieval",
+      "QA",
+      "Visual QA"
+    ]
+  },
+  "card_sha256": "9e18aaefd65be38c97004d04cc9902b46befcf60cf39ad9c8f320a8170570cbf",
+  "registry_upstream_note": "HF cc-by-sa-4.0 tag conflicts with upstream arXiv-figure rights (no license filtering upstream) — loader-only, NOT a copyleft shard",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

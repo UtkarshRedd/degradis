@@ -1,0 +1,98 @@
+{
+  "subset_key": "realmmrag_finslides",
+  "hf_repo": "ibm-research/REAL-MM-RAG_FinSlides",
+  "tier": "loader_only",
+  "registry_expected_license_tag": "cdla-permissive-2.0",
+  "audited_at": "2026-09-25T23:47:47.762868+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "cdla-permissive-2.0"
+  ],
+  "revision_sha": "a4fafbf2868cddcc79c4ee522e59b8f8b993cdde",
+  "last_modified": "2025-03-16T05:31:22+00:00",
+  "gated": false,
+  "downloads": 146,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "cdla-permissive-2.0"
+  ],
+  "likes": 2,
+  "private": false,
+  "repo_tags": [
+    "license:cdla-permissive-2.0",
+    "size_categories:1K<n<10K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2502.12342",
+    "region:us"
+  ],
+  "card_yaml": {
+    "license": "cdla-permissive-2.0",
+    "dataset_info": {
+      "features": [
+        {
+          "name": "id",
+          "dtype": "int64"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "rephrase_level_1",
+          "dtype": "string"
+        },
+        {
+          "name": "rephrase_level_2",
+          "dtype": "string"
+        },
+        {
+          "name": "rephrase_level_3",
+          "dtype": "string"
+        },
+        {
+          "name": "answer",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 370037933.875,
+          "num_examples": 2593
+        }
+      ],
+      "download_size": 327783423,
+      "dataset_size": 370037933.875
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ]
+  },
+  "card_sha256": "c808c10be7c4c9a587cc9a929b607e94dd1efce15774da4d80c7d78ea5855fb0",
+  "registry_upstream_note": "REAL-MM-RAG FinSlides (IBM Research): 65 IBM quarterly earnings-chart decks 2008-2024, CDLA-Permissive-2.0 on the card, no redistribution restriction stated; loader-only under the v1.1 policy. Queries are VLM-written (Pixtral-12B, LLM-filtered) with three rephrase levels and exactly one verified gold page each (no evidence-element labels). Quarterly decks reuse slides, so unlabelled near-duplicate positives are possible: the export's duplicate-slide audit (duplicate_audit.json) must be reviewed before the split is frozen",
+  "registry_hf_revision_pinned": "a4fafbf2868cddcc79c4ee522e59b8f8b993cdde",
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

@@ -1,0 +1,33 @@
+{
+ "note": "twenty-fifth note on PS-D.f: the two jina-v4 control cells computed at page batch 16 (v11a4-p1 D1, v11a4-p2 template collapse) against the stored batch-4 cells (v11a4b-p1); descriptive, outside the store",
+ "cells": [
+  {
+   "model_id": "jinaai/jina-embeddings-v4#multi",
+   "subset": "template_collapse_v1_1",
+   "ndcg5_batch16": 0.6199119911179353,
+   "ndcg5_batch4": 0.6205570340449482,
+   "diff": -0.000645042927012951
+  },
+  {
+   "model_id": "jinaai/jina-embeddings-v4#multi",
+   "subset": "vidore_v3_finance_en",
+   "ndcg5_batch16": 0.5970787965290595,
+   "ndcg5_batch4": 0.596218364856762,
+   "diff": 0.0008604316722974348
+  },
+  {
+   "model_id": "jinaai/jina-embeddings-v4#single",
+   "subset": "template_collapse_v1_1",
+   "ndcg5_batch16": 0.22791208570431323,
+   "ndcg5_batch4": 0.22787186121177957,
+   "diff": 4.022449253365812e-05
+  },
+  {
+   "model_id": "jinaai/jina-embeddings-v4#single",
+   "subset": "vidore_v3_finance_en",
+   "ndcg5_batch16": 0.4833333400248366,
+   "ndcg5_batch4": 0.48731031971419714,
+   "diff": -0.00397697968936056
+  }
+ ]
+}

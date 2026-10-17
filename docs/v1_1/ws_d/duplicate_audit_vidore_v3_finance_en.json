@@ -1,0 +1,1742 @@
+{
+  "subset": "vidore_v3_finance_en",
+  "pages": 2942,
+  "documents": 6,
+  "method": {
+    "exact": "pixel_checksum equality across distinct dedup keys (never merged)",
+    "phash": "64-bit DCT hash of the 32x32 grey thumbnail (DC dropped), Hamming <= 6",
+    "gray_mse": "MSE between 64x64 grey thumbnails in [0,1], <= 0.002",
+    "changed_fraction": "full-resolution fraction of pixels with |grey delta| > 32 on the 10000 most thumbnail-similar pairs (near-equal sizes resampled: aspect ratio within 1.5 %, width within 5 %); classes: exact, visually_identical (< 0.001), template_sibling (< 0.02), similar_layout, different_size, not_measured",
+    "fullres_pairs_measured": 10000,
+    "fullres_pair_cap": 10000,
+    "fullres_pairs_truncated": true
+  },
+  "exact_duplicates": {
+    "pages_pixel_identical_to_another_key": 13,
+    "groups": 4,
+    "cross_document_groups": 1,
+    "examples": [
+      [
+        {
+          "image_id": "goldman_sachs_2024_pg410_5b05f93d53",
+          "image_filename": "goldman_sachs_2024",
+          "page": "410",
+          "upstream_id": "784"
+        },
+        {
+          "image_id": "goldman_sachs_2024_pg455_553b103300",
+          "image_filename": "goldman_sachs_2024",
+          "page": "455",
+          "upstream_id": "833"
+        }
+      ],
+      [
+        {
+          "image_id": "goldman_sachs_2024_pg411_c35c233748",
+          "image_filename": "goldman_sachs_2024",
+          "page": "411",
+          "upstream_id": "785"
+        },
+        {
+          "image_id": "goldman_sachs_2024_pg456_9134cc6dd7",
+          "image_filename": "goldman_sachs_2024",
+          "page": "456",
+          "upstream_id": "834"
+        }
+      ],
+      [
+        {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg330_4ea647abac",
+          "image_filename": "wells_fargo_2024",
+          "page": "330",
+          "upstream_id": "2540"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg333_9b988dc819",
+          "image_filename": "wells_fargo_2024",
+          "page": "333",
+          "upstream_id": "2543"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+          "image_filename": "wells_fargo_2024",
+          "page": "336",
+          "upstream_id": "2546"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg339_0e2d067f5f",
+          "image_filename": "wells_fargo_2024",
+          "page": "339",
+          "upstream_id": "2549"
+        }
+      ],
+      [
+        {
+          "image_id": "wells_fargo_2024_pg323_8f1a57eb20",
+          "image_filename": "wells_fargo_2024",
+          "page": "323",
+          "upstream_id": "2532"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg326_88808b4377",
+          "image_filename": "wells_fargo_2024",
+          "page": "326",
+          "upstream_id": "2535"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg329_e607459716",
+          "image_filename": "wells_fargo_2024",
+          "page": "329",
+          "upstream_id": "2538"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg332_222e9c1ef8",
+          "image_filename": "wells_fargo_2024",
+          "page": "332",
+          "upstream_id": "2542"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg335_8e5ba04718",
+          "image_filename": "wells_fargo_2024",
+          "page": "335",
+          "upstream_id": "2545"
+        },
+        {
+          "image_id": "wells_fargo_2024_pg338_5a82ea63cb",
+          "image_filename": "wells_fargo_2024",
+          "page": "338",
+          "upstream_id": "2548"
+        }
+      ]
+    ]
+  },
+  "near_duplicates": {
+    "phash_pairs": 2431,
+    "gray_mse_pairs": 18384,
+    "candidate_pairs_union": 19636,
+    "candidate_pairs_cross_document": 10026,
+    "candidate_pairs_by_class": {
+      "template_sibling": 6947,
+      "not_measured": 9636,
+      "similar_layout": 2877,
+      "visually_identical": 138,
+      "exact": 38
+    },
+    "pages_with_candidate": 1680,
+    "hamming_histogram_0_to_15": [
+      306,
+      0,
+      302,
+      0,
+      473,
+      0,
+      1350,
+      7,
+      4549,
+      0,
+      15571,
+      0,
+      44273,
+      0,
+      108229,
+      8
+    ],
+    "gray_mse_quantiles": {
+      "p0": 0.0,
+      "p1": 0.002641783719459245,
+      "p5": 0.003781994079499418,
+      "p25": 0.005276759661475561,
+      "p50": 0.006396509894434077
+    },
+    "examples": [
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg330_4ea647abac",
+          "image_filename": "wells_fargo_2024",
+          "page": "330",
+          "upstream_id": "2540"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg333_9b988dc819",
+          "image_filename": "wells_fargo_2024",
+          "page": "333",
+          "upstream_id": "2543"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+          "image_filename": "wells_fargo_2024",
+          "page": "336",
+          "upstream_id": "2546"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg339_0e2d067f5f",
+          "image_filename": "wells_fargo_2024",
+          "page": "339",
+          "upstream_id": "2549"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg323_8f1a57eb20",
+          "image_filename": "wells_fargo_2024",
+          "page": "323",
+          "upstream_id": "2532"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg326_88808b4377",
+          "image_filename": "wells_fargo_2024",
+          "page": "326",
+          "upstream_id": "2535"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg323_8f1a57eb20",
+          "image_filename": "wells_fargo_2024",
+          "page": "323",
+          "upstream_id": "2532"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg329_e607459716",
+          "image_filename": "wells_fargo_2024",
+          "page": "329",
+          "upstream_id": "2538"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg323_8f1a57eb20",
+          "image_filename": "wells_fargo_2024",
+          "page": "323",
+          "upstream_id": "2532"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg332_222e9c1ef8",
+          "image_filename": "wells_fargo_2024",
+          "page": "332",
+          "upstream_id": "2542"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg323_8f1a57eb20",
+          "image_filename": "wells_fargo_2024",
+          "page": "323",
+          "upstream_id": "2532"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg335_8e5ba04718",
+          "image_filename": "wells_fargo_2024",
+          "page": "335",
+          "upstream_id": "2545"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg323_8f1a57eb20",
+          "image_filename": "wells_fargo_2024",
+          "page": "323",
+          "upstream_id": "2532"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg338_5a82ea63cb",
+          "image_filename": "wells_fargo_2024",
+          "page": "338",
+          "upstream_id": "2548"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg330_4ea647abac",
+          "image_filename": "wells_fargo_2024",
+          "page": "330",
+          "upstream_id": "2540"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg333_9b988dc819",
+          "image_filename": "wells_fargo_2024",
+          "page": "333",
+          "upstream_id": "2543"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+          "image_filename": "wells_fargo_2024",
+          "page": "336",
+          "upstream_id": "2546"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg339_0e2d067f5f",
+          "image_filename": "wells_fargo_2024",
+          "page": "339",
+          "upstream_id": "2549"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg326_88808b4377",
+          "image_filename": "wells_fargo_2024",
+          "page": "326",
+          "upstream_id": "2535"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg329_e607459716",
+          "image_filename": "wells_fargo_2024",
+          "page": "329",
+          "upstream_id": "2538"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg326_88808b4377",
+          "image_filename": "wells_fargo_2024",
+          "page": "326",
+          "upstream_id": "2535"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg332_222e9c1ef8",
+          "image_filename": "wells_fargo_2024",
+          "page": "332",
+          "upstream_id": "2542"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg326_88808b4377",
+          "image_filename": "wells_fargo_2024",
+          "page": "326",
+          "upstream_id": "2535"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg335_8e5ba04718",
+          "image_filename": "wells_fargo_2024",
+          "page": "335",
+          "upstream_id": "2545"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg326_88808b4377",
+          "image_filename": "wells_fargo_2024",
+          "page": "326",
+          "upstream_id": "2535"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg338_5a82ea63cb",
+          "image_filename": "wells_fargo_2024",
+          "page": "338",
+          "upstream_id": "2548"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg330_4ea647abac",
+          "image_filename": "wells_fargo_2024",
+          "page": "330",
+          "upstream_id": "2540"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg333_9b988dc819",
+          "image_filename": "wells_fargo_2024",
+          "page": "333",
+          "upstream_id": "2543"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+          "image_filename": "wells_fargo_2024",
+          "page": "336",
+          "upstream_id": "2546"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg339_0e2d067f5f",
+          "image_filename": "wells_fargo_2024",
+          "page": "339",
+          "upstream_id": "2549"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      },
+      {
+        "a": {
+          "image_id": "wells_fargo_2024_pg329_e607459716",
+          "image_filename": "wells_fargo_2024",
+          "page": "329",
+          "upstream_id": "2538"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg332_222e9c1ef8",
+          "image_filename": "wells_fargo_2024",
+          "page": "332",
+          "upstream_id": "2542"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": false
+      }
+    ],
+    "cross_document_examples": [
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg330_4ea647abac",
+          "image_filename": "wells_fargo_2024",
+          "page": "330",
+          "upstream_id": "2540"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg333_9b988dc819",
+          "image_filename": "wells_fargo_2024",
+          "page": "333",
+          "upstream_id": "2543"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+          "image_filename": "wells_fargo_2024",
+          "page": "336",
+          "upstream_id": "2546"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg339_0e2d067f5f",
+          "image_filename": "wells_fargo_2024",
+          "page": "339",
+          "upstream_id": "2549"
+        },
+        "class": "exact",
+        "hamming": 0,
+        "gray_mse": 0.0,
+        "changed_fraction": 0.0,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg340_d4bb0be57a",
+          "image_filename": "citigroup_2024",
+          "page": "340",
+          "upstream_id": "1320"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 3e-06,
+        "changed_fraction": 0.0008109625668449198,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg340_d4bb0be57a",
+          "image_filename": "citigroup_2024",
+          "page": "340",
+          "upstream_id": "1320"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 3e-06,
+        "changed_fraction": 0.0008109625668449198,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg340_d4bb0be57a",
+          "image_filename": "citigroup_2024",
+          "page": "340",
+          "upstream_id": "1320"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg330_4ea647abac",
+          "image_filename": "wells_fargo_2024",
+          "page": "330",
+          "upstream_id": "2540"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 3e-06,
+        "changed_fraction": 0.0008109625668449198,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg340_d4bb0be57a",
+          "image_filename": "citigroup_2024",
+          "page": "340",
+          "upstream_id": "1320"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg333_9b988dc819",
+          "image_filename": "wells_fargo_2024",
+          "page": "333",
+          "upstream_id": "2543"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 3e-06,
+        "changed_fraction": 0.0008109625668449198,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg340_d4bb0be57a",
+          "image_filename": "citigroup_2024",
+          "page": "340",
+          "upstream_id": "1320"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+          "image_filename": "wells_fargo_2024",
+          "page": "336",
+          "upstream_id": "2546"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 3e-06,
+        "changed_fraction": 0.0008109625668449198,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg340_d4bb0be57a",
+          "image_filename": "citigroup_2024",
+          "page": "340",
+          "upstream_id": "1320"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg339_0e2d067f5f",
+          "image_filename": "wells_fargo_2024",
+          "page": "339",
+          "upstream_id": "2549"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 3e-06,
+        "changed_fraction": 0.0008109625668449198,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg198_3189b07b04",
+          "image_filename": "wells_fargo_2024",
+          "page": "198",
+          "upstream_id": "2392"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 6e-06,
+        "changed_fraction": 0.0008112299465240642,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg323_8f1a57eb20",
+          "image_filename": "wells_fargo_2024",
+          "page": "323",
+          "upstream_id": "2532"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 1.1e-05,
+        "changed_fraction": 0.0008187165775401069,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg326_88808b4377",
+          "image_filename": "wells_fargo_2024",
+          "page": "326",
+          "upstream_id": "2535"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 1.1e-05,
+        "changed_fraction": 0.0008187165775401069,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg329_e607459716",
+          "image_filename": "wells_fargo_2024",
+          "page": "329",
+          "upstream_id": "2538"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 1.1e-05,
+        "changed_fraction": 0.0008187165775401069,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg332_222e9c1ef8",
+          "image_filename": "wells_fargo_2024",
+          "page": "332",
+          "upstream_id": "2542"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 1.1e-05,
+        "changed_fraction": 0.0008187165775401069,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg335_8e5ba04718",
+          "image_filename": "wells_fargo_2024",
+          "page": "335",
+          "upstream_id": "2545"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 1.1e-05,
+        "changed_fraction": 0.0008187165775401069,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg338_5a82ea63cb",
+          "image_filename": "wells_fargo_2024",
+          "page": "338",
+          "upstream_id": "2548"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 1.1e-05,
+        "changed_fraction": 0.0008187165775401069,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "goldman_sachs_2024_pg504_eec2803455",
+          "image_filename": "goldman_sachs_2024",
+          "page": "504",
+          "upstream_id": "888"
+        },
+        "b": {
+          "image_id": "citigroup_2024_pg955_c9684e4a6a",
+          "image_filename": "citigroup_2024",
+          "page": "955",
+          "upstream_id": "2002"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 9e-06,
+        "changed_fraction": 0.0008451871657754011,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "goldman_sachs_2024_pg504_eec2803455",
+          "image_filename": "goldman_sachs_2024",
+          "page": "504",
+          "upstream_id": "888"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+          "image_filename": "wells_fargo_2024",
+          "page": "324",
+          "upstream_id": "2533"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 9e-06,
+        "changed_fraction": 0.0008451871657754011,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "goldman_sachs_2024_pg504_eec2803455",
+          "image_filename": "goldman_sachs_2024",
+          "page": "504",
+          "upstream_id": "888"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg327_67a3671255",
+          "image_filename": "wells_fargo_2024",
+          "page": "327",
+          "upstream_id": "2536"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 9e-06,
+        "changed_fraction": 0.0008451871657754011,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "goldman_sachs_2024_pg504_eec2803455",
+          "image_filename": "goldman_sachs_2024",
+          "page": "504",
+          "upstream_id": "888"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg330_4ea647abac",
+          "image_filename": "wells_fargo_2024",
+          "page": "330",
+          "upstream_id": "2540"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 9e-06,
+        "changed_fraction": 0.0008451871657754011,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "goldman_sachs_2024_pg504_eec2803455",
+          "image_filename": "goldman_sachs_2024",
+          "page": "504",
+          "upstream_id": "888"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg333_9b988dc819",
+          "image_filename": "wells_fargo_2024",
+          "page": "333",
+          "upstream_id": "2543"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 9e-06,
+        "changed_fraction": 0.0008451871657754011,
+        "resized_for_comparison": false,
+        "cross_document": true
+      },
+      {
+        "a": {
+          "image_id": "goldman_sachs_2024_pg504_eec2803455",
+          "image_filename": "goldman_sachs_2024",
+          "page": "504",
+          "upstream_id": "888"
+        },
+        "b": {
+          "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+          "image_filename": "wells_fargo_2024",
+          "page": "336",
+          "upstream_id": "2546"
+        },
+        "class": "visually_identical",
+        "hamming": null,
+        "gray_mse": 9e-06,
+        "changed_fraction": 0.0008451871657754011,
+        "resized_for_comparison": false,
+        "cross_document": true
+      }
+    ],
+    "examples_by_class_involving_a_gold_page": {
+      "exact": [],
+      "not_measured": [
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg120_a3c7e97dc5",
+            "image_filename": "citigroup_2024",
+            "page": "120",
+            "upstream_id": "1076"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg126_8d912acf3f",
+            "image_filename": "citigroup_2024",
+            "page": "126",
+            "upstream_id": "1082"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg11_6ccbb58f80",
+            "image_filename": "citigroup_2024",
+            "page": "11",
+            "upstream_id": "1064"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg301_c276d5ff16",
+            "image_filename": "citigroup_2024",
+            "page": "301",
+            "upstream_id": "1277"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg955_c9684e4a6a",
+            "image_filename": "citigroup_2024",
+            "page": "955",
+            "upstream_id": "2002"
+          },
+          "b": {
+            "image_id": "bank_of_america_2024_pg296_1d31ad718a",
+            "image_filename": "bank_of_america_2024",
+            "page": "296",
+            "upstream_id": "2856"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": true
+        },
+        {
+          "a": {
+            "image_id": "wells_fargo_2024_pg324_41a5fda4d4",
+            "image_filename": "wells_fargo_2024",
+            "page": "324",
+            "upstream_id": "2533"
+          },
+          "b": {
+            "image_id": "bank_of_america_2024_pg296_1d31ad718a",
+            "image_filename": "bank_of_america_2024",
+            "page": "296",
+            "upstream_id": "2856"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": true
+        },
+        {
+          "a": {
+            "image_id": "wells_fargo_2024_pg327_67a3671255",
+            "image_filename": "wells_fargo_2024",
+            "page": "327",
+            "upstream_id": "2536"
+          },
+          "b": {
+            "image_id": "bank_of_america_2024_pg296_1d31ad718a",
+            "image_filename": "bank_of_america_2024",
+            "page": "296",
+            "upstream_id": "2856"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": true
+        },
+        {
+          "a": {
+            "image_id": "wells_fargo_2024_pg330_4ea647abac",
+            "image_filename": "wells_fargo_2024",
+            "page": "330",
+            "upstream_id": "2540"
+          },
+          "b": {
+            "image_id": "bank_of_america_2024_pg296_1d31ad718a",
+            "image_filename": "bank_of_america_2024",
+            "page": "296",
+            "upstream_id": "2856"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": true
+        },
+        {
+          "a": {
+            "image_id": "wells_fargo_2024_pg333_9b988dc819",
+            "image_filename": "wells_fargo_2024",
+            "page": "333",
+            "upstream_id": "2543"
+          },
+          "b": {
+            "image_id": "bank_of_america_2024_pg296_1d31ad718a",
+            "image_filename": "bank_of_america_2024",
+            "page": "296",
+            "upstream_id": "2856"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": true
+        },
+        {
+          "a": {
+            "image_id": "wells_fargo_2024_pg336_6dbe2748f0",
+            "image_filename": "wells_fargo_2024",
+            "page": "336",
+            "upstream_id": "2546"
+          },
+          "b": {
+            "image_id": "bank_of_america_2024_pg296_1d31ad718a",
+            "image_filename": "bank_of_america_2024",
+            "page": "296",
+            "upstream_id": "2856"
+          },
+          "class": "not_measured",
+          "hamming": null,
+          "gray_mse": 0.001513,
+          "changed_fraction": null,
+          "resized_for_comparison": false,
+          "cross_document": true
+        }
+      ],
+      "similar_layout": [
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg267_addea8c410",
+            "image_filename": "citigroup_2024",
+            "page": "267",
+            "upstream_id": "1238"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg477_c2be3ea765",
+            "image_filename": "citigroup_2024",
+            "page": "477",
+            "upstream_id": "1471"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.001209,
+          "changed_fraction": 0.020014171122994653,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg267_addea8c410",
+            "image_filename": "citigroup_2024",
+            "page": "267",
+            "upstream_id": "1238"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg435_21d8cb7c1d",
+            "image_filename": "citigroup_2024",
+            "page": "435",
+            "upstream_id": "1425"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.001063,
+          "changed_fraction": 0.020020320855614972,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg754_7901a6f5b3",
+            "image_filename": "citigroup_2024",
+            "page": "754",
+            "upstream_id": "1779"
+          },
+          "b": {
+            "image_id": "bank_of_america_2024_pg296_1d31ad718a",
+            "image_filename": "bank_of_america_2024",
+            "page": "296",
+            "upstream_id": "2856"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.001184,
+          "changed_fraction": 0.020020588235294116,
+          "resized_for_comparison": false,
+          "cross_document": true
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg267_addea8c410",
+            "image_filename": "citigroup_2024",
+            "page": "267",
+            "upstream_id": "1238"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg518_cb56f51e58",
+            "image_filename": "citigroup_2024",
+            "page": "518",
+            "upstream_id": "1517"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.001209,
+          "changed_fraction": 0.020021122994652408,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg267_addea8c410",
+            "image_filename": "citigroup_2024",
+            "page": "267",
+            "upstream_id": "1238"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg437_a9af0518df",
+            "image_filename": "citigroup_2024",
+            "page": "437",
+            "upstream_id": "1427"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.001209,
+          "changed_fraction": 0.020024866310160427,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg267_addea8c410",
+            "image_filename": "citigroup_2024",
+            "page": "267",
+            "upstream_id": "1238"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg537_e8e2d6e631",
+            "image_filename": "citigroup_2024",
+            "page": "537",
+            "upstream_id": "1538"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.00121,
+          "changed_fraction": 0.020027005347593583,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg267_addea8c410",
+            "image_filename": "citigroup_2024",
+            "page": "267",
+            "upstream_id": "1238"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg498_4da4b038b0",
+            "image_filename": "citigroup_2024",
+            "page": "498",
+            "upstream_id": "1494"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.001208,
+          "changed_fraction": 0.020033957219251337,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg317_ab397d6093",
+            "image_filename": "citigroup_2024",
+            "page": "317",
+            "upstream_id": "1294"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg498_4da4b038b0",
+            "image_filename": "citigroup_2024",
+            "page": "498",
+            "upstream_id": "1494"
+          },
+          "class": "similar_layout",
+          "hamming": null,
+          "gray_mse": 0.001363,
+          "changed_fraction": 0.02003422459893048,
+          "resized_for_comparison": false,
+          "cross_document": false
+        }
+      ],
+      "template_sibling": [
+        {
+          "a": {
+            "image_id": "goldman_sachs_2024_pg446_9c0b4b021a",
+            "image_filename": "goldman_sachs_2024",
+            "page": "446",
+            "upstream_id": "823"
+          },
+          "b": {
+            "image_id": "goldman_sachs_2024_pg472_120f933108",
+            "image_filename": "goldman_sachs_2024",
+            "page": "472",
+            "upstream_id": "852"
+          },
+          "class": "template_sibling",
+          "hamming": 2,
+          "gray_mse": 1e-06,
+          "changed_fraction": 0.0010588235294117646,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg547_557276e15c",
+            "image_filename": "citigroup_2024",
+            "page": "547",
+            "upstream_id": "1549"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg566_3be1675350",
+            "image_filename": "citigroup_2024",
+            "page": "566",
+            "upstream_id": "1570"
+          },
+          "class": "template_sibling",
+          "hamming": 0,
+          "gray_mse": 0.0,
+          "changed_fraction": 0.0018898395721925134,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg572_477446baf8",
+            "image_filename": "citigroup_2024",
+            "page": "572",
+            "upstream_id": "1577"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg591_e133dded19",
+            "image_filename": "citigroup_2024",
+            "page": "591",
+            "upstream_id": "1598"
+          },
+          "class": "template_sibling",
+          "hamming": 0,
+          "gray_mse": 1e-06,
+          "changed_fraction": 0.0030446524064171123,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg544_8b225ef81e",
+            "image_filename": "citigroup_2024",
+            "page": "544",
+            "upstream_id": "1546"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg563_94424e25fe",
+            "image_filename": "citigroup_2024",
+            "page": "563",
+            "upstream_id": "1567"
+          },
+          "class": "template_sibling",
+          "hamming": 2,
+          "gray_mse": 1e-06,
+          "changed_fraction": 0.003306951871657754,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg547_557276e15c",
+            "image_filename": "citigroup_2024",
+            "page": "547",
+            "upstream_id": "1549"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg585_02d8a21110",
+            "image_filename": "citigroup_2024",
+            "page": "585",
+            "upstream_id": "1591"
+          },
+          "class": "template_sibling",
+          "hamming": 0,
+          "gray_mse": 1e-06,
+          "changed_fraction": 0.0033192513368983955,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg566_3be1675350",
+            "image_filename": "citigroup_2024",
+            "page": "566",
+            "upstream_id": "1570"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg585_02d8a21110",
+            "image_filename": "citigroup_2024",
+            "page": "585",
+            "upstream_id": "1591"
+          },
+          "class": "template_sibling",
+          "hamming": 0,
+          "gray_mse": 1e-06,
+          "changed_fraction": 0.003355080213903743,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg570_30f5531bdb",
+            "image_filename": "citigroup_2024",
+            "page": "570",
+            "upstream_id": "1575"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg627_a1ebfc9f3c",
+            "image_filename": "citigroup_2024",
+            "page": "627",
+            "upstream_id": "1638"
+          },
+          "class": "template_sibling",
+          "hamming": 0,
+          "gray_mse": 1e-06,
+          "changed_fraction": 0.0035433155080213906,
+          "resized_for_comparison": false,
+          "cross_document": false
+        },
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg570_30f5531bdb",
+            "image_filename": "citigroup_2024",
+            "page": "570",
+            "upstream_id": "1575"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg589_7e8149c04e",
+            "image_filename": "citigroup_2024",
+            "page": "589",
+            "upstream_id": "1595"
+          },
+          "class": "template_sibling",
+          "hamming": 0,
+          "gray_mse": 1e-06,
+          "changed_fraction": 0.0037754010695187166,
+          "resized_for_comparison": false,
+          "cross_document": false
+        }
+      ],
+      "visually_identical": [
+        {
+          "a": {
+            "image_id": "citigroup_2024_pg560_8639b2800e",
+            "image_filename": "citigroup_2024",
+            "page": "560",
+            "upstream_id": "1564"
+          },
+          "b": {
+            "image_id": "citigroup_2024_pg598_0b40f41eeb",
+            "image_filename": "citigroup_2024",
+            "page": "598",
+            "upstream_id": "1605"
+          },
+          "class": "visually_identical",
+          "hamming": 0,
+          "gray_mse": 0.0,
+          "changed_fraction": 0.0007788770053475935,
+          "resized_for_comparison": false,
+          "cross_document": false
+        }
+      ]
+    }
+  },
+  "gold_pages": {
+    "queries_total": 309,
+    "queries_with_unjudged_near_duplicate_of_a_gold_page": 235,
+    "queries_with_unjudged_near_duplicate_in_another_document": 191,
+    "gold_pages_with_unjudged_near_duplicate": 425,
+    "unjudged_gold_neighbour_pairs": 14825,
+    "queries_with_indistinguishable_unjudged_copy": 2,
+    "by_class": {
+      "not_measured": {
+        "queries": 234,
+        "gold_pages": 409,
+        "pairs": 10313,
+        "cross_document_pairs": 2733
+      },
+      "similar_layout": {
+        "queries": 126,
+        "gold_pages": 149,
+        "pairs": 3566,
+        "cross_document_pairs": 447
+      },
+      "template_sibling": {
+        "queries": 24,
+        "gold_pages": 34,
+        "pairs": 944,
+        "cross_document_pairs": 577
+      },
+      "visually_identical": {
+        "queries": 2,
+        "gold_pages": 1,
+        "pairs": 2,
+        "cross_document_pairs": 0
+      }
+    },
+    "indistinguishable_examples": [
+      {
+        "qid": "vidore_v3_finance_en_q00251",
+        "gold": "1564",
+        "unjudged_copy": "1605",
+        "class": "visually_identical",
+        "changed_fraction": 0.0007788770053475935,
+        "cross_document": false
+      },
+      {
+        "qid": "vidore_v3_finance_en_q00285",
+        "gold": "1564",
+        "unjudged_copy": "1605",
+        "class": "visually_identical",
+        "changed_fraction": 0.0007788770053475935,
+        "cross_document": false
+      }
+    ]
+  },
+  "duplicate_query_texts": {
+    "groups": 0,
+    "groups_with_differing_gold_pages": 0,
+    "examples": []
+  }
+}

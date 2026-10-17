@@ -1,0 +1,112 @@
+{
+  "subset_key": "infovqa",
+  "hf_repo": "vidore/infovqa_test_subsampled",
+  "tier": "loader_only",
+  "registry_expected_license_tag": "mit",
+  "audited_at": "2026-07-02T01:39:04.704751+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "mit"
+  ],
+  "revision_sha": "f793e830aaeae1ceb8a2df626fc555b3fd04d3db",
+  "last_modified": "2025-06-20T15:42:06+00:00",
+  "gated": false,
+  "downloads": 2069,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "mit"
+  ],
+  "likes": 3,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "license:mit",
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2104.12756",
+    "region:us"
+  ],
+  "card_yaml": {
+    "license": "mit",
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "dataset_info": {
+      "features": [
+        {
+          "name": "questionId",
+          "dtype": "string"
+        },
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "answer",
+          "dtype": "null"
+        },
+        {
+          "name": "answer_type",
+          "dtype": "null"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "operation/reasoning",
+          "dtype": "null"
+        },
+        {
+          "name": "ocr",
+          "dtype": "string"
+        },
+        {
+          "name": "data_split",
+          "dtype": "string"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 277995931,
+          "num_examples": 500
+        }
+      ],
+      "download_size": 218577138,
+      "dataset_size": 277995931
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ]
+  },
+  "card_sha256": "7124e8cf46044ab915556c4c4876557b0fa7ba53474db3562469e501d5b34cad",
+  "registry_upstream_note": "Tag covers ILLUIN compilation; opt-out flags on upstream card",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

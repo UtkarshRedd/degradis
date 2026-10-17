@@ -1,0 +1,107 @@
+{
+ "marks_file": "real_template_marks_revised_2026-09-30T03-25Z.json",
+ "wrong_dropped": [
+  "realmmrag_finslides_q00031"
+ ],
+ "ambiguous": [
+  "realmmrag_finslides_q00383",
+  "realmmrag_finslides_q00384",
+  "realmmrag_finslides_q00512",
+  "realmmrag_finslides_q00562",
+  "realmmrag_finslides_q00594",
+  "realmmrag_finslides_q00969",
+  "realmmrag_finslides_q01035"
+ ],
+ "variants": {
+  "all_228_as_reported": {
+   "n_queries": 228,
+   "rho_15": 0.132379,
+   "rho_15_ci95": [
+    -0.150134,
+    0.245081
+   ],
+   "rho_12_visual": 0.564916,
+   "rho_12_ci95": [
+    0.153846,
+    0.761408
+   ],
+   "RT_star_acc_clean": {
+    "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": 0.903509,
+    "ModernVBERT/colmodernvbert": 0.927632,
+    "MrLight/dse-qwen2-2b-mrl-v1": 0.964912,
+    "OpenSearch-AI/Ops-Colqwen3-4B": 0.971491,
+    "vidore/colpali-v1.3": 0.940789,
+    "vidore/colqwen2-v1.0": 0.925439,
+    "vidore/colqwen2.5-v0.2": 0.964912,
+    "Qwen/Qwen3-VL-Embedding-2B": 0.951754,
+    "jinaai/jina-embeddings-v4#multi": 0.973684,
+    "jinaai/jina-embeddings-v4#single": 0.942982,
+    "nvidia/llama-nemotron-colembed-vl-3b-v2": 0.979532,
+    "TomoroAI/tomoro-colqwen3-embed-8b": 0.973684,
+    "ocr/bm25-tesseract": 0.861842,
+    "ocr/bm25-surya": 0.850877,
+    "ocr/bge-m3-surya": 0.921053
+   }
+  },
+  "without_wrong": {
+   "n_queries": 227,
+   "rho_15": 0.132379,
+   "rho_15_ci95": [
+    -0.16457,
+    0.24172
+   ],
+   "rho_12_visual": 0.564916,
+   "rho_12_ci95": [
+    0.1331,
+    0.748692
+   ],
+   "RT_star_acc_clean": {
+    "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": 0.903084,
+    "ModernVBERT/colmodernvbert": 0.927313,
+    "MrLight/dse-qwen2-2b-mrl-v1": 0.964758,
+    "OpenSearch-AI/Ops-Colqwen3-4B": 0.971366,
+    "vidore/colpali-v1.3": 0.940529,
+    "vidore/colqwen2-v1.0": 0.92511,
+    "vidore/colqwen2.5-v0.2": 0.964758,
+    "Qwen/Qwen3-VL-Embedding-2B": 0.951542,
+    "jinaai/jina-embeddings-v4#multi": 0.973568,
+    "jinaai/jina-embeddings-v4#single": 0.942731,
+    "nvidia/llama-nemotron-colembed-vl-3b-v2": 0.979442,
+    "TomoroAI/tomoro-colqwen3-embed-8b": 0.973568,
+    "ocr/bm25-tesseract": 0.861233,
+    "ocr/bm25-surya": 0.85022,
+    "ocr/bge-m3-surya": 0.920705
+   }
+  },
+  "without_wrong_and_ambiguous": {
+   "n_queries": 220,
+   "rho_15": 0.051832,
+   "rho_15_ci95": [
+    -0.21269,
+    0.200358
+   ],
+   "rho_12_visual": 0.427321,
+   "rho_12_ci95": [
+    0.042106,
+    0.704029
+   ],
+   "RT_star_acc_clean": {
+    "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct": 0.913636,
+    "ModernVBERT/colmodernvbert": 0.929545,
+    "MrLight/dse-qwen2-2b-mrl-v1": 0.977273,
+    "OpenSearch-AI/Ops-Colqwen3-4B": 0.981818,
+    "vidore/colpali-v1.3": 0.945455,
+    "vidore/colqwen2-v1.0": 0.931818,
+    "vidore/colqwen2.5-v0.2": 0.972727,
+    "Qwen/Qwen3-VL-Embedding-2B": 0.959091,
+    "jinaai/jina-embeddings-v4#multi": 0.986364,
+    "jinaai/jina-embeddings-v4#single": 0.95,
+    "nvidia/llama-nemotron-colembed-vl-3b-v2": 0.983333,
+    "TomoroAI/tomoro-colqwen3-embed-8b": 0.977273,
+    "ocr/bm25-tesseract": 0.863636,
+    "ocr/bm25-surya": 0.847727,
+    "ocr/bge-m3-surya": 0.927273
+   }
+  }
+ }
+}

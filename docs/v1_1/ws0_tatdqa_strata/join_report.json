@@ -1,0 +1,77 @@
+{
+ "n_local_queries": 1663,
+ "n_gold_questions_tatdqa_test": 1663,
+ "n_tatqa_test_gold_questions": 1663,
+ "tatdqa_quids_with_tatqa_answer_from": 1663,
+ "match_stats": {
+  "text_only_unique": 1637,
+  "uid_page_exact_text": 1663,
+  "text_only_ambiguous": 26,
+  "text_only_ambiguous_label_conflict": 2
+ },
+ "n_matched": 1663,
+ "match_rate": 1.0,
+ "unmatched": [],
+ "duplicate_texts": {
+  "n_texts": 9,
+  "n_rows": 26,
+  "n_extra_rows": 17,
+  "texts": {
+   "What does the table show?": 10,
+   "In which years was the equity in net earnings of affiliates recorded for?": 2,
+   "What does the share of net earnings in other affiliates represent?": 2,
+   "What does the table represent?": 2,
+   "Which years does the table provide information for the projected benefit obligation, accumulated benefit obligation and fair value of plan assets for the company's Pension Plans?": 2,
+   "What was the income tax benefit in 2019?": 2,
+   "What is the average percentage of net revenues for the period December 31, 2019 and 2018?": 2,
+   "Which years does the table show?": 2,
+   "What was the interest expense in 2019?": 2
+  },
+  "resolved_by_uid_page": 26
+ },
+ "stratum_counts": {
+  "table-text": 546,
+  "text": 381,
+  "table": 736
+ },
+ "stratum_x_answer_type": {
+  "table|arithmetic": 471,
+  "table|count": 11,
+  "table|multi-span": 83,
+  "table|span": 171,
+  "table-text|arithmetic": 217,
+  "table-text|count": 29,
+  "table-text|multi-span": 106,
+  "table-text|span": 194,
+  "text|arithmetic": 11,
+  "text|multi-span": 21,
+  "text|span": 349
+ },
+ "pages_per_stratum": {
+  "table-text": 177,
+  "text": 201,
+  "table": 227
+ },
+ "upstream_files": {
+  "tatdqa_dataset_dev.json": {
+   "bytes": 1210555,
+   "sha256": "07395642f317754ed22bd8330525af7c1e15b7189efdf046cd0a257fc3178fcb"
+  },
+  "tatdqa_dataset_test_gold.json": {
+   "bytes": 1229595,
+   "sha256": "e6758315b839203a72e05f8849ce4d56fc8d6d7c34dc0240352769014807f5da"
+  },
+  "tatqa_dataset_dev.json": {
+   "bytes": 1637431,
+   "sha256": "8da095a819af6db3c14877c6df2d4d29960e41d1a63dd1fa853507bd2a616af5"
+  },
+  "tatqa_dataset_test_gold.json": {
+   "bytes": 2167546,
+   "sha256": "c4d08418359c1d76468dec420ee748a37f48c06b63cb8ec2766f19d5d314b597"
+  },
+  "tatqa_dataset_train.json": {
+   "bytes": 12845647,
+   "sha256": "2df6e722cdbaaa37efcbfb280f5c9a15be29a6ec18f618ef936fe63cc6d07c69"
+  }
+ }
+}

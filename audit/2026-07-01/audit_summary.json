@@ -1,0 +1,220 @@
+{
+  "audited_at": "2026-07-02T01:39:06.000517+00:00",
+  "out_dir": "audit\\2026-07-01",
+  "rows": [
+    {
+      "subset_key": "arxivqa",
+      "hf_repo": "vidore/arxivqa_test_subsampled",
+      "tier": "loader_only",
+      "registry_expected_license_tag": "cc-by-sa-4.0",
+      "audited_at": "2026-07-02T01:39:04.117198+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "cc-by-sa-4.0"
+      ],
+      "revision_sha": "b8a106812c8682bab08935cf5d1b4566c82562de",
+      "last_modified": "2025-06-20T15:48:48+00:00",
+      "gated": false,
+      "downloads": 2294,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "cc-by-sa-4.0"
+      ],
+      "likes": 4
+    },
+    {
+      "subset_key": "docvqa",
+      "hf_repo": "vidore/docvqa_test_subsampled",
+      "tier": "loader_only",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:04.533923+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "49bf8f13e13c41dd8cdb0cae5314e31c1da1e0d6",
+      "last_modified": "2025-06-20T15:49:00+00:00",
+      "gated": false,
+      "downloads": 3022,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 5
+    },
+    {
+      "subset_key": "infovqa",
+      "hf_repo": "vidore/infovqa_test_subsampled",
+      "tier": "loader_only",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:04.704751+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "f793e830aaeae1ceb8a2df626fc555b3fd04d3db",
+      "last_modified": "2025-06-20T15:42:06+00:00",
+      "gated": false,
+      "downloads": 2069,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 3
+    },
+    {
+      "subset_key": "shiftproject",
+      "hf_repo": "vidore/shiftproject_test",
+      "tier": "redistributable",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:04.892107+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "6e6223b3839a3f4e62d676e70a1b715ee520cc66",
+      "last_modified": "2025-06-20T15:43:22+00:00",
+      "gated": false,
+      "downloads": 1693,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 1
+    },
+    {
+      "subset_key": "syntheticdocqa_artificial_intelligence",
+      "hf_repo": "vidore/syntheticDocQA_artificial_intelligence_test",
+      "tier": "redistributable",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:04.962969+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "5694fec64c57f7380f918435f9234b96d817b82a",
+      "last_modified": "2025-06-20T15:43:33+00:00",
+      "gated": false,
+      "downloads": 1872,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 2
+    },
+    {
+      "subset_key": "syntheticdocqa_energy",
+      "hf_repo": "vidore/syntheticDocQA_energy_test",
+      "tier": "redistributable",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:05.233879+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "a2f2f358463b03b84506849460ab5094a358526c",
+      "last_modified": "2025-06-20T15:43:42+00:00",
+      "gated": false,
+      "downloads": 1676,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 2
+    },
+    {
+      "subset_key": "syntheticdocqa_government_reports",
+      "hf_repo": "vidore/syntheticDocQA_government_reports_test",
+      "tier": "redistributable",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:05.429651+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "91cf66572d89c9cccac0661de227acaf04b44f64",
+      "last_modified": "2025-06-20T15:43:50+00:00",
+      "gated": false,
+      "downloads": 1631,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 1
+    },
+    {
+      "subset_key": "syntheticdocqa_healthcare_industry",
+      "hf_repo": "vidore/syntheticDocQA_healthcare_industry_test",
+      "tier": "redistributable",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:05.571302+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "d973f3da3e60c8eaf566efa2f7d2a1515cba40ed",
+      "last_modified": "2025-06-20T15:44:14+00:00",
+      "gated": false,
+      "downloads": 1669,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 1
+    },
+    {
+      "subset_key": "tabfquad",
+      "hf_repo": "vidore/tabfquad_test_subsampled",
+      "tier": "redistributable",
+      "registry_expected_license_tag": "mit",
+      "audited_at": "2026-07-02T01:39:05.725483+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "mit"
+      ],
+      "revision_sha": "16c8e633612fbda7400bfcbbc31d61a7534f580f",
+      "last_modified": "2025-06-20T15:42:42+00:00",
+      "gated": false,
+      "downloads": 2047,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "mit"
+      ],
+      "likes": 0
+    },
+    {
+      "subset_key": "tatdqa",
+      "hf_repo": "vidore/tatdqa_test",
+      "tier": "redistributable",
+      "registry_expected_license_tag": "cc-by-4.0",
+      "audited_at": "2026-07-02T01:39:05.908802+00:00",
+      "status": "ok",
+      "live_license_tags": [
+        "cc-by-4.0"
+      ],
+      "revision_sha": "b46fea43695e14697510104a3331d9e88683a416",
+      "last_modified": "2025-06-20T15:43:08+00:00",
+      "gated": false,
+      "downloads": 1987,
+      "verdict": "MATCH",
+      "error": null,
+      "license_tags_from_repo_tags": [
+        "cc-by-4.0"
+      ],
+      "likes": 3
+    }
+  ],
+  "skipped_no_hf_repo": [
+    "rvl_cdip (tier=eval_only, no hf_repo)",
+    "tobacco3482 (tier=eval_only, no hf_repo)"
+  ]
+}

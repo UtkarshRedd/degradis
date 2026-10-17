@@ -1,0 +1,15 @@
+<image>
+You are labelling where the answer to a question is found on this presentation slide.
+
+Question: {{QUESTION}}
+Reference answer: {{ANSWER}}
+
+Decide which kinds of element on the slide contain the information that gives this answer. Use one or more of these labels:
+- "body_text": text on the slide outside tables and charts: titles, bullet points, sentences, callout boxes, footnotes.
+- "table_cell": a value or label inside a table (a grid of rows and columns).
+- "chart_figure_label": a number or label printed on or next to a chart or figure (data labels, axis labels, legend entries).
+- "visual_only": information carried only by graphics and not printed as text (for example the height of a bar, a colour, an icon or a position), with no printed number or word giving it.
+Give several labels only if the answer combines information from several of these elements.
+
+Reply with one line of JSON and nothing else:
+{"evidence": ["<label>", ...]}

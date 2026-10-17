@@ -1,0 +1,308 @@
+{
+  "subset_key": "vidore_v3_finance_en",
+  "hf_repo": "vidore/vidore_v3_finance_en",
+  "tier": "loader_only",
+  "registry_expected_license_tag": "cc-by-4.0",
+  "audited_at": "2026-09-25T23:47:47.212131+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "cc-by-4.0"
+  ],
+  "revision_sha": "7f432c176d82e27546501ad8064a713ac3071809",
+  "last_modified": "2026-01-15T07:49:09+00:00",
+  "gated": false,
+  "downloads": 2555,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "cc-by-4.0"
+  ],
+  "likes": 17,
+  "private": false,
+  "repo_tags": [
+    "task_categories:visual-document-retrieval",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:10K<n<100K",
+    "format:parquet",
+    "format:optimized-parquet",
+    "modality:document",
+    "modality:image",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "library:datadesigner",
+    "arxiv:2601.08620",
+    "region:us",
+    "Visual Retrieving",
+    "Industrial RAG",
+    "datadesigner",
+    "vidore",
+    "multimodal-rag"
+  ],
+  "card_yaml": {
+    "language": [
+      "en"
+    ],
+    "license": "cc-by-4.0",
+    "task_categories": [
+      "visual-document-retrieval"
+    ],
+    "tags": [
+      "Visual Retrieving",
+      "Industrial RAG",
+      "datadesigner",
+      "vidore",
+      "multimodal-rag"
+    ],
+    "arxiv": 2601.0862,
+    "dataset_info": [
+      {
+        "config_name": "corpus",
+        "features": [
+          {
+            "name": "corpus_id",
+            "dtype": "int64"
+          },
+          {
+            "name": "image",
+            "dtype": "image"
+          },
+          {
+            "name": "doc_id",
+            "dtype": "string"
+          },
+          {
+            "name": "markdown",
+            "dtype": "string"
+          },
+          {
+            "name": "page_number_in_doc",
+            "dtype": "int64"
+          }
+        ],
+        "splits": [
+          {
+            "name": "test",
+            "num_bytes": 1287722952,
+            "num_examples": 2942
+          }
+        ],
+        "download_size": 1265344133,
+        "dataset_size": 1287722952
+      },
+      {
+        "config_name": "documents_metadata",
+        "features": [
+          {
+            "name": "file_name",
+            "dtype": "string"
+          },
+          {
+            "name": "doc_id",
+            "dtype": "string"
+          },
+          {
+            "name": "url",
+            "dtype": "string"
+          },
+          {
+            "name": "doc_type",
+            "dtype": "string"
+          },
+          {
+            "name": "doc_language",
+            "dtype": "string"
+          },
+          {
+            "name": "doc_year",
+            "dtype": "int64"
+          },
+          {
+            "name": "visual_types",
+            "list": "string"
+          },
+          {
+            "name": "page_number",
+            "dtype": "int64"
+          },
+          {
+            "name": "license",
+            "dtype": "string"
+          }
+        ],
+        "splits": [
+          {
+            "name": "test",
+            "num_bytes": 1820,
+            "num_examples": 6
+          }
+        ],
+        "download_size": 5710,
+        "dataset_size": 1820
+      },
+      {
+        "config_name": "qrels",
+        "features": [
+          {
+            "name": "query_id",
+            "dtype": "int64"
+          },
+          {
+            "name": "corpus_id",
+            "dtype": "int64"
+          },
+          {
+            "name": "score",
+            "dtype": "int64"
+          },
+          {
+            "name": "content_type",
+            "list": "string"
+          },
+          {
+            "name": "bounding_boxes",
+            "list": [
+              {
+                "name": "annotator",
+                "dtype": "int64"
+              },
+              {
+                "name": "x1",
+                "dtype": "int64"
+              },
+              {
+                "name": "x2",
+                "dtype": "int64"
+              },
+              {
+                "name": "y1",
+                "dtype": "int64"
+              },
+              {
+                "name": "y2",
+                "dtype": "int64"
+              }
+            ]
+          }
+        ],
+        "splits": [
+          {
+            "name": "test",
+            "num_bytes": 1084608,
+            "num_examples": 8766
+          }
+        ],
+        "download_size": 145165,
+        "dataset_size": 1084608
+      },
+      {
+        "config_name": "queries",
+        "features": [
+          {
+            "name": "query_id",
+            "dtype": "int64"
+          },
+          {
+            "name": "query",
+            "dtype": "string"
+          },
+          {
+            "name": "language",
+            "dtype": "string"
+          },
+          {
+            "name": "query_types",
+            "list": "string"
+          },
+          {
+            "name": "query_format",
+            "dtype": "string"
+          },
+          {
+            "name": "content_type",
+            "list": "string"
+          },
+          {
+            "name": "raw_answers",
+            "list": "string"
+          },
+          {
+            "name": "query_generator",
+            "dtype": "string"
+          },
+          {
+            "name": "query_generation_pipeline",
+            "dtype": "string"
+          },
+          {
+            "name": "source_type",
+            "dtype": "string"
+          },
+          {
+            "name": "query_type_for_generation",
+            "dtype": "string"
+          },
+          {
+            "name": "answer",
+            "dtype": "string"
+          }
+        ],
+        "splits": [
+          {
+            "name": "test",
+            "num_bytes": 1707613,
+            "num_examples": 1854
+          }
+        ],
+        "download_size": 505684,
+        "dataset_size": 1707613
+      }
+    ],
+    "configs": [
+      {
+        "config_name": "corpus",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "corpus/test-*"
+          }
+        ]
+      },
+      {
+        "config_name": "documents_metadata",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "documents_metadata/test-*"
+          }
+        ]
+      },
+      {
+        "config_name": "qrels",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "qrels/test-*"
+          }
+        ]
+      },
+      {
+        "config_name": "queries",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "queries/test-*"
+          }
+        ]
+      }
+    ]
+  },
+  "card_sha256": "cd6f6b333316b5fd2732e69791eeeeffdcff40a244af8b5c50148f33d9eae8f5",
+  "registry_upstream_note": "ViDoRe V3 finance_en: six FY2024 10-K filings (JPM, WFC, C, GS, BAC, MS) whose pages are public-domain SEC filings (documents_metadata.license = 'Public Domain (Website section of https://www.sec.gov/about/privacy-information)'); the CC-BY-4.0 tag covers ILLUIN's queries, graded qrels (1 critically / 2 fully relevant), content_type labels and bounding boxes. Loader-only under the v1.1 policy (nothing redistributed); English queries only (309 of 1,854 rows in six languages, every one with >= 1 relevant page)",
+  "registry_hf_revision_pinned": "7f432c176d82e27546501ad8064a713ac3071809",
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

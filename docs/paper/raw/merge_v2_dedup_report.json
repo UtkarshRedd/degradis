@@ -1,0 +1,4387 @@
+{
+ "created_at": "2026-07-25T14:42:20",
+ "n_keys": 5952,
+ "n_copies": 6249,
+ "n_matrices_placed": 5952,
+ "n_matrices_pruned": 297,
+ "dup_cells": [
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "defocus_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.728649673938796,
+    0.7368249675918753
+   ],
+   "drift": 0.00817529365307934,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.7368249675918753,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "shadow_lighting:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9708532532593068,
+    0.9782346581878777
+   ],
+   "drift": 0.007381404928570867,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9708532532593068,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "defocus_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.49949672567639536,
+    0.5061187881221458
+   ],
+   "drift": 0.006622062445750476,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.5061187881221458,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 9,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9316883480296082,
+    0.9369607801214447
+   ],
+   "drift": 0.005272432091836476,
+   "surviving_rows": [
+    0.9316883480296082,
+    0.9316883480296082,
+    0.9316883480296082,
+    0.9369607801214447
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.9369607801214447,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p5:matrices_phase1.tar.gz",
+    "matrix-w16-p5:matrices_1784066423_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "jpeg_compression:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9777964206794891,
+    0.9826185950714291
+   ],
+   "drift": 0.004822174391939993,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9826185950714291,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "bad_photocopy:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9702371901428584,
+    0.9745439557235923
+   ],
+   "drift": 0.004306765580733951,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9745439557235923,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "bad_photocopy:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9752371901428583,
+    0.9789278926071439
+   ],
+   "drift": 0.0036907024642856,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9789278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "contrast:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9752371901428583,
+    0.9789278926071439
+   ],
+   "drift": 0.0036907024642856,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9752371901428583,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "contrast:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9752371901428583,
+    0.9789278926071439
+   ],
+   "drift": 0.0036907024642856,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9752371901428583,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "ink_bleed:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    1.0
+   ],
+   "drift": 0.003690702464285489,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "perspective:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    1.0
+   ],
+   "drift": 0.003690702464285489,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9963092975357145,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "shadow_lighting:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    1.0
+   ],
+   "drift": 0.003690702464285489,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg8.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg8.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "bad_photocopy:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9745439557235923,
+    0.9782346581878777
+   ],
+   "drift": 0.003690702464285378,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9782346581878777,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "brightness:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9745439557235923,
+    0.9782346581878777
+   ],
+   "drift": 0.003690702464285378,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9745439557235923,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "contrast:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9745439557235923,
+    0.9782346581878777
+   ],
+   "drift": 0.003690702464285378,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9745439557235923,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9745439557235923,
+    0.9782346581878777
+   ],
+   "drift": 0.003690702464285378,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9745439557235923,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "defocus_blur:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9789278926071439,
+    0.9826185950714291
+   ],
+   "drift": 0.003690702464285267,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9789278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "defocus_blur:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9728557852142875,
+    0.9765464876785728
+   ],
+   "drift": 0.003690702464285267,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9728557852142875,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "ink_bleed:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9739278926071439,
+    0.9776185950714291
+   ],
+   "drift": 0.003690702464285267,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9739278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "defocus_blur:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8676730001942481,
+    0.8711018431513905
+   ],
+   "drift": 0.0034288429571424084,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8711018431513905,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "defocus_blur:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7864528513662925,
+    0.7898533577572887
+   ],
+   "drift": 0.0034005063909962052,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.7898533577572887,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "defocus_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9640722403188787,
+    0.9672395717732879
+   ],
+   "drift": 0.0031673314544091724,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9672395717732879,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "vidore/colqwen2.5-v0.2",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8872423778839651,
+    0.8903609465392256
+   ],
+   "drift": 0.0031185686552605008,
+   "surviving_rows": [
+    0.8903609465392256
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.8903609465392256,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "resolution_loss:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9789278926071439,
+    0.9819253606521631
+   ],
+   "drift": 0.0029974680450192137,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9789278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "pixelate:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8673259715411411,
+    0.8702275341303939
+   ],
+   "drift": 0.002901562589252782,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8702275341303939,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "defocus_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9020260149574055,
+    0.904845657394365
+   ],
+   "drift": 0.002819642436959424,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.904845657394365,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "resolution_loss:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8694610570713904,
+    0.8722466355928192
+   ],
+   "drift": 0.0027855785214288,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8694610570713904,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "vidore/colqwen2.5-v0.2",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8929548550589789,
+    0.8956610355236164
+   ],
+   "drift": 0.002706180464637553,
+   "surviving_rows": [
+    0.8956610355236164
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.8956610355236164,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "vidore/colpali-v1.3",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.852304203875961,
+    0.8548769107761434
+   ],
+   "drift": 0.0025727069001824088,
+   "surviving_rows": [
+    0.8548769107761434
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.8548769107761434,
+   "copies": [
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "jpeg_compression:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8724966221930024,
+    0.8749800781349152
+   ],
+   "drift": 0.0024834559419127933,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8749800781349152,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "bad_photocopy:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8708296119433694,
+    0.8732182454274058
+   ],
+   "drift": 0.0023886334840363954,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8732182454274058,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "perspective:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8735264077162392,
+    0.8758996069397121
+   ],
+   "drift": 0.0023731992234728994,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8758996069397121,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "motion_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8942454019023603,
+    0.8965917267009471
+   ],
+   "drift": 0.002346324798586763,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8965917267009471,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "shadow_lighting:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8723306681416261,
+    0.8745569625271569
+   ],
+   "drift": 0.0022262943855307915,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8723306681416261,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "vidore/colpali-v1.3",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8495769175047294,
+    0.8517942900870409
+   ],
+   "drift": 0.002217372582311472,
+   "surviving_rows": [
+    0.8517942900870409
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.8517942900870409,
+   "copies": [
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "bad_photocopy:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8671554267375378,
+    0.8693177658360433
+   ],
+   "drift": 0.0021623390985054947,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8671554267375378,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "perspective:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9721625507950213,
+    0.974165082750002
+   ],
+   "drift": 0.0020025319549806797,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.974165082750002,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8031262400191529,
+    0.8050402420239656
+   ],
+   "drift": 0.0019140020048127315,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8050402420239656,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "contrast:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8034379040360605,
+    0.805343711943382
+   ],
+   "drift": 0.0019058079073214218,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.805343711943382,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "perspective:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8707728329628187,
+    0.8726780105049423
+   ],
+   "drift": 0.001905177542123604,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8707728329628187,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "brightness:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8025604398728294,
+    0.8042304898382945
+   ],
+   "drift": 0.001670049965465048,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8042304898382945,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "rotation:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8701991975642475,
+    0.8717785603122029
+   ],
+   "drift": 0.0015793627479554484,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8701991975642475,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "Qwen/Qwen3-VL-Embedding-2B",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9291938033199793,
+    0.9306472231192204
+   ],
+   "drift": 0.0014534197992411846,
+   "surviving_rows": [
+    0.9306472231192204,
+    0.9291938033199793,
+    0.9306472231192204
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.9306472231192204,
+   "copies": [
+    "matrix-w16-p6:matrices_phase1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 9,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9711303866964293,
+    0.9725755130108598
+   ],
+   "drift": 0.0014451263144305004,
+   "surviving_rows": [
+    0.9725755130108598,
+    0.9725755130108598,
+    0.9725755130108598,
+    0.9711303866964293
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.9711303866964293,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p5:matrices_phase1.tar.gz",
+    "matrix-w16-p5:matrices_1784066423_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "contrast:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9698122786734702,
+    0.9711938958421651
+   ],
+   "drift": 0.001381617168694893,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9711938958421651,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "OpenSearch-AI/Ops-Colqwen3-4B",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9352891759924417,
+    0.9366707931611364
+   ],
+   "drift": 0.001381617168694782,
+   "surviving_rows": [
+    0.9366707931611364
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.9366707931611364,
+   "copies": [
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "ocr/bge-m3-surya",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 9,
+   "n_classes": 5,
+   "class_ndcg5": [
+    0.8924450345718284,
+    0.8929844434651301,
+    0.8932955363320323,
+    0.8937631425947874,
+    0.8938266517405232
+   ],
+   "drift": 0.001381617168694782,
+   "surviving_rows": [
+    0.8937631425947874,
+    0.8937631425947874
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.8937631425947874,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784179794_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p4:matrices_1783882993_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "ocr/bm25-surya",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 9,
+   "n_classes": 5,
+   "class_ndcg5": [
+    0.5796340350066957,
+    0.5796340350066957,
+    0.5796340350066957,
+    0.5796340350066957,
+    0.5810156521753905
+   ],
+   "drift": 0.001381617168694782,
+   "surviving_rows": [
+    0.5796340350066957,
+    0.5796340350066957
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.5796340350066957,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784179794_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p4:matrices_1783882993_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "shadow_lighting:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9724484947193884,
+    0.9738301118880831
+   ],
+   "drift": 0.001381617168694671,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9738301118880831,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "bad_photocopy:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9698122786734702,
+    0.9711303866964293
+   ],
+   "drift": 0.0013181080229590636,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9711303866964293,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 9,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9300167439006054,
+    0.9313348519235644
+   ],
+   "drift": 0.0013181080229589526,
+   "surviving_rows": [
+    0.9313348519235644,
+    0.9313348519235644,
+    0.9313348519235644,
+    0.9300167439006054
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.9300167439006054,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p5:matrices_phase1.tar.gz",
+    "matrix-w16-p5:matrices_1784066423_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "bad_photocopy:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9724484947193884,
+    0.9737666027423474
+   ],
+   "drift": 0.0013181080229589526,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9737666027423474,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "contrast:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9711938958421651,
+    0.972512003865124
+   ],
+   "drift": 0.0013181080229589526,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9711938958421651,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "ink_bleed:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9695646949523038,
+    0.9708828029752627
+   ],
+   "drift": 0.0013181080229589526,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9695646949523038,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "perspective:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9765464876785728,
+    0.9778557852142875
+   ],
+   "drift": 0.0013092975357147374,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9778557852142875,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "motion_blur:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9826185950714291,
+    0.9839278926071438
+   ],
+   "drift": 0.0013092975357146264,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9839278926071438,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "rotation:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8726934434152297,
+    0.8739965953933689
+   ],
+   "drift": 0.0013031519781392387,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8739965953933689,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "brightness:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8712301183343655,
+    0.8725156700561607
+   ],
+   "drift": 0.0012855517217952306,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8725156700561607,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "shadow_lighting:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8024262120125738,
+    0.8036730264557312
+   ],
+   "drift": 0.0012468144431574402,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8024262120125738,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "pixelate:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8718223833879037,
+    0.873068808634483
+   ],
+   "drift": 0.0012464252465792525,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.873068808634483,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "motion_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.6786637885802138,
+    0.679820837576698
+   ],
+   "drift": 0.0011570489964841668,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.6786637885802138,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "brightness:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8618486611568037,
+    0.8629955659947457
+   ],
+   "drift": 0.0011469048379419977,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8618486611568037,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "contrast:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8717311745326222,
+    0.8728698214164754
+   ],
+   "drift": 0.0011386468838532338,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8728698214164754,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "ink_bleed:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8057170675943398,
+    0.8068516754158879
+   ],
+   "drift": 0.0011346078215480615,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8068516754158879,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "defocus_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8618331732969732,
+    0.862943430015413
+   ],
+   "drift": 0.0011102567184397838,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8618331732969732,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "OpenSearch-AI/Ops-Colqwen3-4B",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9436148293819757,
+    0.9447129148633461
+   ],
+   "drift": 0.0010980854813703589,
+   "surviving_rows": [
+    0.9436148293819757
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.9436148293819757,
+   "copies": [
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "ocr/bge-m3-surya",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 9,
+   "n_classes": 5,
+   "class_ndcg5": [
+    0.8975269392264575,
+    0.8976834526223106,
+    0.8976834526223106,
+    0.8979034751638993,
+    0.898618665147821
+   ],
+   "drift": 0.0010917259213634178,
+   "surviving_rows": [
+    0.8975269392264575,
+    0.8975269392264575
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.8975269392264575,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784179794_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p4:matrices_1783882993_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "clean"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8020657066556061,
+    0.8031457784093057
+   ],
+   "drift": 0.0010800717536996185,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8031457784093057,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "ModernVBERT/colmodernvbert",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7581777133838002,
+    0.7592482376855929
+   ],
+   "drift": 0.0010705243017926636,
+   "surviving_rows": [
+    0.7592482376855929,
+    0.7581777133838002
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.7581777133838002,
+   "copies": [
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "rotation:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7965394515049046,
+    0.7976071082041857
+   ],
+   "drift": 0.0010676566992811054,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.7965394515049046,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "resolution_loss:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8712300647350985,
+    0.8722964983778374
+   ],
+   "drift": 0.001066433642738951,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8712300647350985,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "shadow_lighting:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8707986911732515,
+    0.8718378176484674
+   ],
+   "drift": 0.001039126475215868,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8718378176484674,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "perspective:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8740001567469728,
+    0.8750213706059115
+   ],
+   "drift": 0.0010212138589386077,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8750213706059115,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "brightness:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8681755039993191,
+    0.8691920212577728
+   ],
+   "drift": 0.001016517258453753,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8681755039993191,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "jpeg_compression:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8730558527296334,
+    0.8740712869901968
+   ],
+   "drift": 0.001015434260563386,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8740712869901968,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "ink_bleed:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9419836945673106,
+    0.9429907097233675
+   ],
+   "drift": 0.0010070151560569451,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9429907097233675,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "contrast:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8727667396542341,
+    0.8736790921525565
+   ],
+   "drift": 0.000912352498322333,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8736790921525565,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "resolution_loss:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8560842428950466,
+    0.8569811611328055
+   ],
+   "drift": 0.000896918237758948,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8569811611328055,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "brightness:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8007934841977711,
+    0.8016833791246785
+   ],
+   "drift": 0.0008898949269073864,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8016833791246785,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "jpeg_compression:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8708177390364097,
+    0.87169452641312
+   ],
+   "drift": 0.0008767873767102641,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.87169452641312,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "defocus_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8028122922184382,
+    0.8036508790720259
+   ],
+   "drift": 0.0008385868535877306,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8036508790720259,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "motion_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8032758018338437,
+    0.804113953041884
+   ],
+   "drift": 0.0008381512080403164,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8032758018338437,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "ink_bleed:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8667620430537492,
+    0.867587831048284
+   ],
+   "drift": 0.0008257879945348101,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.867587831048284,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "resolution_loss:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8026822691998761,
+    0.8034934169510739
+   ],
+   "drift": 0.0008111477511978382,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8026822691998761,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "bad_photocopy:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8033328525746767,
+    0.8041361157288713
+   ],
+   "drift": 0.0008032631541946555,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8041361157288713,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "pixelate:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8713697946168419,
+    0.8721589344918744
+   ],
+   "drift": 0.0007891398750324852,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8721589344918744,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "resolution_loss:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.956406654554111,
+    0.9571494057176104
+   ],
+   "drift": 0.0007427511634994222,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9571494057176104,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "contrast:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8700167798536844,
+    0.8707182722270392
+   ],
+   "drift": 0.0007014923733548173,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8707182722270392,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "jpeg_compression:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9782346581878777,
+    0.9789278926071439
+   ],
+   "drift": 0.0006932344192661644,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9789278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "bad_photocopy:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8692466355928191,
+    0.8699326937056105
+   ],
+   "drift": 0.0006860581127914323,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8699326937056105,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "pixelate:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7945954961306935,
+    0.7952740279850102
+   ],
+   "drift": 0.0006785318543167662,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.7952740279850102,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "shadow_lighting:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8743781061701977,
+    0.8750296821592672
+   ],
+   "drift": 0.0006515759890695083,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8743781061701977,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "motion_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.868547621575178,
+    0.8691981145663574
+   ],
+   "drift": 0.0006504929911794743,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8691981145663574,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "defocus_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.4426085382738254,
+    0.4432529433355655
+   ],
+   "drift": 0.0006444050617400721,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.4426085382738254,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "motion_blur:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8500559063289003,
+    0.8506909650595162
+   ],
+   "drift": 0.0006350587306159783,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8506909650595162,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "vidore/colqwen2-v1.0",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9003323877882424,
+    0.9009565074468507
+   ],
+   "drift": 0.0006241196586083131,
+   "surviving_rows": [
+    0.9003323877882424
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.9003323877882424,
+   "copies": [
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "clean"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8715842696946802,
+    0.8721234229695294
+   ],
+   "drift": 0.0005391532748492134,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8721234229695294,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "ink_bleed:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7369936011813646,
+    0.737503016715604
+   ],
+   "drift": 0.0005094155342394435,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.737503016715604,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "pixelate:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8018138704252311,
+    0.8023221994884557
+   ],
+   "drift": 0.0005083290632246218,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8023221994884557,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8755723967877205,
+    0.8760688086344831
+   ],
+   "drift": 0.0004964118467626344,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8760688086344831,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "rotation:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7872118234639016,
+    0.7877080630884293
+   ],
+   "drift": 0.0004962396245277167,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.7872118234639016,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "Qwen/Qwen3-VL-Embedding-2B",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9368273065569894,
+    0.9373224739993223
+   ],
+   "drift": 0.0004951674423329111,
+   "surviving_rows": [
+    0.9373224739993223,
+    0.9368273065569894,
+    0.9373224739993223
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.9373224739993223,
+   "copies": [
+    "matrix-w16-p6:matrices_phase1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "contrast:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8716044005557286,
+    0.8720925544484025
+   ],
+   "drift": 0.00048815389267387044,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8720925544484025,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "perspective:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9675589581250007,
+    0.9680265643877559
+   ],
+   "drift": 0.0004676062627552158,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9675589581250007,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "motion_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9713504092380181,
+    0.9718180155007732
+   ],
+   "drift": 0.00046760626275510475,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9718180155007732,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "ocr/bm25-surya",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 9,
+   "n_classes": 5,
+   "class_ndcg5": [
+    0.5800804396498802,
+    0.5800804396498802,
+    0.5805480459126353,
+    0.5805480459126353,
+    0.5805480459126353
+   ],
+   "drift": 0.00046760626275510475,
+   "surviving_rows": [
+    0.5805480459126353,
+    0.5805480459126353
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.5805480459126353,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784179794_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p4:matrices_1783882993_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "ink_bleed:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8720795985435527,
+    0.8725404452687032
+   ],
+   "drift": 0.00046084672515056546,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8720795985435527,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "resolution_loss:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7972664833743022,
+    0.7977182126455229
+   ],
+   "drift": 0.00045172927122072437,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.7977182126455229,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "bad_photocopy:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9777964206794891,
+    0.9782346581878777
+   ],
+   "drift": 0.00043823750838856146,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9782346581878777,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "pixelate:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9814871231437746,
+    0.9819253606521631
+   ],
+   "drift": 0.00043823750838845044,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9814871231437746,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "brightness:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8705476215751781,
+    0.8709682588272226
+   ],
+   "drift": 0.0004206372520445534,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8705476215751781,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "shadow_lighting:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8047093330021594,
+    0.8050712186213721
+   ],
+   "drift": 0.00036188561921268736,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8047093330021594,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "ModernVBERT/colmodernvbert",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7613090968720513,
+    0.7616221236637575
+   ],
+   "drift": 0.00031302679170619463,
+   "surviving_rows": [
+    0.7613090968720513,
+    0.7616221236637575
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.7616221236637575,
+   "copies": [
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "perspective:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9739866252839363,
+    0.9742977181508383
+   ],
+   "drift": 0.00031109286690200744,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9739866252839363,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "pixelate:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8388568132626346,
+    0.8391542378913895
+   ],
+   "drift": 0.0002974246287549276,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8391542378913895,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "shadow_lighting:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8727311745326222,
+    0.8730249855587823
+   ],
+   "drift": 0.0002938110261601068,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8730249855587823,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "bad_photocopy:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8076136888477473,
+    0.8079050536192091
+   ],
+   "drift": 0.000291364771461744,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8079050536192091,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "perspective:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.798724010470559,
+    0.798987317138655
+   ],
+   "drift": 0.00026330666809604164,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.798987317138655,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "perspective:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8032665361626434,
+    0.8035287402444913
+   ],
+   "drift": 0.00026220408184784993,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8032665361626434,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.93156123402516,
+    0.9318088177463266
+   ],
+   "drift": 0.0002475837211666221,
+   "surviving_rows": [
+    0.93156123402516
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.93156123402516,
+   "copies": [
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 9,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9739866252839363,
+    0.9742342090051027
+   ],
+   "drift": 0.00024758372116640004,
+   "surviving_rows": [
+    0.9742342090051027,
+    0.9742342090051027,
+    0.9742342090051027,
+    0.9739866252839363
+   ],
+   "winner_rule": "several_match_rows->newest",
+   "winner_ndcg5": 0.9739866252839363,
+   "copies": [
+    "matrix-w16-p1:matrices_phase1.tar.gz",
+    "matrix-w16-p1:matrices_1783691911_seg1.tar.gz",
+    "matrix-w16-p2:matrices_phase1.tar.gz",
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "matrix-w16-p5:matrices_phase1.tar.gz",
+    "matrix-w16-p5:matrices_1784066423_seg1.tar.gz",
+    "matrix-w11-p5:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "perspective:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.874544006622307,
+    0.8747821739147977
+   ],
+   "drift": 0.00023816729249070967,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.874544006622307,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "motion_blur:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8697631260516393,
+    0.8699729031787166
+   ],
+   "drift": 0.0002097771270772597,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8699729031787166,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "defocus_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.6247904841178774,
+    0.624993032689489
+   ],
+   "drift": 0.000202548571611616,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.624993032689489,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "rotation:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8764574421185196,
+    0.8766327371218751
+   ],
+   "drift": 0.0001752950033554468,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8764574421185196,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "jpeg_compression:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9738301118880831,
+    0.9739866252839363
+   ],
+   "drift": 0.00015651339585320834,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9738301118880831,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "vidore/colqwen2-v1.0",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 3,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9065400324055891,
+    0.9066965458014422
+   ],
+   "drift": 0.00015651339585309731,
+   "surviving_rows": [
+    0.9065400324055891
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.9065400324055891,
+   "copies": [
+    "matrix-w16-p4:matrices_phase1.tar.gz",
+    "matrix-w16-p4:matrices_1783692137_seg1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+    "tabfquad",
+    "clean"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9293309533080887,
+    0.9294874667039417
+   ],
+   "drift": 0.0001565133958529863,
+   "surviving_rows": [
+    0.9294874667039417
+   ],
+   "winner_rule": "matches_surviving_row",
+   "winner_ndcg5": 0.9294874667039417,
+   "copies": [
+    "matrix-w16-p3:matrices_phase1.tar.gz",
+    "mx-dimscan-p1:matrices_phase1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "pixelate:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9535421224817932,
+    0.9536986358776461
+   ],
+   "drift": 0.0001565133958529863,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9535421224817932,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "rotation:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9713292076184473,
+    0.9714857210143003
+   ],
+   "drift": 0.0001565133958529863,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9713292076184473,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "contrast:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8039693412149221,
+    0.8041111441716932
+   ],
+   "drift": 0.00014180295677101995,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8041111441716932,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "resolution_loss:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8710178092523077,
+    0.8711410218755974
+   ],
+   "drift": 0.0001232126232897368,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8710178092523077,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "bad_photocopy:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8660002103462398,
+    0.8661234229695294
+   ],
+   "drift": 0.0001232126232896258,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8661234229695294,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "ink_bleed:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8152631515009968,
+    0.8153306681416261
+   ],
+   "drift": 6.751664062931706e-05,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8152631515009968,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tatdqa",
+    "jpeg_compression:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8041863212159427,
+    0.8042483066412232
+   ],
+   "drift": 6.198542528046413e-05,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8042483066412232,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg5.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg5.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "rotation:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8704764913319538,
+    0.8705274907141295
+   ],
+   "drift": 5.099938217567601e-05,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8704764913319538,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "motion_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.7442358443334737,
+    0.7442868437156492
+   ],
+   "drift": 5.099938217556499e-05,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.7442358443334737,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg4.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg4.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "infovqa",
+    "ink_bleed:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.8696212301741155,
+    0.8696223131720058
+   ],
+   "drift": 1.08299789025601e-06,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.8696212301741155,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg3.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg3.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "brightness:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9789278926071439,
+    0.9789278926071439
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9789278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "brightness:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9782346581878777,
+    0.9782346581878777
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9782346581878777,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "brightness:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9782346581878777,
+    0.9782346581878777
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9782346581878777,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "clean"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9745439557235923,
+    0.9745439557235923
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9745439557235923,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "contrast:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9752371901428583,
+    0.9752371901428583
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9752371901428583,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "defocus_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9752371901428583,
+    0.9752371901428583
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9752371901428583,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "ink_bleed:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9782346581878777,
+    0.9782346581878777
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9782346581878777,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "ink_bleed:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9789278926071439,
+    0.9789278926071439
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9789278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "ink_bleed:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9671625507950213,
+    0.9671625507950213
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9671625507950213,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "jpeg_compression:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9777964206794891,
+    0.9777964206794891
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9777964206794891,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg1.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg1.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "motion_blur:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9789278926071439,
+    0.9789278926071439
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9789278926071439,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "motion_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9765464876785728,
+    0.9765464876785728
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9765464876785728,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "motion_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.981232126232897,
+    0.981232126232897
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.981232126232897,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "perspective:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9752371901428583,
+    0.9752371901428583
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9752371901428583,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "perspective:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9778557852142875,
+    0.9778557852142875
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9778557852142875,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "pixelate:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9814871231437746,
+    0.9814871231437746
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9814871231437746,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "pixelate:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9819253606521631,
+    0.9819253606521631
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9819253606521631,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "pixelate:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9826185950714291,
+    0.9826185950714291
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9826185950714291,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "resolution_loss:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9814871231437746,
+    0.9814871231437746
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9814871231437746,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "resolution_loss:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9819253606521631,
+    0.9819253606521631
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9819253606521631,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "resolution_loss:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9826185950714291,
+    0.9826185950714291
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9826185950714291,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "rotation:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9778557852142875,
+    0.9778557852142875
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9778557852142875,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "rotation:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9815464876785728,
+    0.9815464876785728
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9815464876785728,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "rotation:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9778557852142875,
+    0.9778557852142875
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9778557852142875,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "rotation:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9741650827500021,
+    0.9741650827500021
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9741650827500021,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "shadow_lighting:1"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9802371901428583,
+    0.9802371901428583
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9802371901428583,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "shadow_lighting:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9782346581878777,
+    0.9782346581878777
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9782346581878777,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "syntheticdocqa_artificial_intelligence",
+    "shadow_lighting:3"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9765464876785728,
+    0.9765464876785728
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9765464876785728,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg2.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg2.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "bad_photocopy:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "bad_photocopy:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    0.9963092975357145
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9963092975357145,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "brightness:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "brightness:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "clean"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "contrast:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "contrast:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    0.9963092975357145
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9963092975357145,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "defocus_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "ink_bleed:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    0.9963092975357145
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9963092975357145,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "jpeg_compression:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "jpeg_compression:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "motion_blur:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    0.9963092975357145
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9963092975357145,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "motion_blur:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9815464876785728,
+    0.9815464876785728
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9815464876785728,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "perspective:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9926185950714291,
+    0.9926185950714291
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9926185950714291,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "pixelate:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "pixelate:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "resolution_loss:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "resolution_loss:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "rotation:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9963092975357145,
+    0.9963092975357145
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9963092975357145,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "rotation:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9926185950714291,
+    0.9926185950714291
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9926185950714291,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg8.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg8.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "syntheticdocqa_artificial_intelligence",
+    "shadow_lighting:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    1.0,
+    1.0
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 1.0,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg8.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg8.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "brightness:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.972512003865124,
+    0.972512003865124
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.972512003865124,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "brightness:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9694081815564508,
+    0.9694081815564508
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9694081815564508,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "pixelate:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.972512003865124,
+    0.972512003865124
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.972512003865124,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "resolution_loss:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.9711303866964293,
+    0.9711303866964293
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.9711303866964293,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "rotation:2"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.972200910998222,
+    0.972200910998222
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.972200910998222,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg6.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg6.tar.gz"
+   ]
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "shadow_lighting:4"
+   ],
+   "n_copies": 2,
+   "n_classes": 2,
+   "class_ndcg5": [
+    0.972512003865124,
+    0.972512003865124
+   ],
+   "drift": 0.0,
+   "surviving_rows": [],
+   "winner_rule": "no_row_match->newest",
+   "winner_ndcg5": 0.972512003865124,
+   "copies": [
+    "matrix-w16-p1:matrices_1783753967_seg7.tar.gz",
+    "matrix-w16-p1:matrices_1784373962_seg7.tar.gz"
+   ]
+  }
+ ],
+ "dup_count": 193,
+ "dup_max_drift": 0.00817529365307934,
+ "representation_only": [],
+ "rows_dropped": [
+  {
+   "key": [
+    "ModernVBERT/colmodernvbert",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w16-p2",
+   "ndcg5": 0.7613090968720513,
+   "kept_value": 0.7616221236637575,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "ModernVBERT/colmodernvbert",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w16-p2",
+   "ndcg5": 0.7592482376855929,
+   "kept_value": 0.7581777133838002,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w16-p2",
+   "ndcg5": 0.9313348519235644,
+   "kept_value": 0.9300167439006054,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w16-p5",
+   "ndcg5": 0.9313348519235644,
+   "kept_value": 0.9300167439006054,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w11-p5",
+   "ndcg5": 0.9313348519235644,
+   "kept_value": 0.9300167439006054,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w16-p2",
+   "ndcg5": 0.9316883480296082,
+   "kept_value": 0.9369607801214447,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w16-p5",
+   "ndcg5": 0.9316883480296082,
+   "kept_value": 0.9369607801214447,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "MrLight/dse-qwen2-2b-mrl-v1",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w11-p5",
+   "ndcg5": 0.9316883480296082,
+   "kept_value": 0.9369607801214447,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "Qwen/Qwen3-VL-Embedding-2B",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w11-p5",
+   "ndcg5": 0.9368273065569894,
+   "kept_value": 0.9373224739993223,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "Qwen/Qwen3-VL-Embedding-2B",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w11-p5",
+   "ndcg5": 0.9291938033199793,
+   "kept_value": 0.9306472231192204,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w16-p2",
+   "ndcg5": 0.9725755130108598,
+   "kept_value": 0.9711303866964293,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w16-p5",
+   "ndcg5": 0.9725755130108598,
+   "kept_value": 0.9711303866964293,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "clean"
+   ],
+   "run": "matrix-w11-p5",
+   "ndcg5": 0.9725755130108598,
+   "kept_value": 0.9711303866964293,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w16-p2",
+   "ndcg5": 0.9742342090051027,
+   "kept_value": 0.9739866252839363,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w16-p5",
+   "ndcg5": 0.9742342090051027,
+   "kept_value": 0.9739866252839363,
+   "reason": "dup-cell row not matching winner"
+  },
+  {
+   "key": [
+    "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "tabfquad",
+    "jpeg_compression:2"
+   ],
+   "run": "matrix-w11-p5",
+   "ndcg5": 0.9742342090051027,
+   "kept_value": 0.9739866252839363,
+   "reason": "dup-cell row not matching winner"
+  }
+ ],
+ "recompute_failures": [],
+ "notes": []
+}

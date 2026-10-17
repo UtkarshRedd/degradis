@@ -1,0 +1,48 @@
+# v11a1x-p8 pre-go checks, 2026-09-28T21:17Z (automatic; SECURE RTX L40S; each tabfquad smoke cell within 0.01 of v1.0)
+
+PASS status: phase='phase1_done'
+PASS results_parse: 35 rows parsed, 0 unparseable line(s)
+PASS smoke_cells: all expected cells present
+PASS metrics_finite: all metrics finite
+PASS clean_sanity: clean nDCG@5 above the 0.15 sanity floor
+PASS gpu_rate: neural rows above the 0.1 pages/s floor
+PASS stamps: pod_id(s) ['pod-1faf02cb']
+PASS matrix_recompute: MrLight/dse-qwen2-2b-mrl-v1/tabfquad/clean: nDCG@5 recomputed 0.930484 == reported
+PASS pod_own_stamp: stamps ['pod-1faf02cb'] vs this pod pod-1faf02cb
+PASS surya_rate: surya extraction [0.639, 0.627] p/s (floor 0.2)
+PASS speed_vs_reference: median smoke-rate ratio 3.72 over 12 models vs v11a1q-p18 (4090 class; min 2.54, floor 0.3)
+
+== v11a1x-p8 (L40S, pod pod-1faf02cb)
+model | condition | v1.0 nDCG@5 | pod nDCG@5 | diff | pod batch
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | clean | 0.9295 | 0.9307 | +0.0012 | 4
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | jpeg_compression:2 | 0.9316 | 0.9317 | +0.0002 | 4
+ModernVBERT/colmodernvbert | clean | 0.7616 | 0.7595 | -0.0021 | 16
+ModernVBERT/colmodernvbert | jpeg_compression:2 | 0.7582 | 0.7599 | +0.0017 | 16
+MrLight/dse-qwen2-2b-mrl-v1 | clean | 0.9300 | 0.9305 | +0.0005 | 16
+MrLight/dse-qwen2-2b-mrl-v1 | jpeg_compression:2 | 0.9370 | 0.9339 | -0.0031 | 16
+OpenSearch-AI/Ops-Colqwen3-4B | clean | 0.9367 | 0.9342 | -0.0025 | 4
+OpenSearch-AI/Ops-Colqwen3-4B | jpeg_compression:2 | 0.9436 | 0.9425 | -0.0011 | 4
+Qwen/Qwen3-VL-Embedding-2B | clean | 0.9373 | 0.9383 | +0.0010 | 4
+Qwen/Qwen3-VL-Embedding-2B | jpeg_compression:2 | 0.9306 | 0.9293 | -0.0014 | 4
+TomoroAI/tomoro-colqwen3-embed-8b | clean | 0.9410 | 0.9403 | -0.0007 | 1
+TomoroAI/tomoro-colqwen3-embed-8b | jpeg_compression:2 | 0.9497 | 0.9455 | -0.0042 | 1
+jinaai/jina-embeddings-v4#multi | clean | 0.9583 | 0.9543 | -0.0039 | 4
+jinaai/jina-embeddings-v4#multi | jpeg_compression:2 | 0.9617 | 0.9592 | -0.0026 | 4
+jinaai/jina-embeddings-v4#single | clean | 0.9494 | 0.9473 | -0.0022 | 4
+jinaai/jina-embeddings-v4#single | jpeg_compression:2 | 0.9505 | 0.9460 | -0.0044 | 4
+nvidia/llama-nemotron-colembed-vl-3b-v2 | clean | 0.9711 | 0.9725 | +0.0014 | 16
+nvidia/llama-nemotron-colembed-vl-3b-v2 | jpeg_compression:2 | 0.9740 | 0.9740 | +0.0000 | 16
+ocr/bge-m3-surya | clean | 0.8938 | 0.8939 | +0.0002 | 32
+ocr/bge-m3-surya | jpeg_compression:2 | 0.8975 | 0.8985 | +0.0009 | 32
+ocr/bm25-surya | clean | 0.5796 | 0.5810 | +0.0014 | 70
+ocr/bm25-surya | jpeg_compression:2 | 0.5805 | 0.5805 | +0.0000 | 70
+ocr/bm25-tesseract | clean | 0.5619 | 0.5619 | +0.0000 | 70
+ocr/bm25-tesseract | jpeg_compression:2 | 0.5651 | 0.5651 | +0.0000 | 70
+vidore/colpali-v1.3 | clean | 0.8518 | 0.8536 | +0.0018 | 4
+vidore/colpali-v1.3 | jpeg_compression:2 | 0.8549 | 0.8545 | -0.0004 | 4
+vidore/colqwen2-v1.0 | clean | 0.9003 | 0.8989 | -0.0015 | 8
+vidore/colqwen2-v1.0 | jpeg_compression:2 | 0.9065 | 0.9084 | +0.0019 | 8
+vidore/colqwen2.5-v0.2 | clean | 0.8904 | 0.8855 | -0.0048 | 8
+vidore/colqwen2.5-v0.2 | jpeg_compression:2 | 0.8957 | 0.8934 | -0.0023 | 8
+cells: 30; max |diff| = 0.0048; no v1.0 value: none; EQUIVALENCE CHECK: PASS
+OVERALL: PASS

@@ -1,0 +1,57 @@
+{
+ "vidore_v3_finance_en": {
+  "seed": 15937114456710621277,
+  "seed_label": "20260925|calibration_panel|vidore_v3_finance_en",
+  "n_pages": 2942,
+  "n_documents": 6,
+  "n_pixel_duplicate_members_excluded": 17,
+  "near_blank_rejected": [],
+  "ink_min": 0.005,
+  "allocation": {
+   "bank_of_america_2024": 3,
+   "citigroup_2024": 8,
+   "goldman_sachs_2024": 5,
+   "jpmorgan_chase_2024": 4,
+   "morgan_stanley_2024": 2,
+   "wells_fargo_2024": 3
+  }
+ },
+ "realmmrag_finslides": {
+  "seed": 17885886086684569836,
+  "seed_label": "20260925|calibration_panel|realmmrag_finslides",
+  "n_pages": 2280,
+  "n_documents": 65,
+  "n_pixel_duplicate_members_excluded": 50,
+  "near_blank_rejected": [],
+  "ink_min": 0.005,
+  "decks_drawn": [
+   "ibm-2q11-earnings-charts",
+   "ibm-3q14-earnings-charts",
+   "ibm-1q18-earnings-charts",
+   "ibm-4q18-earnings-charts",
+   "ibm-2q21-earnings-charts",
+   "ibm-3q24-earnings-charts",
+   "ibm-1q17-earnings-charts",
+   "ibm-1q13-earnings-charts",
+   "ibm-3q12-earnings-charts",
+   "ibm-3q10-earnings-charts",
+   "ibm-1q15-earnings-charts",
+   "ibm-4q08-earnings-charts",
+   "ibm-4q15-earnings-charts",
+   "ibm-4q12-earnings-charts",
+   "ibm-2q16-earnings-charts",
+   "ibm-4q23-earnings-charts",
+   "ibm-2q12-earnings-charts",
+   "ibm-2q09-earnings-charts",
+   "ibm-2q19-earnings-charts",
+   "ibm-3q15-earnings-charts",
+   "ibm-2q10-earnings-charts",
+   "ibm-1q20-earnings-charts",
+   "ibm-2q24-earnings-charts",
+   "ibm-3q17-earnings-charts",
+   "ibm-3q18-earnings-charts"
+  ]
+ },
+ "panel_pages_csv_sha256": "287de15b5f7e0191aa1d7e7a0960da56f7de9bf8bcca143de85100df9cf838e4",
+ "script_sha256": "58311d7b00ab82af781029249a0d391a1458f1ce328c06eb91545a14f82efc90"
+}

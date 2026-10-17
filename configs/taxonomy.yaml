@@ -1,0 +1,55 @@
+# DocRobust corruption taxonomy v1.0 (LOCKED 2026-07-02: names/families AND severity
+# parameters are frozen per docs/calibration/CALIBRATION_REPORT.md — 13/13 monotone
+# delta-CER ladders, Holm-adjusted p<0.001, visual QA passed. Any change to the taxonomy
+# or its parameters requires a version bump.)
+# 12 core types across 5 families + 1 compound condition.
+# Severities: 4 per type (+ clean). Grid: 12 x 4 = 48 conditions + clean + dim_scan x 4.
+#
+# tests/test_taxonomy.py asserts the code registry matches this file exactly.
+
+version: "1.0"
+locked: 2026-07-02
+severities: 4
+
+families:
+  photometric:
+    - name: brightness
+      source: vendored imagenet-c (reimplemented numpy/cv2 for speed, parity-tested)
+    - name: contrast
+      source: vendored imagenet-c
+  geometric:
+    - name: rotation
+      source: docrobust (cv2; expanded-canvas white-fill policy, resize back)
+    - name: perspective
+      source: docrobust (cv2; expanded-canvas white-fill policy, resize back)
+    - name: resolution_loss
+      source: docrobust (downscale-then-upscale)
+  compression:
+    - name: jpeg_compression
+      source: vendored imagenet-c
+    - name: pixelate
+      source: vendored imagenet-c
+  blur:
+    - name: defocus_blur
+      source: vendored imagenet-c
+    - name: motion_blur
+      source: vendored imagenet-c (reimplemented numpy/cv2 for speed, parity-tested)
+  physical:
+    - name: ink_bleed
+      source: augraphy InkBleed
+    - name: shadow_lighting
+      source: augraphy LightingGradient/ShadowCast (shape-restored)
+    - name: bad_photocopy
+      source: augraphy BadPhotoCopy (noise_type PINNED to a working type from {1,2,3,5};
+        noise_type=4/Worley is deterministically broken under numba 0.65.1)
+  compound:
+    - name: dim_scan
+      source: docrobust (brightness-down + gaussian noise, severity-matched)
+      note: reported separately from the 12 core types
+
+notes:
+  - Weather corruptions (snow/frost/fog/spatter) intentionally excluded (document-irrelevant).
+  - Geometry policy - every corruption returns the input's exact (H, W, 3) shape.
+  - Determinism - per-image seed = SHA-256(dataset|image_id|corruption|severity) truncated
+    to 64 bits (base.derive_seed); global random/np.random seeded per call for Augraphy.
+  - Encode policy for shipped derivatives - JPEG q85-90 (ImageNet-C precedent).

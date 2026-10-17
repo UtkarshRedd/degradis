@@ -1,0 +1,121 @@
+{
+  "subset_key": "syntheticdocqa_energy",
+  "hf_repo": "vidore/syntheticDocQA_energy_test",
+  "tier": "redistributable",
+  "registry_expected_license_tag": "mit",
+  "audited_at": "2026-07-02T01:39:05.233879+00:00",
+  "status": "ok",
+  "live_license_tags": [
+    "mit"
+  ],
+  "revision_sha": "a2f2f358463b03b84506849460ab5094a358526c",
+  "last_modified": "2025-06-20T15:43:42+00:00",
+  "gated": false,
+  "downloads": 1676,
+  "verdict": "MATCH",
+  "error": null,
+  "license_tags_from_repo_tags": [
+    "mit"
+  ],
+  "likes": 2,
+  "private": false,
+  "repo_tags": [
+    "task_categories:document-question-answering",
+    "task_categories:visual-document-retrieval",
+    "language:en",
+    "license:mit",
+    "size_categories:1K<n<10K",
+    "format:parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2407.01449",
+    "region:us",
+    "multimodal",
+    "retrieval",
+    "Document Retrieval",
+    "energy"
+  ],
+  "card_yaml": {
+    "language": [
+      "en"
+    ],
+    "license": "mit",
+    "size_categories": [
+      "n<1K"
+    ],
+    "task_categories": [
+      "document-question-answering",
+      "visual-document-retrieval"
+    ],
+    "dataset_info": {
+      "features": [
+        {
+          "name": "query",
+          "dtype": "string"
+        },
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "image_filename",
+          "dtype": "string"
+        },
+        {
+          "name": "answer",
+          "dtype": "string"
+        },
+        {
+          "name": "page",
+          "dtype": "string"
+        },
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "prompt",
+          "dtype": "string"
+        },
+        {
+          "name": "source",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "test",
+          "num_bytes": 323014157,
+          "num_examples": 1000
+        }
+      ],
+      "download_size": 273604911,
+      "dataset_size": 323014157
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "data/test-*"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "multimodal",
+      "retrieval",
+      "Document Retrieval",
+      "energy"
+    ]
+  },
+  "card_sha256": "976b59cd35d584796aaa1640f7c0ba4b3dc5a9a171dbe5b88af712bd69c63698",
+  "registry_upstream_note": "ILLUIN synthetic pages (ViDoRe); MIT tag on card",
+  "registry_hf_revision_pinned": null,
+  "note": "revision_sha is a candidate for the W4 pinning gate; this audit never edits the registry"
+}

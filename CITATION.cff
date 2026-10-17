@@ -1,0 +1,63 @@
+# Citation metadata for Degradis (Citation File Format 1.2.0).
+# The arXiv identifier of the paper is added when arXiv announces it.
+cff-version: 1.2.0
+message: >-
+  If you use Degradis (the benchmark, the corrupted corpus, the loader, the calibration
+  tables or the frozen result store), please cite the paper listed under preferred-citation
+  and this release.
+type: software
+title: "Degradis: A Severity-Controlled Corruption-Robustness Benchmark for Visual Document Retrieval"
+abstract: >-
+  Visual document retrievers rival OCR pipelines on clean benchmarks, but real documents may
+  arrive as noisy scans, screenshots and photos. Clean benchmarks cannot show which damage a
+  retriever survives. Degradis is, to our knowledge, the first OCR-calibrated benchmark for
+  visual document retrieval, applying 12 corruption types at four severities on the same
+  13,551 pages: ten ViDoRe V1 subsets, two harder financial subsets (5,222 pages) and 1,600
+  generated look-alike pages. An independent OCR engine measures how much each level hurts
+  legibility. Across 12 visual retrievers and three OCR pipelines, retrieval loss
+  follows that engine's character error: for the ten full-grid retrievers the two correlate
+  at r=-0.574 over 4,800 results, and at r=-0.78 on the financial subsets. At equal error,
+  smaller pixel change does not protect retrieval: the models behave more like readers than
+  lookers. The strongest defocus blur cuts nDCG@5 by 44.6% on ViDoRe V1 and by 90% on the
+  financial subsets. With a strong engine, OCR pipelines hold up about as well as visual
+  retrievers, except under blur; with a weak one, worse. On the annual reports, answers in
+  tables are more fragile than answers in text. Single-vector retrievers, on images or OCR
+  text, barely separate pages differing only in a printed value; multi-vector retrievers and
+  keyword search can, to varying degrees, until blur erases it. We release corrupted pages
+  where licenses allow and code to rebuild the rest, with all scores and calibration data,
+  so new retrievers can be benchmarked against these 15 systems on one calibrated grid.
+authors:
+  - family-names: Lal
+    given-names: Utkarsh
+    email: utkarsh.lal.official1@gmail.com
+version: 1.0.0
+repository-code: "https://github.com/utkarsh-lal/degradis"
+url: "https://huggingface.co/datasets/utkarsh-lal/degradis"
+doi: "10.5281/zenodo.24406003"
+# MIT covers the code; CC-BY-4.0 covers the Degradis data artifacts. Upstream data and the
+# evaluated models keep their own licences (LICENSING.md).
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - visual document retrieval
+  - robustness benchmark
+  - image corruption
+  - OCR calibration
+  - reproducibility
+  - ColPali
+  - ViDoRe
+preferred-citation:
+  type: unpublished
+  title: "Degradis: A Severity-Controlled Corruption-Robustness Benchmark for Visual Document Retrieval"
+  authors:
+    - family-names: Lal
+      given-names: Utkarsh
+      email: utkarsh.lal.official1@gmail.com
+    - family-names: Hegde
+      given-names: Anusha
+    - family-names: Chikkankod
+      given-names: Arjun Vinayak
+  year: 2026
+  notes: >-
+    arXiv preprint.

@@ -1,0 +1,190 @@
+{
+ "schema": "docrobust.gate_results.v1",
+ "ts": "2026-07-03T00:04:22.759287+00:00",
+ "pod_id": null,
+ "subset": "shiftproject",
+ "hf_repo": "vidore/shiftproject_test",
+ "upstream_revision": "6e6223b3839a3f4e62d676e70a1b715ee520cc66",
+ "n_pages": 60,
+ "batches": [
+  4,
+  8,
+  16
+ ],
+ "corrupt_condition": "defocus_blur:2",
+ "timing_excludes_page_decode": true,
+ "matrix_pages_per_model": 490000,
+ "env": {
+  "python": "3.11.11",
+  "torch": "2.8.0.dev20250319+cu128",
+  "cuda": "12.8",
+  "cudnn": 90800,
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "gpu_vram_gb": 47.4,
+  "gpu_count": 1,
+  "torchvision": "0.22.0.dev20250319+cu128",
+  "transformers": "5.12.1",
+  "colpali-engine": "0.3.17",
+  "peft": "0.19.1",
+  "accelerate": "1.14.0",
+  "tokenizers": "0.22.2",
+  "safetensors": "0.8.0",
+  "numpy": "2.4.6",
+  "scipy": "1.17.0",
+  "scikit-image": "0.26.0",
+  "opencv-python-headless": "4.13.0.92",
+  "augraphy": "8.2.6",
+  "numba": "0.65.1",
+  "datasets": "5.0.0",
+  "pillow": "12.3.0"
+ },
+ "models": [
+  {
+   "model": "vidore/colSmol-256M",
+   "status": "ok",
+   "clean": [
+    {
+     "batch": 4,
+     "status": "ok",
+     "pages_per_s": 2.629,
+     "embed_seconds": 22.82,
+     "vram_alloc_gb": 1.802,
+     "vram_reserved_gb": 2.164,
+     "mean_tokens_per_page": 875.0
+    },
+    {
+     "batch": 8,
+     "status": "ok",
+     "pages_per_s": 2.75,
+     "embed_seconds": 21.82,
+     "vram_alloc_gb": 3.153,
+     "vram_reserved_gb": 4.436,
+     "mean_tokens_per_page": 875.0
+    },
+    {
+     "batch": 16,
+     "status": "ok",
+     "pages_per_s": 2.791,
+     "embed_seconds": 21.5,
+     "vram_alloc_gb": 5.853,
+     "vram_reserved_gb": 8.371,
+     "mean_tokens_per_page": 875.0
+    }
+   ],
+   "corrupted": {
+    "condition": "defocus_blur:2",
+    "batch": 8,
+    "status": "ok",
+    "corruption_cpu_seconds": 13.04,
+    "corruption_cpu_s_per_page": 0.2173,
+    "embed_seconds": 22.51,
+    "embed_pages_per_s": 2.666,
+    "end_to_end_pages_per_s": 1.688,
+    "vram_alloc_gb": 3.153,
+    "vram_reserved_gb": 4.436,
+    "throughput_cost_vs_clean_pct": 62.9
+   },
+   "revision": "99ca96f1f6b95b3a69e6abef74a2416cb738fed0",
+   "dtype": "torch.bfloat16",
+   "matrix_hours_at_best_batch": 48.8
+  },
+  {
+   "model": "vidore/colqwen2-v1.0",
+   "status": "ok",
+   "clean": [
+    {
+     "batch": 4,
+     "status": "ok",
+     "pages_per_s": 6.746,
+     "embed_seconds": 8.89,
+     "vram_alloc_gb": 5.7,
+     "vram_reserved_gb": 5.787,
+     "mean_tokens_per_page": 747.0
+    },
+    {
+     "batch": 8,
+     "status": "ok",
+     "pages_per_s": 7.503,
+     "embed_seconds": 8.0,
+     "vram_alloc_gb": 7.203,
+     "vram_reserved_gb": 7.357,
+     "mean_tokens_per_page": 747.0
+    },
+    {
+     "batch": 16,
+     "status": "ok",
+     "pages_per_s": 6.966,
+     "embed_seconds": 8.61,
+     "vram_alloc_gb": 10.189,
+     "vram_reserved_gb": 10.434,
+     "mean_tokens_per_page": 747.0
+    }
+   ],
+   "corrupted": {
+    "condition": "defocus_blur:2",
+    "batch": 8,
+    "status": "ok",
+    "corruption_cpu_seconds": 12.74,
+    "corruption_cpu_s_per_page": 0.2124,
+    "embed_seconds": 9.63,
+    "embed_pages_per_s": 6.231,
+    "end_to_end_pages_per_s": 2.682,
+    "vram_alloc_gb": 7.203,
+    "vram_reserved_gb": 7.357,
+    "throughput_cost_vs_clean_pct": 179.8
+   },
+   "revision": "9fe8a713422a7cb4ef79ca77a09b381ee2243101",
+   "dtype": "torch.bfloat16",
+   "matrix_hours_at_best_batch": 18.1
+  },
+  {
+   "model": "vidore/colqwen2.5-v0.2",
+   "status": "ok",
+   "clean": [
+    {
+     "batch": 4,
+     "status": "ok",
+     "pages_per_s": 4.967,
+     "embed_seconds": 12.08,
+     "vram_alloc_gb": 8.625,
+     "vram_reserved_gb": 8.836,
+     "mean_tokens_per_page": 747.0
+    },
+    {
+     "batch": 8,
+     "status": "ok",
+     "pages_per_s": 5.567,
+     "embed_seconds": 10.78,
+     "vram_alloc_gb": 10.135,
+     "vram_reserved_gb": 10.447,
+     "mean_tokens_per_page": 747.0
+    },
+    {
+     "batch": 16,
+     "status": "ok",
+     "pages_per_s": 5.596,
+     "embed_seconds": 10.72,
+     "vram_alloc_gb": 13.121,
+     "vram_reserved_gb": 13.652,
+     "mean_tokens_per_page": 747.0
+    }
+   ],
+   "corrupted": {
+    "condition": "defocus_blur:2",
+    "batch": 8,
+    "status": "ok",
+    "corruption_cpu_seconds": 11.93,
+    "corruption_cpu_s_per_page": 0.1988,
+    "embed_seconds": 12.37,
+    "embed_pages_per_s": 4.85,
+    "end_to_end_pages_per_s": 2.469,
+    "vram_alloc_gb": 10.135,
+    "vram_reserved_gb": 10.447,
+    "throughput_cost_vs_clean_pct": 125.5
+   },
+   "revision": "92908120384b7a2110c5beda3ab29cbdb2c08e49",
+   "dtype": "torch.bfloat16",
+   "matrix_hours_at_best_batch": 24.3
+  }
+ ]
+}

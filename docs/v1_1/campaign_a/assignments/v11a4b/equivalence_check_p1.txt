@@ -1,0 +1,23 @@
+# v11a4b-p1 pre-go checks, 2026-09-30T09:09Z (automatic; SECURE RTX L40S; each tabfquad smoke cell within 0.01 of v1.0)
+
+PASS status: phase='phase1_done'
+PASS results_parse: 11 rows parsed, 0 unparseable line(s)
+PASS smoke_cells: all expected cells present
+PASS metrics_finite: all metrics finite
+PASS clean_sanity: clean nDCG@5 above the 0.15 sanity floor
+PASS gpu_rate: neural rows above the 0.1 pages/s floor
+PASS stamps: pod_id(s) ['pod-9b1e4abc']
+PASS matrix_recompute: jinaai/jina-embeddings-v4#multi/tabfquad/clean: nDCG@5 recomputed 0.954308 == reported
+PASS pod_own_stamp: stamps ['pod-9b1e4abc'] vs this pod pod-9b1e4abc
+PASS speed_vs_reference: median smoke-rate ratio 3.93 over 3 models vs v11a1q-p18 (4090 class; min 3.93, floor 0.3)
+
+== v11a4b-p1 (L40S, pod pod-9b1e4abc)
+model | condition | v1.0 nDCG@5 | pod nDCG@5 | diff | pod batch
+TomoroAI/tomoro-colqwen3-embed-8b | clean | 0.9410 | 0.9403 | -0.0007 | 1
+TomoroAI/tomoro-colqwen3-embed-8b | jpeg_compression:2 | 0.9497 | 0.9455 | -0.0042 | 1
+jinaai/jina-embeddings-v4#multi | clean | 0.9583 | 0.9543 | -0.0039 | 4
+jinaai/jina-embeddings-v4#multi | jpeg_compression:2 | 0.9617 | 0.9592 | -0.0026 | 4
+jinaai/jina-embeddings-v4#single | clean | 0.9494 | 0.9473 | -0.0022 | 4
+jinaai/jina-embeddings-v4#single | jpeg_compression:2 | 0.9505 | 0.9460 | -0.0044 | 4
+cells: 6; max |diff| = 0.0044; no v1.0 value: none; EQUIVALENCE CHECK: PASS
+OVERALL: PASS

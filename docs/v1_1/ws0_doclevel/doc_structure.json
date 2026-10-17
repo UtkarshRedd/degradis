@@ -1,0 +1,578 @@
+{
+ "arxivqa": {
+  "n_pages": 500,
+  "n_documents": 500,
+  "n_documents_multipage": 0,
+  "n_pages_in_multipage_docs": 0,
+  "frac_pages_in_multipage_docs": 0.0,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 1.0,
+   "mean": 1.0,
+   "max": 1,
+   "top10": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hist": {
+    "1": 500,
+    "2-5": 0,
+    "6-20": 0,
+    "21-100": 0,
+    ">100": 0
+   }
+  },
+  "page_field_empty_rows": 500,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 500,
+  "n_queries_with_gold": 500,
+  "n_qrels_rows": 500,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 0,
+  "frac_queries_gold_in_multipage_doc": 0.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 500,
+  "queries_per_gold_document": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "size_of_gold_document": {
+   "mean": 1.0,
+   "median": 1.0,
+   "frac_singleton": 1.0
+  },
+  "example_doc_key": "images/1810.10511_2.jpg",
+  "example_image_filename": "images/1810.10511_2.jpg",
+  "aside_distinct_arxiv_papers": 497
+ },
+ "docvqa": {
+  "n_pages": 500,
+  "n_documents": 500,
+  "n_documents_multipage": 0,
+  "n_pages_in_multipage_docs": 0,
+  "frac_pages_in_multipage_docs": 0.0,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 1.0,
+   "mean": 1.0,
+   "max": 1,
+   "top10": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hist": {
+    "1": 500,
+    "2-5": 0,
+    "6-20": 0,
+    "21-100": 0,
+    ">100": 0
+   }
+  },
+  "page_field_empty_rows": 0,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 500,
+  "n_queries_with_gold": 500,
+  "n_qrels_rows": 500,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 0,
+  "frac_queries_gold_in_multipage_doc": 0.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 500,
+  "queries_per_gold_document": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "size_of_gold_document": {
+   "mean": 1.0,
+   "median": 1.0,
+   "frac_singleton": 1.0
+  },
+  "example_doc_key": "rnbx0223",
+  "example_image_filename": "rnbx0223"
+ },
+ "infovqa": {
+  "n_pages": 500,
+  "n_documents": 500,
+  "n_documents_multipage": 0,
+  "n_pages_in_multipage_docs": 0,
+  "frac_pages_in_multipage_docs": 0.0,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 1.0,
+   "mean": 1.0,
+   "max": 1,
+   "top10": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hist": {
+    "1": 500,
+    "2-5": 0,
+    "6-20": 0,
+    "21-100": 0,
+    ">100": 0
+   }
+  },
+  "page_field_empty_rows": 500,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 500,
+  "n_queries_with_gold": 500,
+  "n_qrels_rows": 500,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 0,
+  "frac_queries_gold_in_multipage_doc": 0.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 500,
+  "queries_per_gold_document": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "size_of_gold_document": {
+   "mean": 1.0,
+   "median": 1.0,
+   "frac_singleton": 1.0
+  },
+  "example_doc_key": "https://blog.hubspot.com/hs-fs/hub/53/file-250043455-jpg/Blog-Related_Images/KontestappInfographic.jpg?width=645&amp;name=KontestappInfographic.jpg",
+  "example_image_filename": "https://blog.hubspot.com/hs-fs/hub/53/file-250043455-jpg/Blog-Related_Images/KontestappInfographic.jpg?width=645&amp;name=KontestappInfographic.jpg"
+ },
+ "shiftproject": {
+  "n_pages": 1000,
+  "n_documents": 5,
+  "n_documents_multipage": 5,
+  "n_pages_in_multipage_docs": 1000,
+  "frac_pages_in_multipage_docs": 1.0,
+  "pages_per_doc": {
+   "min": 121,
+   "median": 172.0,
+   "mean": 200.0,
+   "max": 333,
+   "top10": [
+    333,
+    207,
+    172,
+    167,
+    121
+   ],
+   "hist": {
+    "1": 0,
+    "2-5": 0,
+    "6-20": 0,
+    "21-100": 0,
+    ">100": 5
+   }
+  },
+  "page_field_empty_rows": 0,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 100,
+  "n_queries_with_gold": 100,
+  "n_qrels_rows": 100,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 100,
+  "frac_queries_gold_in_multipage_doc": 1.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 5,
+  "queries_per_gold_document": {
+   "max": 20,
+   "mean": 20.0
+  },
+  "size_of_gold_document": {
+   "mean": 200.0,
+   "median": 172.0,
+   "frac_singleton": 0.0
+  },
+  "example_doc_key": "data/scrapped_pdfs_split/pages_extracted/shift_project_test/Approvisionnement-petrolier-futur-de-lUE_Shift-Project_Mai-2021_RAPPORT-COMPLET.pdf",
+  "example_image_filename": "data/scrapped_pdfs_split/pages_extracted/shift_project_test/Approvisionnement-petrolier-futur-de-lUE_Shift-Project_Mai-2021_RAPPORT-COMPLET.pdf/page_130.jpg"
+ },
+ "syntheticdocqa_artificial_intelligence": {
+  "n_pages": 968,
+  "n_documents": 79,
+  "n_documents_multipage": 64,
+  "n_pages_in_multipage_docs": 953,
+  "frac_pages_in_multipage_docs": 0.984504132231405,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 4.0,
+   "mean": 12.253164556962025,
+   "max": 126,
+   "top10": [
+    126,
+    75,
+    70,
+    59,
+    53,
+    51,
+    50,
+    34,
+    30,
+    29
+   ],
+   "hist": {
+    "1": 15,
+    "2-5": 27,
+    "6-20": 25,
+    "21-100": 11,
+    ">100": 1
+   }
+  },
+  "page_field_empty_rows": 0,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 100,
+  "n_queries_with_gold": 100,
+  "n_qrels_rows": 100,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 100,
+  "frac_queries_gold_in_multipage_doc": 1.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 31,
+  "queries_per_gold_document": {
+   "max": 14,
+   "mean": 3.225806451612903
+  },
+  "size_of_gold_document": {
+   "mean": 41.73,
+   "median": 34.0,
+   "frac_singleton": 0.0
+  },
+  "example_doc_key": "data/scrapped_pdfs_split/pages_extracted/artificial_intelligence_test/56d723cb-c0dd-4803-88fe-0a15af11d49d.pdf",
+  "example_image_filename": "data/scrapped_pdfs_split/pages_extracted/artificial_intelligence_test/56d723cb-c0dd-4803-88fe-0a15af11d49d.pdf/page_249.jpg"
+ },
+ "syntheticdocqa_energy": {
+  "n_pages": 977,
+  "n_documents": 87,
+  "n_documents_multipage": 79,
+  "n_pages_in_multipage_docs": 969,
+  "frac_pages_in_multipage_docs": 0.9918116683725691,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 5.0,
+   "mean": 11.229885057471265,
+   "max": 109,
+   "top10": [
+    109,
+    98,
+    72,
+    38,
+    34,
+    34,
+    32,
+    26,
+    26,
+    25
+   ],
+   "hist": {
+    "1": 8,
+    "2-5": 36,
+    "6-20": 31,
+    "21-100": 11,
+    ">100": 1
+   }
+  },
+  "page_field_empty_rows": 0,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 100,
+  "n_queries_with_gold": 100,
+  "n_qrels_rows": 100,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 100,
+  "frac_queries_gold_in_multipage_doc": 1.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 41,
+  "queries_per_gold_document": {
+   "max": 8,
+   "mean": 2.4390243902439024
+  },
+  "size_of_gold_document": {
+   "mean": 30.69,
+   "median": 16.0,
+   "frac_singleton": 0.0
+  },
+  "example_doc_key": "data/scrapped_pdfs_split/pages_extracted/energy_test/04a016c8-2e61-4e1f-ae28-07b1b6e02cbc.pdf",
+  "example_image_filename": "data/scrapped_pdfs_split/pages_extracted/energy_test/04a016c8-2e61-4e1f-ae28-07b1b6e02cbc.pdf/page_841.jpg"
+ },
+ "syntheticdocqa_government_reports": {
+  "n_pages": 972,
+  "n_documents": 93,
+  "n_documents_multipage": 85,
+  "n_pages_in_multipage_docs": 964,
+  "frac_pages_in_multipage_docs": 0.9917695473251029,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 8.0,
+   "mean": 10.451612903225806,
+   "max": 54,
+   "top10": [
+    54,
+    47,
+    46,
+    41,
+    37,
+    33,
+    27,
+    26,
+    25,
+    25
+   ],
+   "hist": {
+    "1": 8,
+    "2-5": 27,
+    "6-20": 47,
+    "21-100": 11,
+    ">100": 0
+   }
+  },
+  "page_field_empty_rows": 0,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 100,
+  "n_queries_with_gold": 100,
+  "n_qrels_rows": 100,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 100,
+  "frac_queries_gold_in_multipage_doc": 1.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 43,
+  "queries_per_gold_document": {
+   "max": 7,
+   "mean": 2.3255813953488373
+  },
+  "size_of_gold_document": {
+   "mean": 19.13,
+   "median": 13.0,
+   "frac_singleton": 0.0
+  },
+  "example_doc_key": "data/scrapped_pdfs_split/pages_extracted/government-reports_test/18b0d914-cdcf-4cb9-b638-ad03478c44a4.pdf",
+  "example_image_filename": "data/scrapped_pdfs_split/pages_extracted/government-reports_test/18b0d914-cdcf-4cb9-b638-ad03478c44a4.pdf/page_132.jpg"
+ },
+ "syntheticdocqa_healthcare_industry": {
+  "n_pages": 965,
+  "n_documents": 85,
+  "n_documents_multipage": 77,
+  "n_pages_in_multipage_docs": 957,
+  "frac_pages_in_multipage_docs": 0.9917098445595854,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 6.0,
+   "mean": 11.352941176470589,
+   "max": 120,
+   "top10": [
+    120,
+    109,
+    51,
+    36,
+    34,
+    33,
+    27,
+    22,
+    21,
+    20
+   ],
+   "hist": {
+    "1": 8,
+    "2-5": 34,
+    "6-20": 34,
+    "21-100": 7,
+    ">100": 2
+   }
+  },
+  "page_field_empty_rows": 0,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 100,
+  "n_queries_with_gold": 100,
+  "n_qrels_rows": 100,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 100,
+  "frac_queries_gold_in_multipage_doc": 1.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 38,
+  "queries_per_gold_document": {
+   "max": 12,
+   "mean": 2.6315789473684212
+  },
+  "size_of_gold_document": {
+   "mean": 39.91,
+   "median": 16.0,
+   "frac_singleton": 0.0
+  },
+  "example_doc_key": "data/scrapped_pdfs_split/pages_extracted/healthcare_industry_test/7e97f33f-743c-4fec-8730-62ebe5b89d01.pdf",
+  "example_image_filename": "data/scrapped_pdfs_split/pages_extracted/healthcare_industry_test/7e97f33f-743c-4fec-8730-62ebe5b89d01.pdf/page_6.jpg"
+ },
+ "tabfquad": {
+  "n_pages": 70,
+  "n_documents": 70,
+  "n_documents_multipage": 0,
+  "n_pages_in_multipage_docs": 0,
+  "frac_pages_in_multipage_docs": 0.0,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 1.0,
+   "mean": 1.0,
+   "max": 1,
+   "top10": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hist": {
+    "1": 70,
+    "2-5": 0,
+    "6-20": 0,
+    "21-100": 0,
+    ">100": 0
+   }
+  },
+  "page_field_empty_rows": 70,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 280,
+  "n_queries_with_gold": 280,
+  "n_qrels_rows": 280,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 0,
+  "frac_queries_gold_in_multipage_doc": 0.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 70,
+  "queries_per_gold_document": {
+   "max": 4,
+   "mean": 4.0
+  },
+  "size_of_gold_document": {
+   "mean": 1.0,
+   "median": 1.0,
+   "frac_singleton": 1.0
+  },
+  "example_doc_key": "<home>/Downloads/test/2315.png",
+  "example_image_filename": "<home>/Downloads/test/2315.png"
+ },
+ "tatdqa": {
+  "n_pages": 277,
+  "n_documents": 277,
+  "n_documents_multipage": 0,
+  "n_pages_in_multipage_docs": 0,
+  "frac_pages_in_multipage_docs": 0.0,
+  "pages_per_doc": {
+   "min": 1,
+   "median": 1.0,
+   "mean": 1.0,
+   "max": 1,
+   "top10": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hist": {
+    "1": 277,
+    "2-5": 0,
+    "6-20": 0,
+    "21-100": 0,
+    ">100": 0
+   }
+  },
+  "page_field_empty_rows": 0,
+  "duplicate_doc_page_pairs": 0,
+  "n_queries": 1663,
+  "n_queries_with_gold": 1663,
+  "n_qrels_rows": 1663,
+  "n_queries_multi_gold_pages": 0,
+  "n_queries_gold_in_multipage_doc": 0,
+  "frac_queries_gold_in_multipage_doc": 0.0,
+  "n_queries_with_gt1_gold_page_in_same_doc": 0,
+  "n_query_doc_pairs_with_gt1_gold_page": 0,
+  "gold_docs_per_query": {
+   "max": 1,
+   "mean": 1.0
+  },
+  "n_distinct_gold_documents": 277,
+  "queries_per_gold_document": {
+   "max": 7,
+   "mean": 6.003610108303249
+  },
+  "size_of_gold_document": {
+   "mean": 1.0,
+   "median": 1.0,
+   "frac_singleton": 1.0
+  },
+  "example_doc_key": "data/downloaded_datasets/tatdqa/test/637fab7088ea6c78a5dba55f17e833bd.pdf",
+  "example_image_filename": "data/downloaded_datasets/tatdqa/test/637fab7088ea6c78a5dba55f17e833bd.pdf"
+ }
+}

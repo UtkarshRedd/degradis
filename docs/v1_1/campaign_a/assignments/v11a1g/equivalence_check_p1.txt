@@ -1,0 +1,44 @@
+# v11a1g-p1 pre-go checks, 2026-09-26T22:16Z (third and fourth PS-D.f notes: each tabfquad smoke cell within 0.01 of v1.0)
+
+
+=== p1 (v11a1g-p1) ===
+  PASS status: phase='phase1_done'
+  PASS results_parse: 29 rows parsed, 0 unparseable line(s)
+  PASS smoke_cells: all expected cells present
+  PASS metrics_finite: all metrics finite
+  PASS clean_sanity: clean nDCG@5 above the 0.15 sanity floor
+  PASS gpu_rate: neural rows above the 0.1 pages/s floor
+  PASS stamps: pod_id(s) ['pod-4752cbb1']
+  PASS matrix_recompute: MrLight/dse-qwen2-2b-mrl-v1/tabfquad/clean: nDCG@5 recomputed 0.931335 == reported
+  => p1: PASS
+
+PASS pod_distinct: 1 pod(s) with non-overlapping pod_id stamps
+
+=== fleet smoke verdict: PASS - safe to --go all ===
+
+model | condition | v1.0 nDCG@5 | pod nDCG@5 | diff
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | clean | 0.9295 | 0.9293 | -0.0002
+Alibaba-NLP/gme-Qwen2-VL-2B-Instruct | jpeg_compression:2 | 0.9316 | 0.9318 | +0.0002
+ModernVBERT/colmodernvbert | clean | 0.7616 | 0.7613 | -0.0003
+ModernVBERT/colmodernvbert | jpeg_compression:2 | 0.7582 | 0.7592 | +0.0011
+MrLight/dse-qwen2-2b-mrl-v1 | clean | 0.9300 | 0.9313 | +0.0013
+MrLight/dse-qwen2-2b-mrl-v1 | jpeg_compression:2 | 0.9370 | 0.9317 | -0.0053
+OpenSearch-AI/Ops-Colqwen3-4B | clean | 0.9367 | 0.9353 | -0.0014
+OpenSearch-AI/Ops-Colqwen3-4B | jpeg_compression:2 | 0.9436 | 0.9447 | +0.0011
+Qwen/Qwen3-VL-Embedding-2B | clean | 0.9373 | 0.9368 | -0.0005
+Qwen/Qwen3-VL-Embedding-2B | jpeg_compression:2 | 0.9306 | 0.9292 | -0.0015
+TomoroAI/tomoro-colqwen3-embed-8b | clean | 0.9410 | 0.9408 | -0.0002
+TomoroAI/tomoro-colqwen3-embed-8b | jpeg_compression:2 | 0.9497 | 0.9461 | -0.0036
+jinaai/jina-embeddings-v4#multi | clean | 0.9583 | 0.9546 | -0.0036
+jinaai/jina-embeddings-v4#multi | jpeg_compression:2 | 0.9617 | 0.9612 | -0.0005
+jinaai/jina-embeddings-v4#single | clean | 0.9494 | 0.9473 | -0.0022
+jinaai/jina-embeddings-v4#single | jpeg_compression:2 | 0.9505 | 0.9473 | -0.0031
+nvidia/llama-nemotron-colembed-vl-3b-v2 | clean | 0.9711 | 0.9726 | +0.0014
+nvidia/llama-nemotron-colembed-vl-3b-v2 | jpeg_compression:2 | 0.9740 | 0.9742 | +0.0002
+vidore/colpali-v1.3 | clean | 0.8518 | 0.8496 | -0.0022
+vidore/colpali-v1.3 | jpeg_compression:2 | 0.8549 | 0.8523 | -0.0026
+vidore/colqwen2-v1.0 | clean | 0.9003 | 0.9010 | +0.0006
+vidore/colqwen2-v1.0 | jpeg_compression:2 | 0.9065 | 0.9067 | +0.0002
+vidore/colqwen2.5-v0.2 | clean | 0.8904 | 0.8872 | -0.0031
+vidore/colqwen2.5-v0.2 | jpeg_compression:2 | 0.8957 | 0.8930 | -0.0027
+cells: 24; max |diff| = 0.0053; EQUIVALENCE CHECK: PASS

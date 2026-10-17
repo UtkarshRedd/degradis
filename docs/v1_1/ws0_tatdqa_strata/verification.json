@@ -1,0 +1,13 @@
+{
+ "n_cells": 639,
+ "n_queries": 1663,
+ "n_docs": 277,
+ "max_abs_dev_mean_vs_store": 0.0,
+ "tolerance": 1e-06,
+ "pass": true,
+ "n_cells_exact_zero_dev": 639,
+ "provenance_counts": {
+  "resolved_sorted_docids": 639
+ },
+ "seconds": 180.18809849990066
+}

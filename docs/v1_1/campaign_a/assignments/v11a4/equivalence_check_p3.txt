@@ -1,0 +1,23 @@
+# v11a4-p3 pre-go checks, 2026-09-30T04:52Z (automatic; SECURE RTX L40S; each tabfquad smoke cell within 0.01 of v1.0)
+
+PASS status: phase='phase1_done'
+PASS results_parse: 11 rows parsed, 0 unparseable line(s)
+PASS smoke_cells: all expected cells present
+PASS metrics_finite: all metrics finite
+PASS clean_sanity: clean nDCG@5 above the 0.15 sanity floor
+PASS gpu_rate: neural rows above the 0.1 pages/s floor
+PASS stamps: pod_id(s) ['pod-af037a60']
+PASS matrix_recompute: ocr/bm25-tesseract/tabfquad/clean: nDCG@5 recomputed 0.561885 == reported
+PASS pod_own_stamp: stamps ['pod-af037a60'] vs this pod pod-af037a60
+PASS surya_rate: surya extraction [0.616, 0.433] p/s (floor 0.2)
+
+== v11a4-p3 (L40S, pod pod-af037a60)
+model | condition | v1.0 nDCG@5 | pod nDCG@5 | diff | pod batch
+ocr/bge-m3-surya | clean | 0.8938 | 0.8939 | +0.0002 | 32
+ocr/bge-m3-surya | jpeg_compression:2 | 0.8975 | 0.8985 | +0.0009 | 32
+ocr/bm25-surya | clean | 0.5796 | 0.5810 | +0.0014 | 70
+ocr/bm25-surya | jpeg_compression:2 | 0.5805 | 0.5805 | +0.0000 | 70
+ocr/bm25-tesseract | clean | 0.5619 | 0.5619 | +0.0000 | 70
+ocr/bm25-tesseract | jpeg_compression:2 | 0.5651 | 0.5651 | +0.0000 | 70
+cells: 6; max |diff| = 0.0014; no v1.0 value: none; EQUIVALENCE CHECK: PASS
+OVERALL: PASS

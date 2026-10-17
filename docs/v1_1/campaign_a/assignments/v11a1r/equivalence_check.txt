@@ -1,0 +1,48 @@
+# v11a1r pre-go checks, 2026-09-27T03:04Z (eighth PS-D.f note: jina-v4 at batch 4 and Tomoro; each tabfquad smoke cell within 0.01 of v1.0)
+
+
+=== p1 (v11a1r-p1) ===
+  PASS status: phase='phase1_done'
+  PASS results_parse: 11 rows parsed, 0 unparseable line(s)
+  PASS smoke_cells: all expected cells present
+  PASS metrics_finite: all metrics finite
+  PASS clean_sanity: clean nDCG@5 above the 0.15 sanity floor
+  PASS gpu_rate: neural rows above the 0.1 pages/s floor
+  PASS stamps: pod_id(s) ['pod-d03ff865']
+  PASS matrix_recompute: jinaai/jina-embeddings-v4#multi/tabfquad/clean: nDCG@5 recomputed 0.957723 == reported
+  => p1: PASS
+
+=== p2 (v11a1r-p2) ===
+  PASS status: phase='phase1_done'
+  PASS results_parse: 11 rows parsed, 0 unparseable line(s)
+  PASS smoke_cells: all expected cells present
+  PASS metrics_finite: all metrics finite
+  PASS clean_sanity: clean nDCG@5 above the 0.15 sanity floor
+  PASS gpu_rate: neural rows above the 0.1 pages/s floor
+  PASS stamps: pod_id(s) ['pod-1684a4e7']
+  PASS matrix_recompute: jinaai/jina-embeddings-v4#multi/tabfquad/clean: nDCG@5 recomputed 0.957723 == reported
+  => p2: PASS
+
+PASS pod_distinct: 2 pod(s) with non-overlapping pod_id stamps
+
+=== fleet smoke verdict: PASS - safe to --go all ===
+
+== v11a1r-p1
+model | condition | v1.0 nDCG@5 (batch 16) | pod nDCG@5 | diff | pod batch
+TomoroAI/tomoro-colqwen3-embed-8b | clean | 0.9410 | 0.9408 | -0.0002 | 1
+TomoroAI/tomoro-colqwen3-embed-8b | jpeg_compression:2 | 0.9497 | 0.9461 | -0.0036 | 1
+jinaai/jina-embeddings-v4#multi | clean | 0.9583 | 0.9577 | -0.0005 | 4
+jinaai/jina-embeddings-v4#multi | jpeg_compression:2 | 0.9617 | 0.9581 | -0.0036 | 4
+jinaai/jina-embeddings-v4#single | clean | 0.9494 | 0.9499 | +0.0005 | 4
+jinaai/jina-embeddings-v4#single | jpeg_compression:2 | 0.9505 | 0.9465 | -0.0040 | 4
+cells: 6; max |diff| = 0.0040; EQUIVALENCE CHECK: PASS
+== v11a1r-p2
+model | condition | v1.0 nDCG@5 (batch 16) | pod nDCG@5 | diff | pod batch
+TomoroAI/tomoro-colqwen3-embed-8b | clean | 0.9410 | 0.9408 | -0.0002 | 1
+TomoroAI/tomoro-colqwen3-embed-8b | jpeg_compression:2 | 0.9497 | 0.9461 | -0.0036 | 1
+jinaai/jina-embeddings-v4#multi | clean | 0.9583 | 0.9577 | -0.0005 | 4
+jinaai/jina-embeddings-v4#multi | jpeg_compression:2 | 0.9617 | 0.9581 | -0.0036 | 4
+jinaai/jina-embeddings-v4#single | clean | 0.9494 | 0.9499 | +0.0005 | 4
+jinaai/jina-embeddings-v4#single | jpeg_compression:2 | 0.9505 | 0.9465 | -0.0040 | 4
+cells: 6; max |diff| = 0.0040; EQUIVALENCE CHECK: PASS
+OVERALL: PASS

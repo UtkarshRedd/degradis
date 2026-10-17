@@ -1,0 +1,670 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{url}
+\usepackage{microtype}
+\usepackage[hidelinks,bookmarksdepth=2]{hyperref}
+\hypersetup{pdftitle={Degradis: A Severity-Controlled Corruption-Robustness Benchmark for Visual Document Retrieval},
+  pdfauthor={Utkarsh Lal, Anusha Hegde, Arjun Vinayak Chikkankod},
+  pdfkeywords={Visual document retrieval, Robustness, Corruption benchmark, OCR, Reproducibility}}
+\newcommand{\dcer}{$\Delta$CER}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\raggedbottom
+\hyphenation{ViDoRe}
+
+\begin{document}
+
+\title{Degradis: A Severity-Controlled Corruption-Robustness Benchmark for Visual Document Retrieval}
+\titlerunning{Degradis}
+\author{Utkarsh Lal\inst{1} \and Anusha Hegde\inst{2} \and Arjun Vinayak Chikkankod\inst{3}}
+\authorrunning{U. Lal et al.}
+\institute{Independent Researcher, Arlington, VA, United States\\
+\email{utkarsh.lal.official1@gmail.com}
+\and
+Manipal Academy of Higher Education, Manipal, India\\
+\email{anusha.hegde@manipal.edu}
+\and
+Technological University Dublin, Dublin, Ireland\\
+\email{arjunvinayak.chikkankod@mytudublin.ie}}
+\maketitle
+
+\begin{abstract}
+Visual document retrievers rival OCR pipelines on clean benchmarks, but real documents may arrive as noisy scans, screenshots and photos. Clean benchmarks cannot show which damage a retriever survives. Degradis is, to our knowledge, the first OCR-calibrated benchmark for visual document retrieval, applying 12 corruption types at four severities on the same 13{,}551 pages: ten ViDoRe V1 subsets, two harder financial subsets (5{,}222 pages) and 1{,}600 generated look-alike pages. An independent OCR engine measures how much each level hurts legibility. Across 12 visual retrievers and three OCR pipelines, retrieval loss follows that engine's character error: for the ten full-grid retrievers the two correlate at $r=-0.574$ over 4{,}800 results, and at $r=-0.78$ on the financial subsets. At equal error, smaller pixel change does not protect retrieval: the models behave more like readers than lookers. The strongest defocus blur cuts nDCG@5 by 44.6\% on ViDoRe V1 and by 90\% on the financial subsets. With a strong engine, OCR pipelines hold up about as well as visual retrievers, except under blur; with a weak one, worse. On the annual reports, answers in tables are more fragile than answers in text. Single-vector retrievers, on images or OCR text, barely separate pages differing only in a printed value; multi-vector retrievers and keyword search can, to varying degrees, until blur erases it. We release corrupted pages where licenses allow and code to rebuild the rest, with all scores and calibration data, so new retrievers can be benchmarked against these 15 systems on one calibrated grid.
+\keywords{Visual document retrieval \and Robustness \and Corruption benchmark \and OCR \and Reproducibility.}
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Visual document retrievers such as ColPali embed the page image itself and match it against text queries. On the ViDoRe benchmark~\cite{faysse2025colpali} they outperform strong OCR- and captioning-based text pipelines, but that result is for native-quality pages. Real-world document collections may look different (scans, fax chains, phone capture, recompression). The damage is locked in at \emph{index time}, on the page side: the corrupted pixels are embedded, while queries stay clean text. Clean-benchmark evaluation cannot say \emph{which} corruption types matter, \emph{how much}, or for \emph{which} architectures.
+
+Two recent studies show the damage matters; neither decomposes it by corruption type and severity on identical pages. On naturally degraded documents, Most et al.~\cite{10.1145/3704268.3742698} find that vision-based retrieval generalizes worse than OCR-based retrieval across four hand-labeled quality levels. Each level, however, contains different documents, so document identity is confounded with severity. On the synthetic side, RobustVisRAG~\cite{Chen_2026_CVPR} finds vision-based retrieval ahead of its OCR baseline. It draws one random (type, severity) pair per page, reports aggregates only, and uses a single OCR engine (PP-OCR). At face value, the two studies point in opposite directions. Our design can probe one explanation, the OCR engine: every system sees the same corrupted pages, and two different OCR engines are compared side by side. Section~\ref{sec:engines} argues that both studies can be right, because they measured different OCR engines (Llama 3.2 90B and Nougat in Most et al., PP-OCR in RobustVisRAG).
+
+Image classification (ImageNet-C~\cite{hendrycks2018benchmarking}) and layout analysis (RoDLA~\cite{Chen_2024_CVPR}) have benchmarks with graded corruption levels. To our knowledge, no existing resource for visual document retrieval combines three things. First, severity levels tied to a measured legibility quantity (OCR error). Second, every corruption type applied on its own, at every level, to the same pages, which gives a full grid. Third, a set of systems broad enough to compare OCR pipelines with visual encoders directly and to ask what drives the loss. Calibration lets us measure how retrieval quality falls, step by step, as the damage grows, instead of only showing that damage hurts. It also shows what a single averaged number hides: the same severity level means very different amounts of damage for different corruption types. For example, the harshest photocopy setting leaves a page easier for OCR to read than the mildest defocus blur (Sect.~\ref{sec:resource}).
+
+The main finding is a \emph{dissociation}: retrieval loss follows how legible a page stays, not how much its pixels change. We ran ten visual retrievers on the full grid (scope V10, Table~\ref{tab:scopes}). Across their corrupted cells, loss tracks the character error rate of a held-out OCR engine (one that no evaluated pipeline uses) more closely than it tracks pixel-level structural change. When corruptions leave pages equally hard to read, changing the pixels less does not protect retrieval (Sect.~\ref{sec:dissociation}). These retrievers behave more like \emph{readers than lookers}: what mainly hurts them is text becoming hard to read, not the page merely looking different. The damage is also concentrated: blur dominates, while at the highest severity (severity~4, s4) nine of twelve types cost under 5\% on the ViDoRe V1 pages, and rotation, which is harsh for the held-out OCR engine, costs only $\approx$3\% there.
+
+Most ViDoRe V1 pages are easy for current retrievers: across the visual fleet, clean macro-averaged scores range from 0.79 to 0.91. We therefore also test on pages that are harder to retrieve: annual reports from ViDoRe V3~\cite{loison-etal-2026-vidore} (clean nDCG@5 0.43--0.68 across the visual fleet) and earnings slides from REAL-MM-RAG~\cite{wasserman-etal-2025-real} (0.57--0.90). Together they form the \emph{hard split}. On these pages the strongest defocus blur removes 90\% of retrieval quality, and loss follows legibility even more closely ($r=-0.78$). We also generate 1{,}600 \emph{look-alike} pages: 200 families of eight pages that differ only in their printed values. On them, retrievers that pool a page into a single vector perform near chance, whether they read the image or its OCR text. We test four confirmatory hypotheses on the hard split and the look-alike pages (H4--H7, Sect.~\ref{sec:setup}); three hold (Sect.~\ref{sec:findings}).
+
+We contribute:
+\begin{itemize}
+\item \textbf{An OCR-calibrated, severity-controlled benchmark.} It has 12 corruption types in five families, each at four severities, applied to three kinds of pages: the ten ViDoRe V1 subsets, a hard split of financial reports and slides, and a generated set of look-alike pages. On a 175-page calibration panel, the held-out engine's character error (\dcer{}) never falls as severity rises, for all 13 types (the 12 core types and one compound type; trend tests positive at Holm-adjusted $p<0.001$). A band table reports this error for every level. Because every system that runs a condition sees exactly the same corrupted pages, a future retriever scored on this grid can be compared type by type and level by level with the ten systems that ran every condition, and with the other five on the conditions they ran. Clean benchmarks do not measure this axis.
+\item \textbf{The measurement}: the legibility dissociation, an OCR-versus-visual head-to-head, and seven hypotheses (H1--H7, Sect.~\ref{sec:setup}), with confirmatory and exploratory tests kept apart. Four of the six confirmatory tests hold: corrupting the page that answers the query costs more than corrupting the other pages (H3), harder pages lose more (H4), answers in tables are more fragile than answers in text (H5), and single-vector retrievers can barely tell look-alike pages apart (H6). Two do not: the matched-backbone comparison of multi- and single-vector design (H1), and mild blur hurting look-alike search more than ordinary search (H7). The dissociation also holds on the harder pages.
+\item \textbf{An open, reproducible release}: the code, the calibration data, a loader that regenerates every corrupted image, and the stored scores of every run, with licensing documented (Sect.~\ref{sec:release}). New retrievers enter through a documented interface, and the stored scores let anyone recompute every grid result in this paper without a GPU.
+\end{itemize}
+
+\textbf{Terminology.}
+\begin{itemize}
+\item \emph{Condition}: one corruption type at one of four severity levels (s1--s4), or the clean page. The four levels of a type form its \emph{ladder}.
+\item \emph{System}: one evaluated retriever or OCR pipeline.
+\item \emph{Cell}: the result of one system on one subset under one condition.
+\item nDCG@5: the retrieval score, from 0 to 1, of how highly a system ranks the correct pages within its top five results.
+\item $R$: the ratio of corrupted to clean nDCG@5.
+\item \emph{Clean baseline}: the clean score that $R$ divides by. Corrupted pages are saved as JPEG (quality~85); $R$ uses the lossless clean page on ViDoRe V1 and the clean page saved as JPEG on the financial and look-alike pages (Sect.~\ref{sec:setup}).
+\item \dcer{}: the character error rate between an OCR engine's transcript of the corrupted page and its transcript of the clean page. We measure it with docTR~\cite{doctr2021}, a \emph{held-out} engine, meaning that no evaluated system uses it.
+\item \emph{Scope codes} (Table~\ref{tab:scopes}): short names for evaluation scopes. The most frequent, V10 (also written visual-10), denotes the ten visual systems run on every condition.
+\item \emph{Pixel change}: one minus the grayscale structural similarity (SSIM) of the corrupted and the clean page; Sect.~\ref{sec:resource} also uses its multi-scale form, MS-SSIM.
+\item \emph{Band table}: the held-out \dcer{} of every corruption type at every severity (Sect.~\ref{sec:resource}).
+\item \emph{Single-} and \emph{multi-vector}: a single-vector retriever describes a page with one vector; a multi-vector retriever keeps one vector per image patch.
+\item \emph{Fleet}: the visual systems taken together; a \emph{fleet mean} averages over the ten V10 systems unless stated otherwise.
+\item \emph{Anchor}: the Tesseract$\to$BM25 pipeline, whose error is the denominator of retr-mCE.
+\item H1--H7: the hypotheses we test (Sect.~\ref{sec:setup}).
+\item \emph{Hard split}: the two financial subsets, annual reports (D1) and earnings slides (D2), weighted equally.
+\item \emph{Look-alike pages} (TC, for template collapse): 200 generated page families whose eight members differ only in printed values.
+\end{itemize}
+
+\section{Related Work}\label{sec:related}
+
+\textbf{Corruption benchmarks.} ImageNet-C~\cite{hendrycks2018benchmarking} set the template: a fixed list of corruption types, each applied at graded severities. RoDLA~\cite{Chen_2024_CVPR} brought that template to document layout analysis. Degradis inherits this template and takes nine of its own twelve types from ImageNet-C's reference code and Augraphy (Sect.~\ref{sec:resource}), claiming neither the template nor the types as a contribution. It differs in validation and in task. Kanungo et al.~\cite{888707} argue that degradation models require validation, not just generation; Degradis validates the ordering of every ladder, not its realism, against a held-out engine's \dcer{}, and the measured quantity is retrieval effectiveness. The severity axis could have been perceptual (severities piloted with the learned perceptual metric LPIPS~\cite{cheng-etal-2026-robust}; taxonomies graded by peak signal-to-noise ratio (PSNR) or SSIM~\cite{becker2026causallygroundedtaxonomyimage}). But Sect.~\ref{sec:dissociation} shows that retrieval loss follows character error more closely than pixel similarity, and that at equal character error, smaller pixel change does not protect retrieval. An axis calibrated on pixels would therefore order conditions by a quantity that retrieval loss follows only loosely.
+
+{\sloppy \textbf{Visual document retrieval} has widened quickly: ColPali/ViDoRe~\cite{faysse2025colpali}, single-vector DSE~\cite{ma-etal-2024-unifying}, the ColQwen line~\cite{faysse2025colpali}, the dual readouts of jina-embeddings-v4~\cite{gunther-etal-2025-jina}, ViDoRe V2/V3~\cite{loison-etal-2026-vidore,mace2025vidorebenchmarkv2raising}, and element- and region-level retrieval~\cite{dong-etal-2025-mmdocir,Li_Lu_Liu_Sun_Liu_Xie_2026}. All of it is evaluated on uncorrupted pages: no ViDoRe release (V1--V3) varies the visual quality of the indexed pages. Degradis reuses the ViDoRe data, so its clean numbers are comparable with published ViDoRe results, with one protocol exception: duplicate query texts are kept rather than merged (surplus copies: docvqa 49, tatdqa 17, infovqa 6), which lowers the docvqa score most. The hard split comes from the finance subset of ViDoRe V3~\cite{loison-etal-2026-vidore} and from REAL-MM-RAG's FinSlides~\cite{wasserman-etal-2025-real}, on which clean scores are well below ViDoRe V1's.\par}
+
+\textbf{Degradation and OCR robustness.} Augraphy~\cite{10.1007/978-3-031-41682-8_24}, ShabbyPages~\cite{groleau2023shabbypagesreproducibledocumentdenoising}, DDI-100~\cite{10.1145/3440084.3441192}, and collections of authentically degraded documents~\cite{10.1007/978-3-032-37350-2_12,li2026fardocumentparsingsolved} target denoising, OCR, or parsing, not retrieval. OHRBench~\cite{Zhang_2025_ICCV} and InduOCRBench~\cite{sun-etal-2026-good} study text retrieval-augmented generation (RAG) on noisy OCR output: OHRBench distorts pages and re-runs several OCR engines on them, and InduOCRBench uses the accumulated errors of real engines (there, OCR accuracy decouples from RAG quality). Degradis instead corrupts the page image upstream of both OCR and visual pipelines. How legible a page is depends on who reads it: legibility differs between machine readers, our own calibrator and the evaluated OCR pipelines included (Sect.~\ref{sec:engines}). We therefore read legibility as \emph{engine-relative}: \dcer{} is docTR's reading, not legibility per se. Two further results motivate the OCR swaps of Sect.~\ref{sec:setup}: transcription quality, not the retrieval mechanism, can drive most of a measured OCR-versus-visual difference~\cite{asenov2026retrievalrepresentationreassessingbenchmark}, and document-as-image retrieval can trail source text even on clean pages~\cite{khalighinejad2026documentasimagerepresentationsfallshort}.
+
+\textbf{Query-side robustness} has been studied for typos~\cite{zhuang-zuccon-2021-dealing,10.1145/3477495.3531951}, for query variations (drops of $\approx$20\%~\cite{10.1007/978-3-030-99736-6_27}), and for perturbations in composed retrieval~\cite{sun2023benchmarkingrobustnesstextimagecomposed}, whose robustness ratio $R$ (their $\gamma$) we adopt. Degradis moves the question to the index side.
+
+\textbf{RobustVisRAG positioning.} We position Degradis against RobustVisRAG's Distortion-VisRAG dataset~\cite{Chen_2026_CVPR}. That work offers real recapture distortions and a purification method, which Degradis does not attempt. Degradis adds (i)~the OCR-calibrated severity axis and band table; (ii)~a full per-type grid with response curves and a normalized error score, retr-mCE (defined in Sect.~\ref{sec:setup}, reported in Sect.~\ref{sec:findings}); (iii)~a head-to-head that includes both a weak and a strong OCR engine; (iv)~the analysis of retrieval loss against legibility and pixel change; and (v)~an openly licensed resource that regenerates every corrupted page from seeds. The novelty is scoped narrowly: OCR-calibrated, per-type severity \emph{measurement} of visual retrieval and the legibility analysis it enables, not the corruption of pages as such. Wu et al.~\cite{10.1007/978-981-92-3551-3_35} also degrade pages (8 perturbations at several severities, 9 datasets) to test compressed ColPali-style retrievers.
+
+\section{The Resource: Corpus, Taxonomy, Calibration}\label{sec:resource}
+
+Degradis is built to be reused: a retriever scored on the pages and conditions described below can be compared, condition by condition, with every system in this paper that ran that condition.
+
+\textbf{Corpus.} Degradis builds on the ten ViDoRe V1 evaluation subsets~\cite{faysse2025colpali}. Four of them sample earlier datasets: DocVQA~\cite{9423358}, InfographicVQA~\cite{9706887}, TAT-DQA~\cite{10.1145/3503161.3548422} and ArxivQA~\cite{li-etal-2024-multimodal-arxiv}. The other six were released with ViDoRe: TabFQuAD, four syntheticDocQA subsets (artificial intelligence, energy, government reports, healthcare industry) and shiftproject, whose pages are reports of The Shift Project\footnote{\url{https://theshiftproject.org}}. Each subset is pinned to an exact upstream version, so later upstream changes cannot alter the benchmark. Upstream, tatdqa lists one row per question; its 1{,}663 rows cover only 277 distinct pages, which we count once. In total these subsets give \textbf{6{,}729 unique pages and 3{,}943 queries}. Because tatdqa alone contributes $\approx$42\% of all queries, we average each system's results with equal weight per subset (a \emph{macro-average}). We then average those results across systems. With 49 conditions per page (clean plus 12 types $\times$ 4 severities), one full pass of a system over these subsets encodes $\approx$330{,}000 page images. We share corrupted images only where the source license allows it: two subsets ship as downloadable images, and for the other eight we ship code that rebuilds the corrupted images from the original pages (Sect.~\ref{sec:release}).
+
+{\sloppy \textbf{Harder pages.} Two financial subsets form the \emph{hard split}. D1 (\texttt{vidore\_v3\_\allowbreak finance\_en}, from ViDoRe V3~\cite{loison-etal-2026-vidore}) has 2{,}942 pages from six FY2024 10-K filings and 309 queries with graded relevance. Its pages are large (1700$\times$2200 pixels) and dense with text. D2 (\texttt{realmmrag\_\allowbreak finslides}, from REAL-MM-RAG~\cite{wasserman-etal-2025-real}) has 2{,}280 slides from 65 quarterly earnings decks and 1{,}052 queries, each with exactly one relevant slide. Its slides are small (mostly 1080$\times$658 or 1188$\times$968 pixels). A data audit flagged eight queries: two in D1 whose answering page has an unjudged near-copy, and six in D2 where three question texts recur with different answering slides. We also run the confirmatory tests without these queries. Pixel-identical pages stay separate corpus pages; none of them answers a query.\par}
+
+\textbf{Look-alike pages.} The third set, TC, is generated by Degradis: 1{,}600 pages (1654$\times$2339 pixels) in 200 families of eight siblings, covering five document genres (statement, invoice, purchase order, KPI sheet, lab report). Siblings share a template and differ only in their printed values, which sit in a table cell, inside a figure or in body text (Fig.~\ref{fig:pair}). Each query names one value on one sibling, so the other seven pages of its family are near-perfect distractors, and chance accuracy is 1/8. We use 4{,}800 primary queries, plus a second phrasing of each as a check. Each generated page is pinned by a checksum of its decoded pixels. We checked a sample of 100 of these queries by hand and found all of them correct. To test whether rankings on these pages carry over to real documents, we also build \emph{real slide families} from D2. A family is a connected component of the cross-deck template graph: slides that share a template across quarterly decks, with exact and visually identical copies removed. There are 111 families with queries, holding 228 queries, and each query has one to five look-alike slides. A query's candidates are its answering slide and that slide's siblings in other decks. These pools hold two to six slides, so chance is 0.44 on average, not 0.125. Most queries also name the period printed on the slide (214 of the 228 name the year of the answering deck), so these families are not look-alikes in the strict sense.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={A grid of cropped text from a synthetic bank statement, six rows by five columns. Rows are corruption types: defocus blur, ink bleed, rotation, pixelate, contrast and shadow lighting. Columns are the clean page and severities 1 to 4. Blur and ink bleed make the text unreadable at level 4, rotation tilts it, contrast fades it, and shadow lighting darkens the background while the text stays sharp. Each damaged crop is labelled with its OCR error, from 0.005 to 0.788.}]{figures/fig_examples.pdf}
+\caption{One generated look-alike page (a bank statement; Sect.~\ref{sec:resource}) under six of the twelve corruption types, clean and at s1--s4; every crop shows the same region. Under each corrupted crop: that level's held-out docTR \dcer{} on the calibration panel (C7), the band-table value used throughout. The same level number can mean very different damage: shadow lighting at s4 is easier for OCR to read than defocus blur at s1, and rotation, which leaves the text readable to the eye, has the highest \dcer{} of any type at s1--s3.}
+\label{fig:examples}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Two nearly identical bank-statement pages side by side, and a third panel that shows in black only the pixels that differ between them: the numbers in the summary box, the amounts, balances and references in the table, one value in the text, and the bars and labels of the chart. Below, enlarged, the sentence with the interest earned: 557.50 on the first page and 245.27 on the second.}]{figures/fig_pair.pdf}
+\caption{Two siblings of one look-alike family (the bank statement of Fig.~\ref{fig:examples}). (a, b)~The pages share the template, and every printed value differs: amounts, balances, references, summary totals, and the bars and labels of the chart. (c)~The pixels that differ between them. Bottom: the sentence that holds one of the queried values. The query ``Which Ellsline Capital Bank account statement for Jessane Analytics (Nov 2024) reports interest earned of 557.50 for the period?'' is answered by (a); (b) and the six other siblings are its distractors. All names and figures are fictitious.}
+\label{fig:pair}
+\end{figure}
+
+\textbf{Taxonomy.} Twelve core corruption types span five families: photometric, geometric, compression, blur, and physical. Table~\ref{tab:types} (Appendix~\ref{app:types}) lists every type with its family, source and parameters, and Fig.~\ref{fig:examples} shows six of them on one page. The types are built from vendored (copied-in) ImageNet-C reference functions, from OpenCV-based Degradis code for the geometric types, and from Augraphy~\cite{10.1007/978-3-031-41682-8_24} for the physical types. Two of the ImageNet-C functions are fast reimplementations, tested for parity with the reference code. Clean is the \emph{absence} of corruption, never ``severity~0''. The taxonomy is locked in a versioned configuration file. A test checks that the code and the configuration match. A further type, the compound \texttt{dim\_scan}, is also locked and \dcer{}-calibrated; the retrieval grid uses only the 12 core types. Two rules keep side effects of the transforms out of the comparison. First, geometric warps run inside an expanded \emph{white} canvas, so a warped page has no black corner wedges. The code also asserts the output shape, so the page keeps its input size. Second, the two Augraphy types with random placement tie that placement to the clean page's pixel checksum, so it is identical at every severity.
+
+\textbf{Calibration.} Severity is calibrated with an independent OCR reader. For every damage type (blur, JPEG, ink bleed and so on) at each of its four strengths (s1--s4), we measure how much it confuses docTR~\cite{doctr2021}, an OCR program: what share of its clean-page reading changes on the damaged page. That number is the level's \dcer{}. We run python-doctr 1.0.1 with its default pretrained models (FAST-base text detection, CRNN-VGG16-BN recognition) and default settings, which assume straight, unrotated text. The levels themselves are \emph{parametric}: each is a fixed set of parameter values in the ImageNet-C style, never tuned to any evaluated system. \dcer{} is \emph{pseudo-referenced}: we compare what docTR reads on the clean page with what it reads on the damaged page. If the two readings differ, the damage hurt legibility. We measured it on 175 real pages, 25 from each of 7 subsets, for 13 types (the core types plus \texttt{dim\_scan}) at 4 severities. That is 9{,}100 measurements, with none missing (scope C7, Table~\ref{tab:scopes}). Alongside it we measured grayscale SSIM and MS-SSIM, two pixel-structure scores. All 13 mean \dcer{} ladders are monotone non-decreasing (never falling) from s1 to s4 (Fig.~\ref{fig:calibration}a).  Per-type severity-trend tests are positive for 13/13 types at $p<0.001$ after Holm correction for multiple testing. Their slopes range from $+0.0012$ to $+0.2726$ per step. The legibility analysis of Sect.~\ref{sec:dissociation}, which asks how closely retrieval loss follows legibility loss, regresses on this same held-out \dcer{}. The calibrated severity axis and the headline finding therefore rest on one instrument. Because no evaluated system uses docTR, the legibility measure in that regression is independent of the systems it explains.
+
+\textbf{The band table.} A severity level means the same thing only within one corruption type: level~3 of one type can do far more or far less harm than level~3 of another. Levels rank the damage within a type; they are not a common scale across types. The band table puts every level on a common scale. It lists the held-out OCR error (\dcer{}) of every level of every type, and it ships as data. At the same level number, the most damaging type causes about 136 to 265 times more OCR error, by mean \dcer{}, than the least damaging one. Table~\ref{tab:drops} gives each type's s1 and s4 \dcer{}, and the data give all levels. Some ranges do not even overlap: in 31 of the 156 ordered pairs of types, the first type at its strongest level (s4) is milder than the second at its weakest (s1). To compare types, we therefore use the band table or retr-mCE, a normalized error score (Sect.~\ref{sec:setup}), never the level numbers alone~\cite{Chen_2024_CVPR,hendrycks2018benchmarking}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Two dot plots side by side with one row per corruption type. Left: OCR error rises from severity 1 to 4 in every row, spanning about 0.001 to 0.86 on a log scale. Right: pixel change; for rotation and perspective the four levels nearly coincide, and for pixelate level 2 changes the pixels less than level 1.}]{figures/fig_calibration.pdf}
+\caption{Calibration ladders on panel C7 (175 pages; the 12 core types and the compound \texttt{dim\_scan}). (a)~Held-out docTR \dcer{}; (b)~pixel change, 1\,$-$\,MS-SSIM; both on log scales. Within each row the four markers are s1 (top) to s4 (bottom), so a ladder whose levels are in order runs from upper left to lower right. Every \dcer{} ladder is in order. On pixel change, rotation and perspective level off, and pixelate dips at s2 before rising. At one level, types lie far apart: at s4, \dcer{} runs from 0.006 (bad photocopy) to 0.859 (motion blur).}
+\label{fig:calibration}
+\end{figure}
+
+Pixel-similarity scores disagree with \dcer{}. MS-SSIM puts the levels in order for only 10 of the 13 types (Fig.~\ref{fig:calibration}b): it levels off on rotation and perspective, and on pixelate, s2 changes the pixels less than s1. For exactly these types, \dcer{} orders the levels clearly. For the held-out OCR engine, rotation is the most damaging type at s1 to s3: its \dcer{} is 0.224 at s1 (Table~\ref{tab:drops}), 0.464 at s2 and 0.607 at s3 (band table). The retrieval results of Sect.~\ref{sec:blur} will sharply contradict this reading. The reverse also happens: bad\_photocopy and shadow\_lighting visibly change the page (MS-SSIM 0.78 to 0.83 at s4), yet the held-out engine still reads the text through them (\dcer{} at most 0.01 at s4).
+
+\emph{Caveats on the bands.}
+\begin{itemize}
+\item \dcer{} was measured on a panel of seven subsets: shiftproject, tatdqa, tabfquad and four syntheticDocQA subsets. The seven subsets were chosen for licensing reasons, not by legibility.
+\item \dcer{} is a condition-level aggregate, joined to the cells by (corruption, severity). Every cell therefore carries its condition's value, whether or not its subset is in the panel. Per-subset bands exist only for the panel.
+\item Kernels with a fixed size in pixels hit the small-glyph tabfquad crops harder at low severities. The per-subset raw rows are shipped. The two types whose s4 \dcer{} varies most between subsets (by range), ink\_bleed and perspective, are monotone in every subset.
+\item The bands are measured before the corrupted images are saved as JPEG; we did not check whether saving shifts them.
+\end{itemize}
+
+\textbf{Calibration of the financial pages.} Each financial subset has its own calibration panel of 25 pages, measured with docTR as above (13 types $\times$ 4 severities; 2{,}600 measurements, scope C50). The same damage makes slides much harder to read. At pixelate s4, \dcer{} is 0.69 on the slide panel, against 0.17 on the annual-report panel and 0.15 on the ViDoRe V1 panel, as expected when kernels are fixed in pixels and pages are small. The \dcer{} ladders are monotone for all 12 core types on the slide panel and for 11 on the annual-report panel. The exception, brightness, stays below 0.02 at every level and dips slightly at s4.
+
+\textbf{Determinism.} Every corrupted image can be rebuilt from its seed, bit for bit on the same software and CPU setup. Its random seed is derived from its grid coordinates (subset, image, corruption, severity), and a checksum of its decoded pixels is recorded: per image in a manifest for the ViDoRe V1 subsets, and per condition, in the result rows, for the financial and look-alike pages. Tools in the repository check both. The output is bit-identical across machines with the same OpenCV/NumPy build and CPU code paths, but not across different ones; Appendix~\ref{app:release} lists the machine classes and the few checksums on which they differ.
+
+\textbf{Answer-location labels.} Some tests ask where on the page the answer sits. For tatdqa and D1 we use upstream labels. In tatdqa, each question is marked as answered by a table, by text or by both (736, 381 and 546 questions; TAT-QA annotations~\cite{zhu-etal-2021-tat}); D1 uses chart, table and text. For infovqa and D2, a vision-language model from outside the evaluated model families (InternVL2.5-8B~\cite{chen2025expandingperformanceboundariesopensource}) assigns the labels: text, table/list, figure, map or visual object for infovqa, and body text, table cell, chart label or visual only for D2. A question with several labels goes to one stratum, chosen by a fixed order that puts graphics first (D1: chart, table, text; infovqa: map, figure, visual object, table/list, text; D2: chart label, visual only, table cell, body text). We checked 200 labels per subset by hand and required an agreement of Cohen's $\kappa\ge0.85$. The infovqa labels pass ($\kappa=0.93$), so they serve as evidence. D2 fails ($\kappa=0.60$), mainly because the model tags too many chart labels, so D2 results by answer location are only indicative.
+
+\section{Experimental Setup}\label{sec:setup}
+
+\begin{table}[t]
+\caption{Evaluation scopes. Results cite these IDs. A \emph{cell} is one (system, subset, condition) result. The column $n$ counts corrupted cells per system unless stated otherwise. Abbreviations: sdq = syntheticDocQA; tabf.\ = tabfquad; Tess.\ = Tesseract; reduced = clean$+$s$\{2,4\}$, i.e., clean plus severities 2 and 4 only; anchor = the Tesseract$\to$BM25 row (Sect.~\ref{sec:setup}).}
+\label{tab:scopes}
+\centering\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l l >{\raggedright\arraybackslash}p{3.05cm} l >{\raggedright\arraybackslash}p{3.30cm}@{}}
+\toprule
+ID & Systems & Subsets / conditions & $n$ & Used in \\
+\midrule
+V10 & 10 full-grid visual & 10 subsets $\times$ 49 cond. & 480 & dissoc., drops, H1/H3, ranking \\
+V12 & 12 visual & 10 subsets, reduced & 240 & capacity, reduced ranking \\
+T5 & Tesseract$\to$BM25 & 5 subsets, s1--s4 (sdq\_energy: 47 of 49) & 243 rows & mCE denom., OCR ranking \\
+S6 & Surya$\to$BM25/BGE-M3 & 6 subsets reduced $+$2 tabf. & 152 rows & OCR ranking, engine verdict \\
+M49 & Tess.\ vs.\ Surya (BM25) & sdq\_ai 24, tatdqa 24, tabf.\ 1 & 49 pairs & engine isolation \\
+P2 & Surya rows vs.\ anchor & sdq\_ai, tatdqa; s$\{2,4\}$ & 2 subsets & shared-panel mCE warning \\
+C7 & docTR (held out) & 7 subsets; 175 pages$\times$13$\times$4 & 9{,}100 meas. & calibration; legibility cov. \\
+HS & 12 visual $+$ 3 OCR & D1, D2; 49 cond.\ (Nemotron, Tomoro reduced; OCR 7) & 96 & harder pages; H4, H5 \\
+TC & 12 visual $+$ 3 OCR & 1{,}600 look-alike pages; conditions as HS & 48 & look-alike pages; H6, H7 \\
+C50 & docTR (held out) & D1, D2; 50 pages$\times$13$\times$4 & 2{,}600 meas. & calibration of D1, D2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{The visual systems: 12 result rows from 11 checkpoints (released sets of model weights). Jina-v4 is one checkpoint read out in two ways, as a multi-vector and as a single-vector model. Nemotron and Tomoro run on the reduced grid. The 3 OCR rows run on the T5 and S6 panels and on seven conditions of the HS and TC scopes (Table~\ref{tab:scopes}). Input: the image each model receives after its own preprocessing (pages enter at native size): a fixed square (ColPali, which does not keep the aspect ratio), at most the given number of megapixels with the aspect ratio kept, or tiles: 512-pixel tiles plus one overview tile (ColModernVBERT: long side resized to 2048 pixels, each side rounded up to a multiple of 512; Nemotron: at most six tiles, chosen by aspect ratio). Checkpoint ids and revisions are given in the repository README (system roster); the full 40-character revision hashes are pinned in the code's model registry.}
+\label{tab:models}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}l l l l l >{\raggedright\arraybackslash}p{1.55cm}@{}}
+\toprule
+Row & Backbone (size) & Vectors & Grid & Input & License class \\
+\midrule
+ColPali v1.3~\cite{faysse2025colpali} & PaliGemma-3B & multi & full & 448$\times$448 & Gemma terms / MIT \\
+ColQwen2~\cite{faysse2025colpali} & Qwen2-VL-2B & multi & full & $\le$0.60\,MP & Apache-2.0 / MIT \\
+ColQwen2.5~\cite{faysse2025colpali} & Qwen2.5-VL-3B & multi & full & $\le$0.60\,MP & Qwen Research / MIT \\
+ColModernVBERT~\cite{teiletche2026modernvbert} & ModernVBERT (250M) & multi & full & tiles & MIT \\
+jina-v4~\cite{gunther-etal-2025-jina} & Qwen2.5-VL-3B & both & full & $\le$0.60\,MP & Qwen-Res.\ derived \\
+Ops-Colqwen3-4B~\cite{ops_colqwen3_4b} & Qwen3-VL (4B) & multi & full & $\le$1.31\,MP & Apache-2.0 \\
+Qwen3-VL-Embedding-2B~\cite{li2026qwen3vlembeddingqwen3vlrerankerunifiedframework} & Qwen3-VL (2B) & single & full & $\le$1.31\,MP & Apache-2.0 \\
+DSE~\cite{ma-etal-2024-unifying} & Qwen2-VL-2B & single & full & $\le$2.01\,MP & Apache-2.0 \\
+GME~\cite{11093150} & Qwen2-VL-2B & single & full & $\le$1.00\,MP & GME terms \\
+Nemotron-ColEmbed-v2~\cite{moreira2026nemotroncolembedv2topperforming} & Llama-based (3B) & multi & reduced & tiles & NVIDIA non-commercial \\
+Tomoro-ColQwen3-8B~\cite{huang2025beyond} & Qwen3-based (8B) & multi & reduced & $\le$1.31\,MP & Apache-2.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Systems.} We test 15 retrieval systems and report one row of results for each (Table~\ref{tab:models} lists the visual systems). Twelve are visual systems that read the page image directly. They come from 11 trained models, because one model (jina-v4) produces its output in two ways and so gives two rows. Ten of the twelve, the V10 set, were run on every condition. The other three systems first convert the page to text with OCR and serve as reference points. We record the exact version of every model, so others can download the same one. For every run we also saved the similarity score between each query and each page. Every retrieval number on the grids is computed from these stored scores, so it can be checked without rerunning the models. The 5{,}952 result rows sit in a locked results file whose SHA-256 fingerprint we publish; five of them are pilot rows that no average uses. On the financial and look-alike pages, the visual systems run the same grid (Nemotron and Tomoro the reduced grid), and the OCR rows run seven conditions: clean, defocus blur s1--s4, and motion blur and ink bleed at s4 (scopes HS and TC). These 1{,}683 cells sit in a second locked results file, and their per-query scores reproduce every stored cell to floating-point precision.
+
+\textbf{Matched backbones.} H1 compares two designs: multi-vector systems, which describe a page with one vector per image patch, and single-vector systems, which describe it with one vector per page. For a fair test we compare the two only when they share a base model, which leaves matched pairs in three model generations (Gen). Gen~1, the main test, uses three models built on Qwen2-VL-2B: ColQwen2 (multi-vector) against DSE and GME (single-vector). Gen~2, the strictest test, compares jina-v4's two output modes, which come from one and the same model. Gen~3 (Ops-Colqwen3-4B against Qwen3-VL-Embedding-2B) also differs in model size, so we leave it out of the main tests. Over the full grid its single-vector model is slightly more robust (mean $R$ 0.9866 against 0.9833; 0.987 and 0.983 in Table~\ref{tab:league}). This gap is smaller than the effect of how the clean page is stored: with the JPEG-path estimate defined below, the order reverses (0.974 against 0.985). The pair therefore says nothing either way about H1. A shared base model rules out differences in size, not in training, so any H1 effect reflects the design together with how the model was trained.
+
+\textbf{OCR swaps.} An OCR pipeline has two parts: an OCR engine, which transcribes the page, and a text retriever, which ranks the transcribed pages. We use Tesseract~\cite{4376991} as a weak engine and Surya~\cite{Paruchuri_Surya_A_lightweight_2025} as a strong one. Tesseract 4.1.1 runs with its English language pack and its default, fully automatic page segmentation (\texttt{-l eng -{}-psm 3}); Surya runs as surya-ocr 0.17.1 with its default detection and recognition models. The three OCR rows fill three of the four engine$\times$retriever combinations. Together they help separate transcription quality from the retrieval mechanism. Swapping the engine (Tesseract versus Surya) with BM25~\cite{10.1561/1500000019} held fixed isolates transcription. Swapping the retriever (BM25 versus BGE-M3~\cite{chen-etal-2024-m3}) with Surya held fixed isolates the mechanism. The text retrievers are \emph{small or untrained}: BGE-M3 has 0.6B parameters, and BM25 has no learned weights. We run BGE-M3 in its dense mode, so it describes each page with one vector, like the single-vector visual systems. The visual fleet, by contrast, spans 2--8.8B in checkpoint parameters, with one exception: ColModernVBERT, at 250M (Table~\ref{tab:models} lists nominal backbone sizes, not checkpoint parameter counts). Hence retriever scale does not explain any robustness advantage of the OCR rows. The Tesseract$\to$BM25 row also serves as the anchor of retr-mCE: its error is the denominator of that metric (scope T5, Table~\ref{tab:scopes}; see Metrics). Surya has GPL-3.0 code and OpenRAIL-M weights. We run it in an isolated environment and never vendor it.
+
+
+\textbf{Metrics.} We use the following measures.
+\begin{itemize}
+\item \textbf{nDCG@5}, the base metric: how highly a system ranks the correct pages within its top 5 results, from 0 to 1 (higher is better). We compute it exactly as the standard \texttt{trec\_eval} tool does.
+\item \textbf{$\Delta$nDCG@5}: how much nDCG@5 changes under a corruption, in points (hundredths of nDCG).
+\item \textbf{Relative robustness $R$}: the share of clean quality that survives a corruption, $R=m_{\mathrm{corr}}/m_{\mathrm{clean}}$; $R=1$ means no loss. Differences in $R$ are given in $R$ points (hundredths of $R$).
+\item \textbf{Flat mean}: a system's mean $R$ over all 48 corrupted conditions (24 on the reduced grid); it ranks the systems in Tables~\ref{tab:league} and~\ref{tab:league_hard}.
+\item \textbf{retr-mCE}: a retrieval version of ImageNet-C's mean corruption error~\cite{hendrycks2018benchmarking}; lower is better. It compares a system's error ($1-\mathrm{nDCG@5}$) under each corruption type with that of a fixed weak reference system, the anchor: Tesseract OCR followed by BM25 keyword search. Like AlexNet in ImageNet-C, the anchor is uniformly weak, openly downloadable and free. For each type, we sum the error over the severity levels, average it over subsets (equal weight per subset) and divide it by the anchor's; retr-mCE is the mean of these ratios over types. Types on which the anchor's summed error is below 0.25 are left out, because dividing by such small errors is unstable.
+\item \textbf{Relative mCE}: like retr-mCE, but it counts only the error the corruption adds on top of the clean error.
+\item \textbf{Fleet mean of $R$}: the average $R$ over systems, each with equal weight. It is a summary only; pooling all results instead gives the same value to six decimals.
+\item \textbf{Within-family accuracy} (look-alike pages): the share of queries whose answering page outranks its seven siblings; a tie with $t$ siblings counts as $1/(t{+}1)$, so chance is 0.125.
+\end{itemize}
+Every $\Delta$nDCG@5 and $R$ comes with a 95\% confidence interval from a paired bootstrap that resamples the queries.
+
+\textbf{Clean baseline.} Corrupted pages are stored as JPEG (quality~85). $R$ divides by one of two clean scores:
+\begin{itemize}
+\item on the ViDoRe V1 subsets, the score on the lossless clean page;
+\item on the financial and look-alike pages, the score on the clean page stored as JPEG, like the corrupted pages, so that both sides of $R$ pass through the same JPEG storage.
+\end{itemize}
+Clean-page quality is always measured on the lossless page. The choice of baseline matters for some systems. The \emph{container ratio} is clean nDCG@5 with the JPEG-stored page divided by clean nDCG@5 with the lossless page. On the financial pages it lies within 3\% of 1 for 18 of the 24 pairs of visual system and subset, and for all three OCR pipelines. The largest exception is ColQwen2, which scores 9.3\% [4.4, 14.4] higher with the JPEG-stored page on D1 and 19.1\% [15.1, 23.2] higher on D2. The other exceptions are DSE (3.8\% and 6.5\%), Qwen3-VL-Embedding-2B (5.9\% on D2) and GME (3.0\% on D1). ViDoRe V1 has no clean-JPEG control. As a post-hoc substitute we use the mean of two conditions that leave the page almost unchanged (bad photocopy and shadow lighting at s2), the \emph{JPEG-path estimate}. By this estimate every system's median ratio on ViDoRe V1 lies within 0.5\% of 1; single system--subset ratios range from 0.968 to 1.049. The confirmatory verdicts are the same with either baseline; some exploratory results differ, and Appendix~\ref{app:lossless} repeats the main results with the lossless one.
+
+\textbf{Hypotheses.} Three hypotheses concern the ViDoRe V1 subsets.
+\begin{itemize}
+\item H1: multi-vector retrievers degrade more slowly than single-vector ones built on the same base model.
+\item H2: on the same corrupted pages, do OCR-based and visual systems lose different amounts, and does any gap grow with legibility loss (held-out \dcer{})? Its readouts, the head-to-head ranking and a matched comparison on shared cells, are observational, so H2 is exploratory and is not in Table~\ref{tab:tests}.
+\item H3: damaging the gold page (the page that answers the query) costs more than damaging the other pages.
+\end{itemize}
+Four concern the harder and the look-alike pages.
+\begin{itemize}
+\item H4: harder pages lose more. At defocus s4, the V10 fleet's $R$ is lower on the hard split than on ViDoRe V1 (an exact sign-flip test over the ten systems).
+\item H5: answers in tables are more fragile than answers in text. On D1, the fleet's $R$ is lower on table-answered than on text-answered queries, both at defocus s3 and at motion blur s4 (an intersection--union test: both must hold).
+\item H6: single-vector retrievers can barely tell look-alike pages apart. At matched backbone, the multi-vector system has the higher clean within-family accuracy: ColQwen2 against DSE and against GME, and jina-v4's multi-vector against its single-vector readout (all three must hold).
+\item H7: mild blur hurts look-alike search more than ordinary search. At defocus s2, the loss of within-family accuracy exceeds the loss of nDCG@5 on ViDoRe V1 (both in points), averaged over the eight multi-vector systems.
+\end{itemize}
+All other analyses are exploratory. On the ViDoRe V1 subsets they include answer location on tatdqa, document-level instead of page-level retrieval, hybrid fusion of each visual system with the strong OCR row, and the text size of the answering page. On the financial and look-alike pages they include answer location (charts, tables and text, and OCR against visual systems), values printed in figures against values in table cells, and transfer to real slide families. They also include the legibility correlation, the per-type drops, the OCR comparisons and the engine swap, the matched-backbone contrasts beyond H1 (per family, and on the financial pages) and the rankings, including whether the ranking carries over from ViDoRe V1 (Spearman rank correlation $\rho$).
+
+\emph{Error control.} The confirmatory tests form three families: the three H1 matched-backbone contrasts with H3, H4 with H5, and H6 with H7. Holm correction keeps each family's family-wise error rate (the chance of at least one false positive) at 0.05. All other tests are exploratory. Within each reported set of exploratory tests we apply Benjamini--Hochberg correction at $q=0.05$, which controls the expected share of false positives among the significant results.
+
+\emph{Procedure.} Unless stated otherwise, intervals and $p$-values are computed per query.
+\begin{itemize}
+\item Confidence intervals: 10{,}000 bootstrap resamples of queries, stratified within subset.
+\item $p$-values: a two-sided Monte-Carlo sign-flip permutation test, which randomly flips the signs of per-query differences (10{,}000 draws, $+1$ smoothing). The smallest possible $p$, the floor, is $\approx$0.0001.
+\item Intervals for retr-mCE: 2{,}000 full-ratio resamples.
+\item Minimum detectable effect (MDE): the smallest difference the data can reliably detect, computed per subset ($\alpha=0.05$, 80\% power; Sect.~\ref{sec:blur}).
+\end{itemize}
+For H4, H5 and H7, whose unit is the system, an exact sign-flip test over the systems replaces the per-query test. Exploratory intervals on the financial and look-alike pages use 2{,}000 resamples.
+H3 is computed by recombining stored score matrices: each page's score is taken from either the clean or the corrupted matrix. This gives four settings, with recorded seeds: \emph{targeted} (only the gold page corrupted), \emph{background} (only the distractors), \emph{full} (all pages) and \emph{mixed} (a randomly drawn, seeded share of the pages). For BM25 the recombination is only approximate: BM25 scores depend on corpus statistics, which shift when only some pages are corrupted, and we did not recompute them. Recombined BM25 cells are therefore descriptive, and the confirmatory statistic uses visual-10 only, where recombination is exact.
+
+
+\section{Findings}\label{sec:findings}
+
+\begin{table}[t]
+\caption{The confirmatory tests: H1 and H3 on the ViDoRe V1 subsets, H4 on the hard split, H5 on D1, H6 and H7 on the look-alike pages (TC). Holm families: H1 with H3, H4 with H5, H6 with H7. Units: $R$ points (H1), nDCG@5 points (H3), $R$ (H4, H5), accuracy points (H6), points of accuracy loss minus points of nDCG@5 loss (H7). 95\% CIs from 10{,}000 per-query bootstrap resamples. H4, H5 and H7 use the clean page stored as JPEG as their baseline, and H6 compares accuracies on the lossless clean pages; in parentheses, the same statistic with the other clean page. The verdicts are the same with both baselines. Systems: how many systems show the predicted sign. V1: ViDoRe V1.}
+\label{tab:tests}
+\centering\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}l l l l l l@{}}
+\toprule
+Test & Contrast & Value [95\% CI] (other baseline) & Systems & Holm $p$ & Holds \\
+\midrule
+H1 & ColQwen2 $-$ DSE & $-0.013$ [$-0.58$, $+0.54$] & --- & 1.00 & no \\
+ & ColQwen2 $-$ GME & $+0.469$ [$-0.09$, $+1.02$] & --- & 0.267 & no \\
+ & jina multi $-$ single & $+0.117$ [$-0.35$, $+0.57$] & --- & 1.00 & no \\
+H3 & targeted $-$ background & $-2.569$ [$-2.729$, $-2.412$] & 10/10 & 0.0004 & yes \\
+H4 & hard $-$ V1, defocus s4 & $-0.457$ [$-0.480$, $-0.433$] ($-0.455$) & 10/10 & 0.004 & yes \\
+H5 & tables $-$ text, defocus s3 & $-0.163$ [$-0.225$, $-0.102$] ($-0.165$) & 10/10 & 0.004 & yes \\
+ & tables $-$ text, motion s4 & $-0.140$ [$-0.215$, $-0.064$] ($-0.141$) & 10/10 & & \\
+H6 & ColQwen2 $-$ DSE & $+27.4$ [$+25.8$, $+29.0$] ($+28.9$) & --- & 0.0002 & yes \\
+ & ColQwen2 $-$ GME & $+27.1$ [$+25.5$, $+28.7$] ($+28.7$) & --- & & \\
+ & jina multi $-$ single & $+46.0$ [$+44.4$, $+47.5$] ($+45.6$) & --- & & \\
+H7 & TC $-$ V1, defocus s2 & $-0.28$ [$-0.83$, $+0.25$] ($-0.28$) & 4/8 & 0.71 (0.77) & no \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:tests} summarizes the confirmatory tests; the subsections below report each one together with the other findings.
+
+\subsection{The Dissociation}\label{sec:dissociation}
+
+\begin{table}[t]
+\caption{Mean relative nDCG@5 drop (\%) at severity 4 for each corruption type (scope V10; $n=100$ cells per type, one per model and subset), with per-query 95\% CIs. Each drop is shown next to the type's held-out docTR \dcer{} at s1 and s4 (scope C7). F.\ = family (B blur, Ph physical, C compression, G geometric, P photometric). Rotation makes the dissociation visible: it combines a high \dcer{} with a small drop.}
+\label{tab:drops}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}l l r r r @{\hspace{5pt}} l l r r r@{}}
+\toprule
+ & & \multicolumn{2}{c}{\dcer{}} & & & & \multicolumn{2}{c}{\dcer{}} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){8-9}
+Type & F. & s1 & s4 & drop [CI] & Type & F. & s1 & s4 & drop [CI] \\
+\midrule
+defocus\_blur & B & .025 & .788 & 44.6 [43.1,46.1] & contrast & P & .010 & .059 & 2.0 [1.7,2.4] \\
+motion\_blur & B & .021 & .859 & 20.1 [19.1,21.0] & perspective & G & .059 & .342 & 1.8 [1.5,2.1] \\
+ink\_bleed & Ph & .011 & .720 & 12.0 [11.1,12.9] & brightness & P & .010 & .031 & 1.8 [1.4,2.1] \\
+pixelate & C & .008 & .153 & 3.5 [3.1,3.9] & jpeg\_compr. & C & .006 & .019 & 0.4 [0.2,0.6] \\
+rotation & G & .224 & .685 & 3.1 [2.8,3.5] & shadow\_light. & Ph & .005 & .009 & 0.2 [$-$0.04,0.34] \\
+resolution\_loss & G & .007 & .106 & 2.2 [1.8,2.5] & bad\_photocopy & Ph & .001 & .006 & 0.1 [$-$0.1,0.3] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\textbf{The dissociation.} Retrieval loss follows how hard a page is to read, as measured by held-out OCR error, more closely than how much its pixels change (Fig.~\ref{fig:pixels}). We pair each corrupted cell's $R$ with the held-out \dcer{} of its condition. Over V10's corrupted cells on the ViDoRe V1 subsets ($n=4{,}800$), the correlation is $r=-0.574$ ($-0.535$ with the OCR rows included). The less legible the page (by held-out \dcer{}), the larger the loss. Pixel similarity, measured by grayscale SSIM, behaves differently. On its own, SSIM correlates with $R$ at $+0.257$: pages whose pixels change less tend to lose less. But SSIM and \dcer{} are themselves strongly correlated ($r=-0.70$), and once \dcer{} is held fixed, the partial correlation of SSIM is $-0.249$. That negative sign comes from rotation and perspective, which change the pixels most but cost little; without them the partial correlation is $-0.06$, effectively zero. So when corruptions leave pages equally hard to read, changing the pixels less does not protect retrieval. The partial correlation of \dcer{} with SSIM held fixed stays at $-0.572$, almost unchanged. The pooled correlation is moderate, which is what pooling across types predicts: the relation is monotone within a type but loose across types. Geometric warps sit off the trend line, because they break the held-out engine's reading while leaving the content itself legible. The same relation appears as a regression. Regressing $\Delta$nDCG@5 on \dcer{} over the same 4{,}800 V10 cells gives a slope of $-17.3$ points per unit \dcer{} ($r=-0.575$, $R^2=0.33$). Adding SSIM and MS-SSIM leaves character error dominant (\dcer{} coefficient $-21.4$, $R^2=0.40$).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Two scatter plots sharing the vertical axis, fleet mean robustness R from 0 to 1. Left, against pixel change: the conditions with the most pixel change, rotation and perspective, stay near R = 1, while defocus at level 4 drops to 0.55 with less pixel change. Right, against OCR error: R falls as OCR error rises, and rotation sits near R = 1 despite high OCR error.}]{figures/fig_pixels_vs_ocr.pdf}
+\caption{Readers, not lookers. Fleet mean $R$ (V10) for each of the 48 conditions on ViDoRe V1 against (a)~how much the pixels change, 1\,$-$\,SSIM, and (b)~how hard the page becomes for the held-out OCR engine, \dcer{}; both from the calibration panel (C7). Each point is one corruption type at one severity level; marker shape: corruption family. Rotation and perspective change the pixels most but cost little; defocus blur at s4 changes them less and costs 45\%. Over the 4{,}800 cells, $R$ correlates with \dcer{} at $r=-0.574$ and with SSIM at $+0.257$.}
+\label{fig:pixels}
+\end{figure}
+
+{\sloppy \textbf{Sensitivity.} The correlation between $R$ and \dcer{} stays negative in all five sensitivity checks. Cells are not independent: each condition's \dcer{} is shared by 100 cells, so an interval that treats every cell as a separate observation would overstate precision. The first two checks remove this dependence: one uses one point per condition, the other treats each condition as one cluster. The third allows for a different dependence, among cells of the same subset. The last two ask whether a single family, or the three types on which MS-SSIM barely moves, drive the result.
+\begin{itemize}
+\item Collapsing to the 48 condition-level means gives $r=-0.701$.
+\item With each of the 48 conditions as one cluster, the cluster-robust 95\% CI on the standardized slope (equal to $r$ here) is $[-1.00,-0.15]$. It uses the CR1 sandwich estimator and a $t$ distribution with 47\,df. It is wide, but it excludes zero.
+\item With the ten subsets as clusters instead, the CI is $[-0.765,-0.383]$ ($t$ with 9\,df).
+\item Leaving out one corruption family at a time keeps $r$ between $-0.703$ and $-0.423$. The weakest value, $-0.423$, comes from leaving out blur.
+\item MS-SSIM barely moves on three types: jpeg\_compression, pixelate and resolution\_loss keep MS-SSIM $\ge$0.93 at every level. Excluding them gives $r=-0.570$. With MS-SSIM held fixed, the partial correlation of \dcer{} is then $-0.632$.
+\end{itemize}\par}
+
+\textbf{Text size} (exploratory). Pages with smaller text lose more under blur. We measure each clean page's text size as the median height of docTR's word boxes, read at native resolution on 1{,}024-pixel tiles. Within a subset, each doubling of the answering page's text size lowers the per-query loss (clean minus corrupted nDCG@5) by 12.6 points [10.8, 14.8] at defocus s3 and by 32.9 points [29.6, 36.4] at s4 (V10; pooled slope with subset fixed effects). The slope is negative, with a CI excluding zero, in all nine subsets with more than 100 pages at s4, and in eight of the nine at s3. The subsets' slopes also follow their overall fragility at s3 ($\rho=0.75$), but not at s4 ($\rho=0.23$).
+
+\textbf{On the financial pages.} Figure~\ref{fig:readability} shows loss against illegibility on the ViDoRe V1 subsets and on the two financial subsets. On the hard split, we pair each corrupted cell's $R$ with the \dcer{} of its own subset's panel. Over the 960 V10 cells, $r=-0.776$, against $-0.574$ on ViDoRe V1. The loss per unit of \dcer{} is about twice as steep: regressing $\Delta$nDCG@5 on \dcer{} gives $-37.1$ points per unit ($R^2=0.59$), against $-17.3$ ($R^2=0.33$). Pixel similarity again gives no protection of its own: SSIM correlates with $R$ at $+0.330$, but once \dcer{} is held fixed its partial correlation turns negative ($-0.381$). The relation holds within each subset ($r=-0.670$ on D1 and $-0.840$ on D2) and with the ViDoRe V1 panel's \dcer{} in place of each subset's own ($r=-0.705$). A cluster-robust interval that treats each condition as one cluster stays negative (upper bound $-0.46$; CR1, 48 conditions, $t$ with 47\,df).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Three scatter plots of fleet mean R against OCR error, for ViDoRe V1, annual reports and earnings slides. In each, conditions with little OCR error sit near R = 1 and R falls as OCR error rises. The fall is steepest for the slides, where defocus at level 4 reaches R = 0.04.}]{figures/fig_readability.pdf}
+\caption{Loss against illegibility on ViDoRe V1 and the two financial subsets. Each point is one condition (a corruption type at one severity level): its held-out \dcer{} and the mean $R$ of the ten V10 systems (baselines as in Sect.~\ref{sec:setup}). (a)~ViDoRe V1 (48 conditions, \dcer{} on panel C7); (b)~annual reports and (c)~earnings slides (48 conditions each, \dcer{} on each subset's own panel, C50), with the ViDoRe V1 points repeated in light gray. Marker shape: corruption family. On all three, loss follows illegibility; the same defocus blur at s4 costs far more on the financial pages.}
+\label{fig:readability}
+\end{figure}
+
+\subsection{Response Curves and the Dominance of Blur}\label{sec:blur}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Twelve small line charts, one per corruption type, each showing robustness R from the clean page to severity 4 for ViDoRe V1 and for the hard split. Defocus blur, motion blur, ink bleed, pixelate and resolution loss fall clearly on the hard split, defocus to about 0.1, and less on ViDoRe V1, defocus to 0.55. The other seven types stay close to 1 on both.}]{figures/fig_response_curves.pdf}
+\caption{Response curves: fleet mean $R$ (V10) from the clean page (c) to s4, one panel per type, ordered as in Table~\ref{tab:drops}. Solid: ViDoRe V1; dashed: the hard split (D1 and D2 weighted equally); baselines as in Sect.~\ref{sec:setup}. Bands: per-query 95\% CIs, mostly narrower than the markers. Blur, ink bleed and the pixel-scale types do most of the damage, and on these types the hard split falls much further.}
+\label{fig:response}
+\end{figure}
+
+\textbf{Response curves along the severity axis.} In retrieval, the calibrated axis gives orderly response curves (Fig.~\ref{fig:response}): as severity rises, scores mostly fall or hold steady. V10 yields 1{,}200 retrieval ladders, one per system, subset, and type, each tracing nDCG@5 across the severities. A ladder counts as monotone if its score never rises from one level to the next by more than a tolerance. At a 0.01-nDCG tolerance, 84.8\% of the visual-10 ladders are monotone with the clean score as the first point, and 90.2\% on severities alone. The strict rates (no tolerance) are 18.7\% and 30.3\%. This is what noise predicts: on a nearly flat ladder, any tiny rise breaks strict monotonicity. The tolerance is a post-hoc convention. A subset-level severity-trend test finds a significant decline for 10/12 types (BH-FDR $q\le0.05$). The two exceptions, bad\_photocopy and shadow\_lighting, are exactly the flattest.
+
+\textbf{Few types do most of the damage.} Damage concentrates in optical blur (Table~\ref{tab:drops}). At s4, defocus blur costs a mean relative drop of 44.6\% [43.1, 46.1], motion blur 20.1\%, and ink bleed, a physical type, 12.0\%. These three types are the three most damaging for each of the 12 visual systems (Fig.~\ref{fig:heatmap}, App.~\ref{app:systems}). These numbers are for the visual retrievers only; Sect.~\ref{sec:engines} treats Tesseract. The shape of the loss differs by subset. On the 500-query subsets, the defocus loss builds up over several levels: DSE on infovqa reaches $R=0.717$ at s4. On the 100-query syntheticDocQA subsets, defocus instead causes a sharp drop at the last level. DSE on syntheticdocqa\_ai stays at $R\approx1.00$ through s3, then falls to 0.756. Grouped by family (V10, all severities), blur's mean drop is 9.97\%, over eight times that of the next family, physical (1.14\%). Testing each of the twelve visual systems' loss per family and severity against zero (220 tests, subset as the unit, BH $q\le0.05$) finds 64 significant losses, where the losses are large. Defocus at s4 hits tables with fine text hardest: GME falls to $R\approx0.22$ on tabfquad and ColModernVBERT to 0.08 on tatdqa. The remaining nine types each cost under 5\% (at most 3.5\%, pixelate). Five cost under 2\%, and two have CIs that include zero. We judge these small effects against the minimum detectable effect (MDE) of each subset, the smallest difference its data can reliably detect. The MDE is 1.42 points on tatdqa (1{,}663 queries), 1.95--2.40 on the 500-query subsets, 2.52 on tabfquad, 2.80--3.25 on the 100-query syntheticDocQA subsets, and 5.48 on shiftproject. Because the MDE is in nDCG points, we compare it with each type's fleet-mean loss at the highest severity on that subset, also in nDCG points, not with the percentages above. The three flattest types lie \emph{below the per-subset detection floor} (the MDE) on every subset: bad\_photocopy, shadow\_lighting, and JPEG. Effects this small cannot be reliably detected on any single subset, so we never call these types ``immune''. The other six types exceed the floor only on the subsets where their cost concentrates, and on no 100-query subset. Depending on the type, the subsets where they exceed it are tatdqa, infovqa, docvqa, arxivqa, or tabfquad.
+
+\textbf{The geometric exception.} Rotation makes pages hard for the held-out engine to read, yet it costs the retrievers little. Rotation has the highest held-out \dcer{} of any type at s1--s3. At s4, its \dcer{} of 0.685 is close to ink bleed's 0.720. Yet at s4 rotation costs the V10 fleet only 3.1\% [2.8, 3.5], against ink bleed's 12.0\%. In absolute terms, that is a mean loss of $\approx$2.5 points on a mean clean score of $\approx$0.85. At the same severity, perspective costs 1.8\% [1.5, 2.1]. The scope is limited: $|$angle$|\le12^{\circ}$ for rotation and jitter $\le0.13$ for perspective. So this is not a claim of invariance to geometry. The resolution\_loss type is filed under the geometric family, but its loss tracks \dcer{} as blur's does (2.2\%). The exception also depends on which OCR engine reads the page (Sect.~\ref{sec:engines}).
+
+\textbf{Harder pages lose more (H4).} At the strongest defocus blur, the V10 fleet keeps $R=0.097$ [0.080, 0.115] on the hard split, against 0.554 [0.539, 0.569] on ViDoRe V1. Strong blur thus removes 90\% of retrieval quality on the financial pages and 45\% on ViDoRe V1. The difference, $-0.457$, is negative for all ten systems (Table~\ref{tab:tests}). It holds for the twelve visual systems on the reduced grid ($-0.468$, 12 of 12), with D1's graded relevance made binary ($-0.457$), and without the eight audit-flagged queries ($-0.457$).
+
+\textbf{Damage by type on the financial pages.} Table~\ref{tab:drops_hard} extends Table~\ref{tab:drops} to the hard split. The same types do the damage, but more of it: at s4, defocus blur costs 90.3\%, motion blur 64.8\%, ink bleed 52.7\%, pixelate 28.9\% and resolution loss 23.2\%. Four of twelve types now cost under 5\%, against nine on ViDoRe V1. Pixel-scale damage hits the small slides hardest (pixelate costs 44.4\% on D2 and 13.4\% on D1), as the slide panel's \dcer{} predicts. Rotation costs 9.6\% [8.4, 10.8], against 3.1\% on ViDoRe V1, still far less than its \dcer{} of 0.66--0.72 would suggest. With the clean point included and a 0.01 tolerance, 79.2\% (D1) and 84.2\% (D2) of the V10 ladders are monotone. With the lossless clean point, the baseline of the 84.8\% on ViDoRe V1, the rates are 66.7\% and 60.0\%.
+
+\begin{table}[t]
+\caption{Mean relative nDCG@5 drop (\%) at severity 4 on the hard split (scope HS, V10; per-query 95\% CIs) and on each subset, next to ViDoRe V1 (Table~\ref{tab:drops}) and to the held-out \dcer{} at s4 on each subset's own calibration panel.}
+\label{tab:drops_hard}
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l r r r r r@{}}
+\toprule
+Type & ViDoRe V1 & Hard split [CI] & D1 & D2 & \dcer{} s4 D1 / D2 \\
+\midrule
+defocus\_blur & 44.6 & 90.3 [88.5, 92.0] & 84.2 & 96.4 & .797 / .943 \\
+motion\_blur & 20.1 & 64.8 [62.7, 66.9] & 48.4 & 81.1 & .815 / .997 \\
+ink\_bleed & 12.0 & 52.7 [50.2, 55.2] & 42.7 & 62.7 & .644 / .896 \\
+pixelate & 3.5 & 28.9 [27.3, 30.6] & 13.4 & 44.4 & .173 / .694 \\
+resolution\_loss & 2.2 & 23.2 [21.7, 24.8] & 9.9 & 36.6 & .136 / .540 \\
+rotation & 3.1 & 9.6 [8.4, 10.8] & 11.3 & 7.9 & .716 / .664 \\
+contrast & 2.0 & 7.3 [6.3, 8.2] & 8.4 & 6.1 & .036 / .025 \\
+perspective & 1.8 & 6.2 [5.1, 7.1] & 7.3 & 5.0 & .515 / .218 \\
+brightness & 1.8 & 2.4 [1.8, 3.0] & 0.6 & 4.3 & .019 / .022 \\
+shadow\_lighting & 0.2 & 1.9 [1.2, 2.5] & 0.3 & 3.4 & .015 / .012 \\
+bad\_photocopy & 0.1 & 1.7 [1.1, 2.2] & 1.3 & 2.0 & .007 / .003 \\
+jpeg\_compression & 0.4 & 0.1 [$-$0.6, 0.7] & $-$1.0 & 1.2 & .021 / .042 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Where the Damage Lands}\label{sec:where}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Five small charts in two rows. Top left: for each of ten systems, three markers show the change in nDCG@5 when only the answer page, all pages, or only the other pages are corrupted; the answer-page and all-pages markers lie between -0.9 and -5.7 points, the other-pages markers between -0.6 and +1.4. Top right: robustness falls almost in a straight line as the share of corrupted pages grows from 0 to 1, to 0.96 on average and to 0.83 for blur. Bottom: robustness along the defocus ladder for questions answered by a table and by text, on tatdqa, D1 and D2; the table line lies below the text line from level 1 on, most clearly at levels 2 and 3 on D1 and D2.}]{figures/fig_where.pdf}
+\caption{Where the damage lands. (a)~H3 for each V10 system: the change in nDCG@5 in points, pooled over the 48 conditions, when only the answer page of each query is corrupted, when every page is, and when only the other pages are. Corrupting every page costs about as much as corrupting the answer page alone; corrupting only the other pages is nearly neutral. (b)~Fleet mean $R$ (V10) when a share of the pages is corrupted (s2 and s4; three random draws per share). Blur and the average over all types are drawn in full, the other four families in light gray. (c)~H5: $R$ of the queries answered by a table and of those answered by text, along the defocus ladder (V10): on tatdqa (upstream labels; exploratory), on D1 (upstream labels; the H5 test) and on D2 (model-assigned labels that did not pass the agreement check; indicative only). D1 and D2 use the clean page stored as JPEG.}
+\label{fig:where}
+\end{figure}
+
+
+\textbf{H3: the gold page.} Corrupting only the gold page, the page that answers the query, costs more than corrupting only its distractors. These are the targeted and background settings. The targeted-minus-background difference in $\Delta$nDCG@5 is $-2.569$ points (95\% per-query CI $[-2.729,-2.412]$). A sign-flip permutation test gives $p=0.0001$; after Holm correction across the confirmatory family, $p=0.0004$. This is the only rejection in that family. The test uses the V10 fleet, with the query as the unit and 48 conditions pooled. The difference is negative for all ten systems, and every CI excludes zero. It ranges from $-0.72$ for DSE to $-7.10$ for ColModernVBERT (Fig.~\ref{fig:where}a). Three qualifiers apply.
+\begin{itemize}
+\item The difference is negative on nine of ten subsets; on docvqa it is $+1.91$ points.
+\item Corrupting only the background is nearly neutral (per system, $-0.58$ to $+1.41$ points), while corrupting the full corpus comes close to the targeted setting. The main grid corrupts the full corpus, so it mostly measures the legibility of the gold page.
+\item When only a share of the pages is corrupted (the mixed setting, s$\{2,4\}$), $R$ falls almost linearly with that share. The fleet's $R$ goes from 0.995 to 0.959 as the share rises from 0.1 to 1.0, and blur is steepest, reaching 0.832 (Fig.~\ref{fig:where}b).
+\end{itemize}
+
+\textbf{Documents instead of pages} (exploratory). Scoring a document by its best page hides part of the loss. On the four syntheticDocQA subsets, whose documents have several pages each, the V10 fleet keeps $R=0.687$ at defocus s4 at page level but 0.847 at document level. The gap, $+0.160$ [$+0.139$, $+0.183$], is positive for all ten systems. It is smaller at motion blur s4 ($+0.065$ [$+0.054$, $+0.077$]) and at ink bleed s4 ($+0.039$ [$+0.029$, $+0.050$]). Part of the cushion comes from the document's other pages. In 1{,}059 cases the answering page is outside the page-level top 5 at defocus s4. In 64.6\% of them the document stays in the document-level top 5, and in 96.3\% of those another page of the same document scores higher than the answering page.
+
+\textbf{Answers in tables on ViDoRe V1} (exploratory). On tatdqa, questions answered from a table lose more than those answered from text in three of four contrasts (Fig.~\ref{fig:where}c): $\Delta R=-0.012$ [$-0.022$, $-0.001$] at defocus s2 (an interval that includes zero when pages are resampled as clusters), $-0.031$ [$-0.051$, $-0.011$] at s3 and $-0.071$ [$-0.103$, $-0.038$] at motion blur s4. At defocus s4 both groups sit near the floor ($R=0.28$ and 0.29), and the gap is not significant ($-0.017$ [$-0.057$, $+0.023$]). The table penalty therefore appears where pages lose part of their quality, and is no longer detectable when both groups are near the floor.
+
+\textbf{H5: answers in tables.} On D1, 157 queries are answered by a table, 132 by text and 20 by a chart (upstream labels, Sect.~\ref{sec:resource}). Table-answered queries lose more (Fig.~\ref{fig:where}c). At defocus s3 the fleet keeps $R=0.704$ on them and 0.866 on text-answered queries ($\Delta R=-0.163$ [$-0.225$, $-0.102$]); at motion blur s4 it keeps 0.437 against 0.577 ($\Delta R=-0.140$ [$-0.215$, $-0.064$]). The gap is negative for all ten systems at both conditions (Table~\ref{tab:tests}), and shuffling the labels gives $p\le0.0006$. If every query counts in each stratum it carries, the gap shrinks to $-0.070$ and $-0.066$ but keeps its sign; without the two audit-flagged D1 queries it is unchanged ($-0.163$ and $-0.140$). Chart-answered queries are too few (20) for a clear answer: none of the 16 exploratory chart contrasts survives the correction, although in point estimates charts lose less than tables at all eight tested levels. Compared with the visual fleet, the OCR rows lose relatively more on chart-answered than on text-answered queries at every tested condition (all 18 differences negative), but none survives the correction (smallest $q=0.13$).
+
+\textbf{Other page types.} On infovqa, whose labels passed the agreement check, figure-answered questions do not lose more under mild blur. At defocus s2 they lose slightly less than text-answered ones ($\Delta R=+0.03$ [0.00, 0.05]; not significant after correction), and at s4 no difference is detectable ($+0.01$ [$-0.07$, 0.09]). On D2, whose labels did not pass, table-answered questions again lose more than text-answered ones ($\Delta R=-0.24$ [$-0.34$, $-0.15$] at defocus s3 and $-0.14$ [$-0.23$, $-0.05$] at motion blur s4); this result is only indicative. On the 200 D2 items checked by hand, using the hand labels instead of the model's keeps the sign ($-0.16$ and $-0.03$, against $-0.19$ and $-0.07$); only 8 to 12 of these items are text-answered.
+
+\subsection{OCR vs.\ Visual Retrieval: The Verdict Depends on the Engine}\label{sec:engines}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={A dot plot with one row per corruption type and three markers per row. Tesseract to BM25 lies left of zero on every row, by up to 47 R points on motion blur. The two Surya pipelines sit near zero, slightly right of it on most rows, and 9.5 to 13 points left of it on the two blur types.}]{figures/fig_engine_verdict.pdf}
+\caption{The OCR verdict depends on the engine. For each type: the mean $R$ of an OCR pipeline minus that of the visual fleet (V10 macro-average) on the same cells, severities pooled (s2 and s4 for the Surya rows), in $R$ points; right of zero, the OCR pipeline is the more robust. Tesseract$\to$BM25 runs on panel T5, the Surya rows on S6 (Table~\ref{tab:scopes}). Surya$\to$BM25 ties or beats the fleet on 10 of the 12 types and Tesseract$\to$BM25 on none; both blur types favor the visual systems. The Surya count leans on arxivqa, where BM25's clean score is near the floor (Sect.~\ref{sec:engines}).}
+\label{fig:engine}
+\end{figure}
+
+\textbf{Per-type tallies.} For each OCR row, we count the corruption types on which it is at least as robust as the visual systems (Fig.~\ref{fig:engine}). The reference is the macro-average $R$ of the visual-10 systems. Both sides are computed on identically matched cells, that is, on the same subsets and conditions. The strong-engine row, Surya$\to$BM25, ties or beats the visual systems on \textbf{10~of~12} corruption types. The bootstrap CI on this tally is 9--10, and 90\% of resamples reach ten. Surya$\to$BGE-M3 does so on 9/12, but this tally is fragile: its CI is 4--10, and 55\% of resamples reach nine. The weak Tesseract row does so on \textbf{0~of~12}, a stable result (CI 0--1). All three tallies hold when ties are not counted as wins (strict $>$). Counting differences within $\pm0.001$~$R$ as ties changes the outcome for at most one type. The strong engine's count depends on arxivqa, where BM25 starts close to the floor (clean nDCG@5 0.23, against 0.84 for the visual systems). A ratio over so small a clean score is unstable: 21 of its 24 corrupted cells there score above their clean value. Without arxivqa, Surya$\to$BM25 ties or beats the visual systems on 7 of 12 types, and without docvqa as well (clean 0.35 against 0.52), on 6 of 12. $R$ is therefore a poor guide wherever a system's clean score is near the floor. The winning margins are small: at most 4.1~$R$ points (hundredths of $R$), for ink bleed. The two blur types, by contrast, favor the visual systems by 9.5--13.0~$R$ points. At defocus s4 the strong engine loses outright: Surya$\to$BM25 falls to 0.364 and Surya$\to$BGE-M3 to 0.337, against 0.602 for the visual systems, on the six subsets they share.
+
+\textbf{Engine isolation.} To isolate the engine, we hold BM25 fixed and swap Tesseract for Surya. We do this on the 49 corrupted (subset, condition) pairs that the two engine panels share (scope M49). The swap raises the per-pair mean $R$ from 0.772 to 0.944, and Surya is ahead on 45 of 49 pairs. This engine gap of 17.2~$R$ points exceeds every per-type gap between the strong engine and the visual systems (at most 13.0). The two figures come from different panels: the engine gap from the 49 shared pairs, the per-type gaps from the six-subset S6 panel. Rotation shows most cleanly how the verdict reverses with the engine. Across the four severities, Tesseract$\to$BM25 falls from 0.989 to 0.922, 0.727 and 0.138 (scope T5). docTR is hurt by rotation too, already from s1 (\dcer{} 0.224). At the harshest level, a $12^{\circ}$ tilt, the Surya rows stay at 0.988/0.987 (BM25/BGE-M3; a six-subset macro). On the same six subsets the V10 fleet keeps $R=0.975$, so on average the Surya rows lose no more than the fleet. Still, Surya$\to$BM25 is below the fleet on five of the six subsets; arxivqa ($R=1.094$) lifts its average. Pooled over severities on matched cells, Tesseract's rotation $R$ is 0.694, against 0.984 for visual-10. The claim that ``rotation is harsh for OCR'' therefore holds for Tesseract-class engines (and docTR), not for OCR in general. On shiftproject, the weak engine's clean score of 0.666 lies within the visual systems' range (0.635--0.923). Yet on exactly the corruptions that destroy legibility, it collapses further than every visual retriever. At defocus s4 it reaches $R=0.00$, against 0.09--0.53 for the visual retrievers. At ink bleed s4 it reaches 0.18, against 0.47--0.96. Tesseract also loses ground on a corruption that docTR reads through: on the same subset at bad\_photocopy s4, where docTR's \dcer{} is only 0.006 (panel mean; 0.017 on shiftproject's own 25 panel pages), its $R$ falls to 0.78. Tesseract ran with its English language pack only, also on the two French subsets (shiftproject, tabfquad). Because the T5 panel includes 2 French subsets out of 5, its numbers may partly reflect this language configuration. The M49 contrast is nearly unaffected, because 48 of its 49 pairs are English.
+
+\textbf{The financial and look-alike pages.} On clean annual reports, BM25 over OCR text nearly matches the visual systems: it scores 0.501 with either engine, against 0.532 for the V10 fleet, and beats ColPali (0.429). On clean slides the OCR rows trail (0.48--0.63, against 0.682). The engine again decides robustness. With BM25 fixed, Surya keeps a mean $R$ of 0.587 over the 18 corrupted (set, condition) pairs of the financial and look-alike pages (primary queries on TC), against 0.197 for Tesseract, a gap of 39 $R$ points (17.2 on M49), and it is ahead on all 18 pairs. Where the text survives, the strong engine beats the visual systems: at ink bleed s4 it keeps $R=0.75$ on D1 and 0.56 on D2, against 0.57 and 0.37 for the V10 fleet. Under strong blur every pipeline fails, the OCR rows first (defocus s4 on D1: 0.06 for Surya, 0.16 for the fleet).
+
+\textbf{Matched comparison and verdict.} H2 asks whether the OCR rows lose more than the visual systems on the same corrupted pages, and whether any gap grows with legibility loss. We compare each OCR cell with the visual cells of the same subset and condition, so both sides face the same damage. The gap is the OCR row's change in nDCG@5 (corrupted minus clean) minus that of the visual systems; a negative value means the OCR row loses more. We estimate it by regressing the change on held-out \dcer{} plus an OCR-row indicator; because both sides share each condition's \dcer{}, the indicator's coefficient equals the mean of the per-subset gaps to within 0.07 points. The intervals are subset-level. Only the weak engine shows a gap distinguishable from zero: on matched cells, Tesseract loses 11.1 nDCG points more than the visual systems (coefficient $-11.1$ [$-12.6,-9.5$]). Surya$\to$BM25 ($-0.2$ [$-1.6,+1.5$]) and Surya$\to$BGE-M3 ($-0.3$ [$-1.8,+1.2$]) are statistically indistinguishable from zero. The gap grows with legibility loss: regressed on held-out \dcer{} alone, Tesseract's slope is $-73.1$ per unit \dcer{}, against $-10.6$ to $-33.5$ for the visual systems. High relative robustness does not mean high absolute quality. The verdict has three parts:
+\begin{itemize}
+\item A strong engine's transcript is about as \emph{stable} as the visual fleet on ten of the twelve types (within 4.1~$R$ points); it ties or beats the fleet on 10/12, a count that leans on arxivqa.
+\item The visual fleet, as a fleet mean, keeps the higher \emph{absolute} nDCG@5 on every shared ViDoRe V1 subset. Individually, one system, Qwen3-VL-Embedding-2B, falls below Surya$\to$BM25 on one synthetic subset. On clean pages, the macro-average score is 0.639 for Surya$\to$BM25 over its seven subsets, against 0.769--0.893 for the ten full-grid visual systems on the same subsets.
+\item Under optical blur, where the transcript fails first, the visual systems retain the advantage.
+\end{itemize}
+This helps reconcile the two published studies, whose verdicts point in opposite directions. Most et al.~\cite{10.1145/3704268.3742698} and RobustVisRAG~\cite{Chen_2026_CVPR} can both be right, each about the OCR engines it measured. Whether OCR or visual retrieval is the more robust depends on engine strength and on the corruption regime, not on the class of pipeline. This is the simplest reading that the engine swap supports, not a proof. We reran neither study's engine, and their other differences are uncontrolled: natural vs.\ mainly-synthetic degradation, corpora, and fleets.
+
+\textbf{Shared-panel mCE warning.} On the two subsets that the OCR panels share (scope P2), retr-mCE rates the dense Surya row worse than the weak Tesseract anchor. Surya$\to$BM25 has a retr-mCE of 0.732 [0.710, 0.753], but Surya$\to$BGE-M3 has 1.124 [1.056, 1.202]. That is \emph{above} the anchor, which scores one by construction (lower is better). The reason is that mCE measures absolute error, so the lower clean scores of BGE-M3 dominate. The $R$-based ranking on matched cells remains our primary one.
+
+{\sloppy \textbf{Hybrid fusion} (exploratory). Combining each visual system with Surya$\to$BM25 does not make retrieval more robust than its better component: in every condition reported here, the fused system falls below that component. On the six subsets of panel S6, at defocus s4, $R$ is 0.602 for the visual systems and 0.364 for the OCR row, but 0.483 after reciprocal-rank fusion ($k=60$) and 0.496 after equal-weight min--max fusion ($\Delta R$ against the visual systems $-0.119$ [$-0.141$, $-0.097$] and $-0.106$ [$-0.127$, $-0.085$]). Where the transcript is the more robust component (ink bleed s4: 0.949 against 0.892), min--max fusion gains $+0.020$ [$+0.009$, $+0.032$] over the visual systems but stays 0.036 below the OCR row. On clean pages, too, fusion scores below the visual systems (nDCG@5 0.772--0.775 against 0.832; the OCR row alone scores 0.649). Untuned hybrid retrieval inherits the weaker component's fragility under blur.\par}
+
+\subsection{Architecture and Capacity}\label{sec:arch}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Two scatter plots of robustness against clean retrieval quality for ten systems. On ViDoRe V1, robustness ranges only from 0.947 to 0.987, and the weakest system on clean pages, Qwen3-VL-Embedding, is the most robust. Dashed lines connect matched pairs; they run mostly sideways, showing large quality gaps but nearly equal robustness. The hard split shows the same pattern.}]{figures/fig_quality_vs_robustness.pdf}
+\caption{Clean quality and robustness. For each of the ten V10 systems: flat mean $R$ (with per-query 95\% CIs) against clean nDCG@5, on (a)~ViDoRe V1 (Table~\ref{tab:league}) and (b)~the hard split (clean nDCG@5 as the mean of D1 and D2 on the lossless pages; Table~\ref{tab:league_hard}). Filled markers: multi-vector; open: single-vector. Dashed lines join the H1 pairs that share a backbone (ColQwen2 with DSE and with GME; jina-v4's two readouts): they differ in clean quality but hardly in robustness.}
+\label{fig:quality}
+\end{figure}
+
+\textbf{H1: multi- versus single-vector.} On ViDoRe V1, at matched backbone, the multi-vector systems are better retrievers, but in general not more robust ones (Fig.~\ref{fig:quality}a). None of the three robustness contrasts rejects the null at FWER 0.05. The hypothesized direction (multi$>$single) therefore does not hold as a general claim. The three contrasts in mean $R$ are (in $R$ points):
+\begin{itemize}
+\item ColQwen2$-$DSE: $-0.013$ (CI $[-0.58,+0.54]$, $p=0.96$);
+\item ColQwen2$-$GME: $+0.469$ (CI $[-0.09,+1.02]$, $p=0.089$, Holm-adjusted $p=0.267$);
+\item jina multi$-$single: $+0.117$ (CI $[-0.35,+0.57]$, $p=0.62$).
+\end{itemize}
+The jina pair shows why $R$ separates robustness from accuracy. Its two readouts come from the same checkpoint. The multi-vector readout wins 487 of 490 cells on raw nDCG@5, with a margin of $+0.0537$ ($+0.0543$ on clean pages only). Yet its robustness contrast stays within noise. The absolute gaps of all three pairs, by contrast, are decisively positive ($+2.98$, $+2.16$ and $+5.36$ nDCG points, each $p=0.0001$). What remains of a robustness advantage is specific to defocus, and modest: on defocus blur alone, ColQwen2 exceeds DSE by $+1.3$ and GME by $+2.2$~$R$ points (untested point estimates). The slope tests do not support an advantage either. For each H1 pair and corruption family, we compared how fast nDCG@5 falls with severity (15 comparisons, subset as the unit): no blur-family comparison is significant, and the only one of the 15 significant at BH $q\le0.05$ (ColQwen2 $-$ GME, physical family) has ColQwen2 losing faster.
+
+\textbf{Capacity} (exploratory; V12, the twelve visual systems on the reduced grid). Mean $R$ correlates with model size at $r(\text{mean }R,\text{size})=+0.53$, and with a multi-vector indicator at $-0.23$. There are counterexamples to the size trend. The 3.75B ColQwen2.5 ranks tenth of twelve. Qwen3-VL-Embedding-2B is weakest on clean pages, yet third-best in relative terms on this scope, and first on the V10 full ladder (Table~\ref{tab:league}).
+
+\textbf{On the financial pages.} The architecture result holds (exploratory). At matched backbone, multi-vector systems are not more robust: in flat mean $R$, ColQwen2 exceeds DSE by $+0.26$ [$-1.59$, $+2.18$] $R$ points and GME by $-0.01$ [$-2.29$, $+2.22$], and jina's multi-vector readout exceeds its single-vector one by $+0.54$ [$-1.14$, $+2.14$]. Against the lossless clean page, ColQwen2 would lead by $+8.67$ and $+12.78$ points, because its clean score rises most when the clean page is stored as JPEG (Sect.~\ref{sec:setup}, App.~\ref{app:lossless}). Model size correlates with mean $R$ at s2 and s4 at $r=+0.46$. Against the lossless clean page, the baseline of the $+0.53$ on ViDoRe V1, the correlation is only $+0.07$. Nemotron is the most robust system under strong blur ($R=0.215$ at defocus s4) and ColModernVBERT the least (0.039).
+
+\subsection{Template Collapse}\label{sec:template}
+
+Template collapse is the failure of a retriever to tell apart pages that share a template and differ only in fine values. That this failure occurs on clean pages is not our discovery. Invoice Haystack~\cite{kanagalingam2026invoicehaystackbenchmarkingdocument} establishes that embeddings collapse on template-homogeneous collections. It tests global CLIP-style image encoders and text retrievers, on clean pages and with no corruption axis. A text-domain analog, the RedQA benchmark, also exists~\cite{cho-lee-2026-rare}. Our pilot claims only three things:
+\begin{itemize}
+\item[(i)] the interaction between corruption and template homogeneity, seen in the pilot at mild blur but not confirmed by the full test (H7);
+\item[(ii)] the mechanism, \emph{value-blindness}: the pooled embedding barely encodes the fine value;
+\item[(iii)] coverage of ColPali/DSE-class retrievers, which Invoice Haystack lacks. In this class, the failure separates the one multi-vector model tested from the one single-vector model tested.
+\end{itemize}
+
+The pilot set has 20 template families of 8 siblings each (160 pages; chance accuracy 0.125). Each query names the fine value of one sibling. Within-template discrimination splits the two models. On clean pages, ColModernVBERT resolves siblings with an accuracy of 0.731. DSE sits at 0.1625, not distinguishable from chance even on clean pages (one-sided binomial $p=0.097$). We verified DSE's result adversarially, in two ways. First, cross-family retrieval becomes perfect once the company name is restored to the query. Second, DSE embeds sibling pages almost identically: the mean cosine similarity is 0.998 within a family, against 0.955 across families. ColModernVBERT collapses under blur. Its accuracy falls from 0.731 to 0.550 at defocus s2 and to 0.131 (chance) at s4, while JPEG s4 costs almost nothing (0.7125). Rotation costs the V10 fleet 3.1\% of nDCG@5 at corpus level (5.0\% for ColModernVBERT itself). Here it costs 25 accuracy points (0.731 to 0.481 at s4, 34\% of its clean accuracy). The small corpus-level cost of rotation therefore partly reflects slack in the corpus-level task, which rarely requires reading a fine value. On clean pages, ColModernVBERT scores lower on values inside figures than on values in table cells (0.6750 vs.\ 0.7875).
+
+Four control variants check whether DSE's failure comes from input resolution or numeric precision: a re-render at 260 DPI, an uncapped 3.54-megapixel input, value fonts enlarged by 30\%, and full fp32 precision. All four leave DSE at $\le$0.20 throughout. Their logs were not retained. Value-blindness in the single-vector model tested is therefore not an input-resolution or precision artifact. DSE stays at or near chance, which is not the same as zero signal, and the fp32 variant is nominally above chance. \emph{Scope:} the pilot covers one synthetic layout genre and one single-vector versus one multi-vector model. It has no OCR rows and is never pooled into any core aggregate. The pilot configuration and per-query results ship with the repository (\texttt{template\_collapse\_pilot.json}). The full test below extends the pilot to the whole fleet and to 200 families, with OCR baselines and strata by where the value sits.
+
+\textbf{The full test (H6).} On the clean look-alike pages (Sect.~\ref{sec:resource}; Fig.~\ref{fig:pair}), every single-vector system scores near chance (0.125) in within-family accuracy: DSE 0.125, GME 0.128, jina single 0.131, and Qwen3-VL-Embedding 0.145. So does BGE-M3 over Surya's transcripts (0.142). Multi-vector systems tell siblings apart, to very different degrees: Nemotron 0.994, Tomoro 0.699, ColModernVBERT and Ops-Colqwen3-4B 0.686, jina multi 0.591, ColQwen2.5 0.460, ColQwen2 0.399 and ColPali 0.289. So does BM25 over OCR text (0.942 with Surya, 0.889 with Tesseract). With the second phrasing of the queries, the single-vector systems stay between 0.13 and 0.17, and every multi-vector system scores higher than with the primary phrasing. At matched backbone the gaps are large (Table~\ref{tab:tests}): ColQwen2 exceeds DSE by 27.4 accuracy points and GME by 27.1, and jina's multi-vector readout exceeds the single-vector readout of the same checkpoint by 46.0 ($p=0.0001$ each, the Monte-Carlo floor). BM25 and BGE-M3 read the same Surya transcripts, so the failure lies in how the page is matched (one pooled vector against exact term matching), not in reading it. The pilot's result for DSE thus holds for every single-vector system tested, visual or textual.
+
+\textbf{Collapse under blur.} Figure~\ref{fig:lookalike} follows within-family accuracy along the defocus ladder. The multi-vector systems largely hold through s2 and fall to 0.13--0.24 at s4. BM25 over Surya text holds longest (0.94 at s2, 0.76 at s3) and then collapses (0.16 at s4); over Tesseract text it degrades from s1 on (0.69) and is near chance by s3 (0.15). Rotation at s4 costs the multi-vector systems 11 to 28 accuracy points (12\% to 40\% of their clean accuracy), against 9.6\% of nDCG@5 on the hard split. Values printed inside a figure lose more accuracy than values in a table cell (exploratory): at defocus s3 for all six multi-vector systems run at that level, each significant after correction; at s2 for six of the eight, three significantly. No tested condition shows a significant effect in the other direction.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth,alt={Two line charts of within-family accuracy from the clean page to defocus level 4. Left: multi-vector systems start between 0.29 and 0.99 and fall to 0.13 to 0.24 at level 4, and the four single-vector systems stay near the chance line of 0.125. Right: Surya to BM25 holds at 0.94 until level 2 and then collapses, Tesseract to BM25 falls from 0.89 to near chance by level 3, and Surya to BGE-M3 stays at chance.}]{figures/fig_lookalike.pdf}
+\caption{Within-family accuracy on the look-alike pages (primary queries; chance 0.125, dotted) along the defocus ladder. (a)~The eight multi-vector systems (solid lines with markers) and the four single-vector systems (dashed), which stay near chance throughout; (b)~OCR pipelines. Nemotron and Tomoro ran s2 and s4 only. The clean point is the lossless page; s1--s4 are stored as JPEG (quality~85).}
+\label{fig:lookalike}
+\end{figure}
+
+\textbf{H7, and transfer to real slides.} Mild blur does not cost look-alike search more than ordinary search: at defocus s2 the difference is $-0.28$ points [$-0.83$, $+0.25$], positive for four of the eight multi-vector systems (Holm $p=0.71$). Mild blur barely touches the look-alike pages: at s2 the multi-vector systems keep nearly all of their clean accuracy (0.59 against 0.60), plausibly because the pages are large and the blur kernels are fixed in pixels. We could not show that the ranking of systems by clean within-family accuracy on the look-alike pages carries over to real slide families from D2 (exploratory): those families (Sect.~\ref{sec:resource}) are much easier, because most queries name the period printed on the slide, and every system ranks the right slide first within its family for 85--98\% of queries (chance 44\%). We checked 100 of these real-slide queries by hand, with a second look, made with an AI assistant, at the 12 unclear ones: 92 are correct, 7 ambiguous and 1 wrong. Without the one wrong query, $\rho=0.13$ [$-0.16$, 0.24] over the 15 systems and 0.56 [0.13, 0.75] over the twelve visual systems; without the ambiguous ones as well, $\rho$ is 0.05.
+
+\subsection{System Rankings}\label{sec:leagues}
+
+Table~\ref{tab:league} ranks the systems. Unlike $R$, the retr-mCE score measures absolute error relative to the Tesseract anchor (lower is better), so it also reflects clean quality. Mean $R$ varies little across the visual systems (macro-average 0.947--0.987), whereas retr-mCE spreads from 0.220 to 0.606 against the anchor's 1.000. The top four systems lie within 0.004 in mean $R$, less than the effect of how the clean page is stored (on the JPEG-path estimate, Qwen3-VL-Embedding-2B ranks seventh), so their order is not resolved. Relative mCE counts only the error that corruption adds. Absolute and relative mCE disagree: DSE has the best relative mCE (0.046) but the sixth-best absolute mCE. Qwen3-VL-Embedding-2B is weak on clean pages yet robust in relative terms (0.534 absolute vs.\ 0.063 relative). On the V12 s$\{2,4\}$ scope, Nemotron leads in mean $R$ (0.982; Tomoro 0.980, fleet 0.963).
+
+\begin{table}[t]
+\caption{System ranking over the full ladder of severities (scope V10; per-query CIs). The fleet macro-average $R$ is 0.9755 [0.9739, 0.9772]. The retr-mCE columns use scope T5, where the Tesseract anchor scores 1.000. The rel.\ mCE column averages the seven corruptions whose excess-error denominators clear the floor. OCR rows run on their own panels and are never pooled. Their $\Delta$nDCG@5 values are $-13.35$ (Tesseract), $-2.48$ (Surya$\to$BM25) and $-2.59$ (Surya$\to$BGE-M3). The Surya macro-averages weight S6's single corrupted tabfquad cell as a full subset. Weighting by cells instead, which removes this over-weighting, gives 0.9597/0.9497 (in row order) and leaves the readings intact.}
+\label{tab:league}
+\centering\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l l l l@{}}
+\toprule
+System & Mean $R$ [CI] & retr-mCE [CI] & rel.\ mCE [CI] \\
+\midrule
+Qwen3-VL-Embedding-2B & 0.987 [0.981, 0.992] & 0.534 [0.487, 0.584] & 0.063 [0.003, 0.123] \\
+DSE & 0.984 [0.980, 0.988] & 0.376 [0.338, 0.415] & 0.046 [0.012, 0.078] \\
+ColQwen2 & 0.984 [0.980, 0.988] & 0.280 [0.250, 0.313] & 0.106 [0.060, 0.160] \\
+Ops-Colqwen3-4B & 0.983 [0.981, 0.986] & 0.220 [0.196, 0.244] & 0.074 [0.051, 0.098] \\
+GME & 0.979 [0.975, 0.983] & 0.338 [0.306, 0.371] & 0.138 [0.094, 0.183] \\
+jina-v4 (multi) & 0.978 [0.975, 0.982] & 0.257 [0.235, 0.281] & 0.113 [0.080, 0.147] \\
+jina-v4 (single) & 0.977 [0.974, 0.981] & 0.427 [0.390, 0.470] & 0.109 [0.076, 0.141] \\
+ColQwen2.5 & 0.976 [0.972, 0.980] & 0.315 [0.284, 0.347] & 0.124 [0.088, 0.158] \\
+ColPali v1.3 & 0.960 [0.955, 0.965] & 0.490 [0.452, 0.529] & 0.187 [0.140, 0.239] \\
+ColModernVBERT & 0.947 [0.941, 0.953] & 0.606 [0.565, 0.649] & 0.268 [0.202, 0.333] \\
+\midrule
+Tesseract$\to$BM25 (T5) & 0.810 [0.802, 0.818] & 1.000 (anchor) & 1.000 (anchor) \\
+Surya$\to$BM25 (S6) & 0.965 [0.959, 0.972] & --- & --- \\
+Surya$\to$BGE-M3 (S6) & 0.957 [0.949, 0.965] & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{On the financial pages.} Table~\ref{tab:league_hard} ranks the systems on the hard split. When both sides are measured against the same clean page, its ranking by flat mean $R$ agrees with ViDoRe V1's at $\rho=0.87$ [0.76, 0.93]. This holds with the lossless page on both sides, and also with the JPEG-stored page on the hard split against the JPEG-path estimate on ViDoRe V1 (again 0.87). At s2 and s4, with all twelve visual systems and the lossless page on both sides, $\rho=0.84$ [0.75, 0.87]. Mixing the two baselines (the hard split's JPEG-stored page against ViDoRe V1's lossless page) would give only $\rho=0.62$ [0.45, 0.82]: Qwen3-VL-Embedding-2B is first on ViDoRe V1 against the lossless page but seventh on both corpora through the JPEG path. The top four systems on the hard split nearly tie (within 0.003).
+
+\begin{table}[t]
+\caption{Systems on the hard split (scope HS). Clean nDCG@5 on the lossless pages; $R$ with the baseline of Sect.~\ref{sec:setup}: the flat mean over the 48 corrupted conditions, with per-query 95\% CIs, and $R$ at defocus s4; for comparison, the flat mean $R$ on ViDoRe V1 (Table~\ref{tab:league}). $^\dagger$Reduced grid: severities 2 and 4 only (on ViDoRe V1, the V12 scope).}
+\label{tab:league_hard}
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l l l l l l@{}}
+\toprule
+System & Clean D1 & Clean D2 & Flat mean $R$ [CI] & $R$, defocus s4 & ViDoRe V1 \\
+\midrule
+GME & 0.478 & 0.633 & 0.930 [0.914, 0.947] & 0.127 & 0.979 \\
+ColQwen2 & 0.498 & 0.569 & 0.930 [0.914, 0.946] & 0.122 & 0.984 \\
+Ops-Colqwen3-4B & 0.682 & 0.836 & 0.929 [0.922, 0.936] & 0.095 & 0.983 \\
+DSE & 0.514 & 0.675 & 0.927 [0.918, 0.937] & 0.114 & 0.984 \\
+jina-v4 (multi) & 0.603 & 0.832 & 0.914 [0.902, 0.925] & 0.062 & 0.978 \\
+jina-v4 (single) & 0.487 & 0.605 & 0.908 [0.894, 0.923] & 0.084 & 0.977 \\
+Qwen3-VL-Embedding-2B & 0.546 & 0.621 & 0.903 [0.892, 0.914] & 0.079 & 0.987 \\
+ColQwen2.5 & 0.584 & 0.758 & 0.899 [0.887, 0.911] & 0.081 & 0.976 \\
+ColModernVBERT & 0.498 & 0.639 & 0.886 [0.873, 0.902] & 0.039 & 0.947 \\
+ColPali v1.3 & 0.429 & 0.656 & 0.885 [0.871, 0.901] & 0.163 & 0.960 \\
+\midrule
+Nemotron-ColEmbed-v2$^\dagger$ & 0.677 & 0.897 & 0.921 [0.915, 0.927] & 0.215 & 0.982 \\
+Tomoro-ColQwen3-8B$^\dagger$ & 0.676 & 0.900 & 0.902 [0.896, 0.909] & 0.099 & 0.980 \\
+\midrule
+V10 fleet & 0.532 & 0.682 & 0.911 & 0.097 & 0.975 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Release and Limitations}\label{sec:release}
+
+\textbf{Licensing.} What may be reused follows from a per-source rights audit. Two ViDoRe V1 subsets, tatdqa and shiftproject, are \emph{redistributable}: their corrupted pages ship on Hugging Face under the inherited license tags (CC-BY-4.0 and MIT). The other eight ViDoRe V1 subsets and the two financial subsets are \emph{loader-only}: we distribute the transform, and the corrupted pages are rebuilt from per-image seeds. The generated look-alike pages are redistributable (CC-BY-4.0). The pages and queries of the ViDoRe V1 and financial subsets are inherited from public benchmarks, and the look-alike pages and their queries are generated. The only new human annotation is our check of 400 answer-location labels and 200 queries (Sects.~\ref{sec:resource} and~\ref{sec:template}); no other human data was collected. A takedown and opt-out policy in the repository (\texttt{LICENSING.md}) also serves data-subject requests. Appendix~\ref{app:release} gives the release sizes and checks, the reasons for each tier, how duplicate results were merged, and the machine classes.
+
+\textbf{Availability and maintenance.} The release comprises the dataset repository, the loader and harness code (MIT), the band table as data, a datasheet~\cite{10.1145/3458723}, and a DOI-minted archival mirror, with the full apparatus documented in the repository:
+\begin{itemize}
+\item code: \url{https://github.com/utkarsh-lal/degradis};
+\item data: \url{https://huggingface.co/datasets/utkarsh-lal/degradis};
+\item archive: \url{https://doi.org/10.5281/zenodo.24406003}.
+\end{itemize}
+The fp16 score matrices behind every grid result ship in the archive. A new retriever is benchmarked by scoring it on the same grid through a documented interface and comparing it with the stored scores of the 15 systems, none of which has to be rerun. For maintenance, new models, corruption types, and substrates (source collections) enter as registry or taxonomy entries with a version bump. The DOI-archived matrices and manifests, together with the regenerable transforms, keep every grid result recomputable without the maintainer.
+
+\textbf{Limitations.} The main limitations are these.
+\begin{itemize}
+\item[(1)] An OCR pipeline's result mixes transcription quality with the retrieval method. Sect.~\ref{sec:engines} separates the two in part, and the shared-panel mCE warning shows a related mix-up: a normalized metric can blend absolute and relative error.
+\item[(2)] The corruptions are parametric and synthetic. This buys severity control and bit-exact reproduction on the same machine class, but real pipelines compose several degradations. Each corrupted image comes from one seed, so we do not measure how much the results vary with the seed.
+\item[(3)] Severity is ordinal within a type, not cardinal across types. The calibration rests on one engine's reading, and CER is a proxy with documented limits~\cite{11363755,sun-etal-2026-good}. docTR reads rotation like Tesseract, not like Surya, so every calibration claim is engine-relative.
+\item[(4)] The taxonomy is non-adversarial, and its geometric family is narrow (whole-page rotation, perspective, downscale; no page curl, crease, or reading-order attacks).
+\item[(5)] The look-alike and answer-location results are evidence from controlled settings, not field measurements, and real slide families do not isolate a single value (Sect.~\ref{sec:template}).
+\item[(6)] \emph{Bias and fairness.} ViDoRe V1 skews English (8/10 subsets~\cite{faysse2025colpali}). The calibrator (docTR) and the installed Tesseract pack are Latin-script/English, and the calibration panel covers 7/10 subsets. Ladders and bands may therefore not transfer to non-Latin scripts, and blur reads harsher on small-glyph layouts at s1--s3. Per-subset ladders and macro-averaging reduce the layout skew; matched-backbone contrasts reduce, but do not remove, the fleet's concentration on Qwen-VL backbones.
+\item[(7)] Damage strength depends on page size: kernels set in pixels hurt small slides more than large pages, and at s2 blur barely changes the large look-alike pages, which weakened the test of H7.
+\item[(8)] The hard split is financial only; its chart stratum is small (20 queries), and D2's answer-location labels failed the agreement check, so those results are indicative. Most reviewed labels were checked with the model's labels visible, which can inflate agreement. The near-duplicate check of D1 covered only the 10{,}000 most similar of 19{,}636 candidate page pairs.
+\end{itemize}
+
+\section{Conclusion}\label{sec:conclusion}
+
+Degradis contributes a calibrated measurement instrument, not a restatement that degradation hurts~\cite{Chen_2026_CVPR,10.1145/3704268.3742698}. Three features distinguish it. The first is an OCR-calibrated severity axis (13/13 monotone held-out \dcer{} ladders, band table). The second is the dissociation: retrieval loss tracks legibility as the held-out engine reads it, and at equal legibility, smaller pixel change does not protect retrieval ($r=-0.574$ on ViDoRe V1, and $-0.78$ on the harder financial pages). The third is a head-to-head whose outcome depends on the OCR engine and which begins to separate retrieval robustness from transcription quality. Averaged over all 48 conditions, architecture at matched backbone makes little or no difference to robustness. Four of the six confirmatory tests hold (H1 and H7 do not): damaging the gold page costs more (H3), harder pages lose more (H4), answers in tables are more fragile than answers in text (H5), and single-vector retrievers can barely tell look-alike pages apart (H6); every single-vector retriever we tested stays near chance, whether it reads the image or its OCR text. We offer Degradis as infrastructure for benchmarking future retrievers: a new model enters through a documented interface and is compared on the same calibrated grid with the 15 systems measured here (ten of them on every condition), and new corruption types and subsets enter through its registries. It lets users (i)~trace per-type dose--response ladders on identical pages; (ii)~make \dcer{}-calibrated comparisons across corruption types; (iii)~recombine the targeted, background and mixed settings from the shipped score matrices without a GPU (exactly for the visual rows); (iv)~isolate the OCR engine in contrasts at matched cells; and (v)~relate retrieval loss to held-out \dcer{}.
+
+\begin{credits}
+\subsubsection{Use of AI Tools.}
+We used Claude Code (Anthropic), with the Claude Fable~5, Fable~5.1 and Opus~5.5 models, as a coding assistant for the benchmark, analysis and figure code, and to edit the text of this paper. The second look at 12 real-slide queries (Sect.~\ref{sec:template}) was also made with an AI assistant. The authors reviewed all AI-assisted code and text and take full responsibility for the content of this article.
+
+\subsubsection{\discintname}
+The authors have no competing interests to declare that are relevant to the content of this article. This work received no external funding.
+\end{credits}
+
+\clearpage
+\appendix
+\section*{Appendix}
+
+\section{Corruption Types and Their Parameters}\label{app:types}
+
+Table~\ref{tab:types} lists the 12 core types and the compound \texttt{dim\_scan} with the parameter values of their four severity levels, as locked in the taxonomy of the repository.
+
+\begin{table}[ht]
+\caption{The corruption types and the parameters of their severity levels. F.\ = family (P photometric, G geometric, C compression, B blur, Ph physical). Source: IC = ImageNet-C reference function~\cite{hendrycks2018benchmarking} (vendored; four of its five levels, with the values shown), DG = Degradis code, AG = Augraphy~\cite{10.1007/978-3-031-41682-8_24}. ImageNet-C's weather types (snow, frost, fog, spatter) are left out because they do not apply to documents. \texttt{dim\_scan} is calibrated (Fig.~\ref{fig:calibration}) but not part of the retrieval grid.}
+\label{tab:types}
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l l l >{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{3.65cm}@{}}
+\toprule
+Type & F. & Src. & What it does (parameter) & s1 / s2 / s3 / s4 \\
+\midrule
+brightness & P & IC & lightens the page (amount added to the HSV value) & 0.2 / 0.3 / 0.4 / 0.5 \\
+contrast & P & IC & fades the page toward its mean grey (contrast factor) & 0.4 / 0.3 / 0.2 / 0.1 \\
+rotation & G & DG & tilts the page on a white canvas, scaled back to its size (angle, random sign) & $1.5^{\circ}$ / $3.5^{\circ}$ / $7^{\circ}$ / $12^{\circ}$ \\
+perspective & G & DG & moves the corners at random (largest shift, as a share of page width and height) & 0.02 / 0.045 / 0.08 / 0.13 \\
+resolution\_loss & G & DG & low-resolution scan: shrinks the page, then scales it back up (scale factor) & 0.7 / 0.5 / 0.35 / 0.25 \\
+jpeg\_compression & C & IC & JPEG artifacts (JPEG quality) & 25 / 15 / 10 / 7 \\
+pixelate & C & IC & coarse blocks: box-filtered shrink, then scaled back up (scale factor) & 0.6 / 0.5 / 0.4 / 0.25 \\
+defocus\_blur & B & IC & out-of-focus blur (disc radius in pixels) & 3 / 4 / 6 / 10 \\
+motion\_blur & B & IC & camera-shake blur in a random direction (kernel radius and $\sigma$, in pixels) & (10, 3) / (15, 5) / (15, 8) / (20, 15) \\
+ink\_bleed & Ph & AG & ink spreads out from the strokes (intensity range; kernel size in pixels) & 0.30--0.45 / 0.50--0.60 / 0.65--0.75 / 0.80--0.95; kernel 5 / 5 / 7 / 9 \\
+shadow\_lighting & Ph & AG & uneven lighting gradient (darkest level, 0--255; transparency) & (96, 0.80) / (64, 0.70) / (32, 0.60) / (0, 0.45) \\
+bad\_photocopy & Ph & AG & photocopier noise from one side or corner of the page (noise grey level, 0--255; lower is darker) & 96--144 / 64--112 / 32--96 / 16--64 \\
+\midrule
+dim\_scan & -- & DG & compound: a darker page plus Gaussian noise (decrease of the HSV value; noise $\sigma$ on a 0--1 scale) & (0.2, 0.08) / (0.3, 0.12) / (0.4, 0.18) / (0.5, 0.26) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Results with the Lossless Clean Baseline}\label{app:lossless}
+
+Table~\ref{tab:lossless} repeats the main results on the financial and look-alike pages with the lossless clean page as the baseline.
+
+\begin{table}[ht]
+\caption{Selected results on the financial and look-alike pages with the two clean baselines. The robustness numbers in the main text use the clean page stored as JPEG, like the corrupted pages (Sect.~\ref{sec:setup}), except the rank correlation with ViDoRe V1, which uses the same kind of baseline on both sides. In the main text, clean-page accuracies (H6, real slide families) are reported on the lossless page. Cells with $R>1.02$: corrupted cells that score more than 2\% above their clean baseline.}
+\label{tab:lossless}
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+Result & JPEG-stored clean & Lossless clean \\
+\midrule
+H4: $\Delta R$ (hard $-$ V1), defocus s4 & $-0.457$ [$-0.480$, $-0.433$] & $-0.455$ [$-0.478$, $-0.431$] \\
+H4: hard-split fleet $R$, defocus s4 & 0.097 & 0.099 \\
+H5: $\Delta R$, defocus s3 / motion s4 & $-0.163$ / $-0.140$ & $-0.165$ / $-0.141$ \\
+H6: contrasts (accuracy points) & $+28.9$ / $+28.7$ / $+45.6$ & $+27.4$ / $+27.1$ / $+46.0$ \\
+H7: points [CI] & $-0.28$ [$-0.83$, $+0.25$] & $-0.28$ [$-0.82$, $+0.25$] \\
+H7: Holm $p$ & 0.71 & 0.77 \\
+Legibility: $r$, slope, $R^2$ & $-0.776$, $-37.1$, 0.59 & $-0.754$, $-37.0$, 0.56 \\
+s4 drop (\%): defocus / motion / ink & 90.3 / 64.8 / 52.7 & 90.1 / 63.8 / 51.6 \\
+s4 drop (\%): pixelate / resolution / rotation & 28.9 / 23.2 / 9.6 & 27.0 / 21.4 / 7.4 \\
+Monotone ladders (\%), D1 / D2 & 79.2 / 84.2 & 66.7 / 60.0 \\
+Cells with $R>1.02$, D1 / D2 & 27 / 30 & 105 / 108 \\
+Matched-backbone contrasts ($R$ points) & $+0.26$ / $-0.01$ / $+0.54$ & $+8.67$ / $+12.78$ / $+0.08$ \\
+$r$(size, mean $R$ at s2 and s4) & 0.46 & 0.07 \\
+$\rho$ with V1 (lossless): all / s2, s4 & 0.62 / 0.87 & 0.87 / 0.84 \\
+Engine swap: mean $R$, Surya / Tesseract & 0.587 / 0.197 & 0.587 / 0.196 \\
+Real slide families: $\rho$, 15 systems & 0.10 & 0.13 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Every System at the Strongest Severity}\label{app:systems}
+
+Figure~\ref{fig:heatmap} gives the $R$ of each visual system at s4 for every corruption type, on ViDoRe V1 and on the hard split. Defocus blur is the most damaging type for every system on both page sets. On ViDoRe V1 it leaves the systems between 0.275 (ColModernVBERT) and 0.748 (Nemotron), and on the hard split between 0.039 and 0.215, for the same two systems. On ViDoRe V1 the three blur and ink types are the three most damaging for every system. On the hard split pixelate and resolution loss also cost much, and for ColModernVBERT pixelate replaces ink bleed among its three most damaging types. A cell above 1 means that the corrupted pages scored higher than the clean baseline.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth,alt={Two grids of numbers, twelve systems by twelve corruption types, shaded darker where robustness is lower. On ViDoRe V1 only the defocus and motion blur columns are clearly dark, with values from 0.27 to 0.95; on the hard split the defocus column runs from 0.04 to 0.21, and motion blur, ink bleed, pixelate and resolution loss are also shaded.}]{figures/fig_heatmap_s4.pdf}
+\caption{Relative robustness $R$ at s4 for each visual system (rows) and corruption type (columns, in the order of Table~\ref{tab:drops}); darker cells keep less of the clean score. (a)~ViDoRe V1: the mean over the 10 subsets. (b)~The hard split: the mean over D1 and D2, against the clean page stored as JPEG (Sect.~\ref{sec:setup}). Rows: the ten full-grid systems in the order of Table~\ref{tab:league}; below the line, Nemotron and Tomoro, which ran the reduced grid. The means of the ten full-grid rows correspond to the drops in Tables~\ref{tab:drops} and~\ref{tab:drops_hard} (drop $=100\times(1-R)$).}
+\label{fig:heatmap}
+\end{figure}
+\clearpage
+\section{Release and Reproducibility Details}\label{app:release}
+
+\textbf{Licensing tiers.} Two subsets are \emph{redistributable}: their corrupted derivatives ship on Hugging Face (1{,}277 pages $\times$ 48 conditions $=$ 61{,}296 JPEG-q85 images, 22.7\,GiB; zero generation failures; a 30-sample bit-identical regeneration check passed). They carry the inherited license tags, CC-BY-4.0 with the required modification notice for TAT-DQA and MIT for shiftproject, with a provenance chain per subset. Eight subsets are \emph{loader-only}. Their upstream tags cover the compilations, not the page images (e.g., ArxivQA's CC-BY-SA tag vs.\ arXiv-figure rights; TabFQuAD's per-image rights could not be established), so we distribute the transform, and the corrupted pages are regenerable from per-image seeds. The two financial subsets are also loader-only, and the generated look-alike pages are redistributable (tagged CC-BY-4.0).
+
+\textbf{Provenance and merging.} The fp16 score matrices are stored, result rows carry an execution stamp (the five pilot rows excepted), and re-deriving the metrics from a stored matrix reproduces its stored value bit-exactly (the drift below is between independent encoding runs of the same cell). Some cells were computed more than once. Merging the results reduced 6{,}249 cell copies to 5{,}952 unique cells with zero unresolved conflicts. Of these, 193 cells had duplicates (55 with zero drift; largest drift $8.2\times10^{-3}$, median $5.4\times10^{-4}$); a declared rule picked the copy to keep. We dropped 16 disagreeing rows and deleted 297 surplus matrices, the copies left once one matrix per cell was kept. The merge report ships with the release.
+
+\textbf{Machine classes.} The corruption code's output is bit-identical across machines with the same OpenCV/NumPy build and CPU code paths, but not across different ones (Sect.~\ref{sec:resource}). The two classes of cloud machine that built the corrupted images disagree on 19 of the 336 (subset, condition) checksums: 16 for bad photocopy, 2 for defocus blur and 1 for motion blur. Switching off OpenCV's optimized code paths changes bad photocopy and defocus blur by at most one gray level, which points to these code paths as the cause. The Windows machine that built three subsets forms a third class (shadow lighting and defocus s4 differ there). The released manifests come from two of these classes (seven subsets from one class of cloud machine, three from the Windows machine), and the tools report a mismatch confined to these types as a platform difference. The datasheet and the repository document the seed recipe, the manifests and the platform classes.
+
+\textbf{GPU types and batch sizes.} The financial and look-alike pages were run on three GPU types (RTX 4090, RTX 5090, L40S). Before any run, each machine re-scored 6 to 30 tabfquad cells of the ViDoRe V1 grid to within 0.01 nDCG@5 of the stored values (largest difference 0.0053). On these pages jina-v4 ran with a page batch of 4 instead of the 16 used on ViDoRe V1, to fit 24\,GB cards; on the 14 cells computed with both batch sizes, the batch changes nDCG@5 by at most 0.0073.
+
+\textbf{Compute.} Row timers record $\approx$180 GPU-hours on 66\% of the neural rows (the shared jina encode counted once); no complete total was recorded.
+
+\clearpage  %
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\end{document}

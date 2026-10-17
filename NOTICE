@@ -1,0 +1,38 @@
+Degradis
+Copyright (c) 2026 Utkarsh Lal
+
+This product includes software adapted from the "imagecorruptions" package
+(https://github.com/bethgelab/imagecorruptions), Copyright (c) 2019
+Evgenia Rusak and Oliver Bringmann, licensed under the Apache License,
+Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0), which itself
+derives from the ImageNet-C corruption functions by Dan Hendrycks and
+Thomas Dietterich (https://github.com/hendrycks/robustness).
+
+The adapted functions live in src/docrobust/corruptions/vendored_ic.py and
+carry modifications for numpy >= 2.0 and scikit-image >= 0.26 compatibility
+(channel_axis API, np.float64, removal of the pkg_resources dependency and
+of the weather corruptions that required bundled image assets).
+
+src/docrobust/retrieval/multi_vector_v2.py (_ensure_rope_default_compat)
+reproduces the default rotary-embedding parameter function of the Hugging Face
+transformers 4.x library (https://github.com/huggingface/transformers),
+Copyright The HuggingFace Team, licensed under the Apache License, Version 2.0.
+
+A copy of the Apache License, Version 2.0, is in LICENSES/Apache-2.0.txt.
+
+docs/v1_1/labels/label_evidence.py (_closest_ratio, dynamic_preprocess)
+adapts the image-tiling example code on the InternVL2.5-8B model card
+(https://huggingface.co/OpenGVLab/InternVL2_5-8B; the same code is in
+https://github.com/OpenGVLab/InternVL), Copyright (c) 2023 OpenGVLab,
+licensed under the MIT License. The license text is in
+LICENSES/MIT-OpenGVLab.txt. The file itself is left unchanged, because its
+SHA-256 is recorded with the evidence labels it produced.
+
+docs/v1_1/ws_c/real_template/real_template_families.json contains the text
+of 228 queries and their answers from the REAL-MM-RAG FinSlides dataset
+(https://huggingface.co/datasets/ibm-research/REAL-MM-RAG_FinSlides,
+revision a4fafbf2868cddcc79c4ee522e59b8f8b993cdde), made available by IBM
+Research under the Community Data License Agreement - Permissive, Version
+2.0. The agreement text is in LICENSES/CDLA-Permissive-2.0.txt. This file
+and docs/v1_1/ws_c/real_template/finslides_template_pairs.jsonl also name
+FinSlides pages by their identifiers. No FinSlides page image is included.
