@@ -5,23 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Degradis leaderboard: robustness of visual document retrieval</title>
 <meta name="description" content="Leaderboard of the Degradis benchmark: how much of their retrieval quality visual document retrievers and OCR pipelines keep under 12 corruption types at four severities.">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230072B2'/%3E%3Cpath d='M9 8h8a8 8 0 0 1 0 16H9z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231B4F8A'/%3E%3Cpath d='M9 8h8a8 8 0 0 1 0 16H9z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the leaderboard</a>
-<header class="masthead">
-  <div class="wrap">
-    <p class="eyebrow">Benchmark leaderboard</p>
-    <h1>Degradis</h1>
-    <p class="lede">How much of its retrieval quality does a document retriever keep when the pages it indexes are
-      blurred, faded, rotated, compressed or badly copied? Twelve corruption types at four severities, each level
-      measured by an independent OCR engine, on the same pages for every system.</p>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <h1><span class="brand">Degradis</span> <span class="sub">Benchmark leaderboard</span></h1>
     <nav class="links" aria-label="Project links" id="links"></nav>
-    <dl class="facts" id="facts"></dl>
   </div>
 </header>
+<div class="wrap pagehead">
+  <p class="lede">How much of its retrieval quality does a document retriever keep when the pages it indexes are
+    blurred, faded, rotated, compressed or badly copied? Twelve corruption types at four severities, each level
+    measured by an independent OCR engine, on the same pages for every system.</p>
+  <dl class="facts" id="facts"></dl>
+</div>
 
 <main id="main" class="wrap">
   <div class="tabs" role="tablist" aria-label="Leaderboard views" id="tabs">
@@ -62,7 +63,7 @@
 
   <section role="tabpanel" id="panel-types" aria-labelledby="tab-types" hidden>
     <p class="intro">R at the strongest level (s4) of each corruption type, averaged over the ViDoRe V1 subsets.
-      Stronger orange means a larger loss. Types are ordered by the damage they do, most damaging first.</p>
+      Darker red means a larger loss. Types are ordered by the damage they do, most damaging first.</p>
     <div class="table-wrap" id="t-types"></div>
   </section>
 

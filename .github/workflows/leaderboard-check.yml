@@ -1,22 +1,17 @@
 # Checks every leaderboard submission on a pull request. Runs with a read-only token and no secrets,
 # so pull requests from forks are safe. The job summary shows the leaderboard rows the PR would produce.
+# It runs on every pull request (about a minute), so it can be a required check of the branch rules.
 name: Leaderboard check
 
 on:
   pull_request:
-    paths:
-      - "leaderboard/**"
-      - "results/**"
-      - "docs/paper/canonical_numbers.json"
-      - "tests/test_leaderboard.py"
-      - ".github/workflows/leaderboard-*.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  check:
+  leaderboard-check:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

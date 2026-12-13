@@ -116,7 +116,7 @@ function sortableTable(host, entries, columns, options) {
 function systemCell(e, open, redraw) {
   const isOpen = open.has(e.slug);
   const btn = el("button", { type: "button", class: "expand", "aria-expanded": isOpen ? "true" : "false",
-                             "aria-label": `Details of ${e.name}`, text: isOpen ? "−" : "+" });
+                             "aria-label": `Details of ${e.name}`, text: isOpen ? "▾" : "▸" });
   btn.addEventListener("click", () => {
     if (open.has(e.slug)) open.delete(e.slug); else open.add(e.slug);
     redraw();
@@ -229,7 +229,7 @@ function typesView(data) {
     const c0 = s.getPropertyValue("--damage-0").split(",").map(Number);
     const c1 = s.getPropertyValue("--damage-1").split(",").map(Number);
     const mix = c0.map((x, i) => Math.round(x + (c1[i] - x) * Math.sqrt(t)));
-    return [`rgb(${mix.join(",")})`, t > 0.45];
+    return `rgb(${mix.join(",")})`;
   };
   const cols = [
     { key: "system", label: "System", left: true },
@@ -251,9 +251,8 @@ function typesView(data) {
     for (const td of document.querySelectorAll("#t-types tbody td:not(.left)")) {
       const v = parseFloat(td.textContent);
       if (Number.isNaN(v)) continue;
-      const [bg, dark] = shade(v);
-      td.className = "heat" + (dark ? " dark" : "");
-      td.style.background = bg;
+      td.className = "heat";
+      td.style.background = shade(v);
     }
   };
   paint();
