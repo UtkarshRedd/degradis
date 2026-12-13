@@ -1,5 +1,11 @@
 # Degradis
 
+[![Leaderboard site](https://github.com/utkarsh-lal/degradis/actions/workflows/leaderboard-pages.yml/badge.svg)](https://github.com/utkarsh-lal/degradis/actions/workflows/leaderboard-pages.yml)
+[![Leaderboard](https://img.shields.io/website?url=https%3A%2F%2Futkarsh-lal.github.io%2Fdegradis%2F&label=leaderboard&up_message=online&down_message=offline)](https://utkarsh-lal.github.io/degradis/)
+[![Dataset](https://img.shields.io/badge/dataset-Hugging%20Face-1b4f8a)](https://huggingface.co/datasets/utkarsh-lal/degradis)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24406003.svg)](https://doi.org/10.5281/zenodo.24406003)
+[![License](https://img.shields.io/badge/license-MIT%20code%20%C2%B7%20CC%20BY%204.0%20data-1b4f8a)](LICENSING.md)
+
 **A severity-controlled, OCR-calibrated corruption-robustness benchmark for visual
 document retrieval.**
 
