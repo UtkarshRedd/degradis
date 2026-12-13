@@ -1,0 +1,26 @@
+name = "Surya → BGE-M3"
+model_id = "ocr/bge-m3-surya"
+revision = "5617a9f61b028005a4858fdac845db406aefb181"
+kind = "ocr"
+vectors = "single"
+backbone = "surya-ocr 0.17.1 + BGE-M3 (dense)"
+parameters_billion = 0.6
+license = "GPL-3.0 and OpenRAIL-M / MIT"
+url = "https://huggingface.co/BAAI/bge-m3"
+paper_url = "https://aclanthology.org/2024.findings-acl.137/"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "reduced"
+results = "paper"
+verification = "paper"
+notes = "OCR reference pipeline from the Degradis paper; on ViDoRe V1 it ran on its own panel of subsets."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.142361
+defocus_s2 = 0.143247
+defocus_s4 = 0.126111
+source = "Degradis paper (canonical_numbers.json)"

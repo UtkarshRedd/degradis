@@ -1,0 +1,34 @@
+name: Leaderboard question or problem
+description: Ask about a submission, report a problem with an entry, or ask for an entry to be verified.
+title: "[leaderboard] "
+labels: ["leaderboard"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submissions themselves are pull requests: see [CONTRIBUTING.md](https://github.com/utkarsh-lal/degradis/blob/main/CONTRIBUTING.md).
+        Use this form for questions about submitting, problems with an entry, or a request to verify one.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - A question about submitting a model
+        - A problem with an existing entry
+        - A request to verify (re-run) an entry
+        - Something else about the leaderboard
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The entry's name or folder, if it is about one.
+      placeholder: e.g. leaderboard/submissions/my-retriever
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What happened, what you expected, and any command output.
+    validations:
+      required: true

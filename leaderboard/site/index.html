@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Degradis leaderboard: robustness of visual document retrieval</title>
+<meta name="description" content="Leaderboard of the Degradis benchmark: how much of their retrieval quality visual document retrievers and OCR pipelines keep under 12 corruption types at four severities.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230072B2'/%3E%3Cpath d='M9 8h8a8 8 0 0 1 0 16H9z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the leaderboard</a>
+<header class="masthead">
+  <div class="wrap">
+    <p class="eyebrow">Benchmark leaderboard</p>
+    <h1>Degradis</h1>
+    <p class="lede">How much of its retrieval quality does a document retriever keep when the pages it indexes are
+      blurred, faded, rotated, compressed or badly copied? Twelve corruption types at four severities, each level
+      measured by an independent OCR engine, on the same pages for every system.</p>
+    <nav class="links" aria-label="Project links" id="links"></nav>
+    <dl class="facts" id="facts"></dl>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="tabs" role="tablist" aria-label="Leaderboard views" id="tabs">
+    <button role="tab" id="tab-vidore" aria-controls="panel-vidore" aria-selected="true">ViDoRe V1</button>
+    <button role="tab" id="tab-financial" aria-controls="panel-financial" aria-selected="false" tabindex="-1">Financial pages</button>
+    <button role="tab" id="tab-lookalike" aria-controls="panel-lookalike" aria-selected="false" tabindex="-1">Look-alike pages</button>
+    <button role="tab" id="tab-types" aria-controls="panel-types" aria-selected="false" tabindex="-1">By corruption type</button>
+    <button role="tab" id="tab-submit" aria-controls="panel-submit" aria-selected="false" tabindex="-1">Submit a model</button>
+    <button role="tab" id="tab-metrics" aria-controls="panel-metrics" aria-selected="false" tabindex="-1">About the metrics</button>
+  </div>
+
+  <section role="tabpanel" id="panel-vidore" aria-labelledby="tab-vidore">
+    <p class="intro"><strong>R</strong> is the share of a system's clean retrieval quality (nDCG@5) that survives a
+      corruption; 1 means no loss. <strong>Mean R</strong> averages it over all 48 corrupted conditions and the ten
+      ViDoRe V1 subsets. <strong>retr-mCE</strong> compares absolute error with a weak, fixed reference, Tesseract&nbsp;→&nbsp;BM25
+      (lower is better). Read robustness next to clean quality: a weak system can lose little.</p>
+    <div class="table-wrap" id="t-vidore"></div>
+    <p class="note">Systems within about 0.005 in mean R are not separated by the data. Mean R (s2, s4) uses severities
+      2 and 4 only, so it also covers the two systems run on that reduced grid. The OCR pipelines ran on their own
+      subsets of ViDoRe V1 and are not ranked with the visual systems.</p>
+  </section>
+
+  <section role="tabpanel" id="panel-financial" aria-labelledby="tab-financial" hidden>
+    <p class="intro">Annual reports (<strong>D1</strong>, from ViDoRe V3) and earnings slides (<strong>D2</strong>, from
+      REAL-MM-RAG): pages that are harder to retrieve even when clean. Clean nDCG@5 is measured on the lossless page;
+      R divides by the clean page stored as JPEG, like the corrupted pages, and averages D1 and D2 with equal weight.</p>
+    <div class="table-wrap" id="t-financial"></div>
+    <p class="note">The OCR pipelines ran seven conditions here (clean, defocus blur at every level, motion blur and
+      ink bleed at the strongest), so only their result under the strongest defocus blur is shown.</p>
+  </section>
+
+  <section role="tabpanel" id="panel-lookalike" aria-labelledby="tab-lookalike" hidden>
+    <p class="intro">200 generated families of eight pages that share a template and differ only in their printed
+      values. <strong>Within-family accuracy</strong> is how often the answering page outranks its seven siblings;
+      chance is 0.125. Single-vector retrievers stay near chance even on clean pages.</p>
+    <div class="table-wrap" id="t-lookalike"></div>
+  </section>
+
+  <section role="tabpanel" id="panel-types" aria-labelledby="tab-types" hidden>
+    <p class="intro">R at the strongest level (s4) of each corruption type, averaged over the ViDoRe V1 subsets.
+      Stronger orange means a larger loss. Types are ordered by the damage they do, most damaging first.</p>
+    <div class="table-wrap" id="t-types"></div>
+  </section>
+
+  <section role="tabpanel" id="panel-submit" aria-labelledby="tab-submit" hidden>
+    <div class="prose" id="submit"></div>
+  </section>
+
+  <section role="tabpanel" id="panel-metrics" aria-labelledby="tab-metrics" hidden>
+    <div class="prose" id="metrics"></div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <div class="cite">
+    <h2>How to cite</h2>
+    <pre id="bibtex" tabindex="0"></pre>
+    <button type="button" class="copy" id="copy-bibtex">Copy BibTeX</button>
+  </div>
+  <p class="small" id="build"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

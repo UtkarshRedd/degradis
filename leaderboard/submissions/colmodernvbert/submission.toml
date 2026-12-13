@@ -1,0 +1,26 @@
+name = "ColModernVBERT"
+model_id = "ModernVBERT/colmodernvbert"
+revision = "810a3ed07222eed11376ec516a5744394c7e0a0b"
+kind = "visual"
+vectors = "multi"
+backbone = "ModernVBERT (250M)"
+parameters_billion = 0.25
+license = "MIT"
+url = "https://huggingface.co/ModernVBERT/colmodernvbert"
+paper_url = "https://openreview.net/forum?id=TyVJlSHke2"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.686198
+defocus_s2 = 0.617594
+defocus_s4 = 0.128854
+source = "Degradis paper (canonical_numbers.json)"

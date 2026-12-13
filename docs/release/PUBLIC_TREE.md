@@ -1,12 +1,14 @@
 # How this public repository was built
 
-This repository is one commit. It was built from a private working repository with
-`docs/release/build_public_tree.py`.
+This repository started as one commit, tagged v1.0.0. It was built from a private working
+repository with `docs/release/build_public_tree.py`. Later changes are ordinary commits on top
+of it, made with `docs/release/public_update.py`: it rebuilds the tree the same way and checks
+that the new commit holds exactly that build.
 
 1. **File list.** `docs/release/public_allowlist.txt` lists every path in this repository,
    and nothing else is included.
-2. **Versions.** Every file is the committed version from the private repository's release
-   commit. Uncommitted work never enters.
+2. **Versions.** Every file is the committed version from a private commit: the release commit
+   for v1.0.0, a later one for each update. Uncommitted work never enters.
 3. **Cleaned files.** Some files were cleaned before release. A manifest lists each one with
    both SHA-256 hashes, the private one and the public one:
    - `PSEUDONYMIZATION_MANIFEST.json` and `PSEUDONYMIZATION_MANIFEST_V1_1.json` cover the
@@ -24,7 +26,7 @@ This repository is one commit. It was built from a private working repository wi
    OCR text of loader-only pages is not published.
 5. **Checks before publishing.** `docs/release/check_public_tree.py` scans the built
    repository for identifiers, secrets, e-mail addresses, loader-only text, leftover
-   placeholders, extra or missing files, and the commit identity.
+   placeholders, extra or missing files, and the commit identity (for an update, of every commit).
 
 Some records cite commits of the private repository (for example the notes of the analysis
 plan). Those commits are not part of this repository's history.

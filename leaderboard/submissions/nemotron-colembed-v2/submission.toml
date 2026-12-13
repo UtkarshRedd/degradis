@@ -1,0 +1,26 @@
+name = "Nemotron-ColEmbed-v2"
+model_id = "nvidia/llama-nemotron-colembed-vl-3b-v2"
+revision = "9907f8fdf1eae6802c5b9ee4287ef9009acfdae9"
+kind = "visual"
+vectors = "multi"
+backbone = "Llama-based (3B)"
+parameters_billion = 4.4
+license = "NVIDIA Non-Commercial"
+url = "https://huggingface.co/nvidia/llama-nemotron-colembed-vl-3b-v2"
+paper_url = "https://arxiv.org/abs/2602.03992"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "reduced"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.993576
+defocus_s2 = 0.989236
+defocus_s4 = 0.243990
+source = "Degradis paper (canonical_numbers.json)"

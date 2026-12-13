@@ -1,0 +1,26 @@
+name = "ColPali v1.3"
+model_id = "vidore/colpali-v1.3"
+revision = "1b5c8929330df1a66de441a9b5409a878f0de5b0"
+kind = "visual"
+vectors = "multi"
+backbone = "PaliGemma-3B"
+parameters_billion = 2.92
+license = "Gemma terms / MIT"
+url = "https://huggingface.co/vidore/colpali-v1.3"
+paper_url = "https://openreview.net/forum?id=ogjBpZ8uSi"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.289323
+defocus_s2 = 0.289792
+defocus_s4 = 0.144722
+source = "Degradis paper (canonical_numbers.json)"

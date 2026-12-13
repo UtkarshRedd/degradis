@@ -1,0 +1,26 @@
+name = "Qwen3-VL-Embedding-2B"
+model_id = "Qwen/Qwen3-VL-Embedding-2B"
+revision = "9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda"
+kind = "visual"
+vectors = "single"
+backbone = "Qwen3-VL (2B)"
+parameters_billion = 2.1
+license = "Apache-2.0"
+url = "https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B"
+paper_url = "https://arxiv.org/abs/2601.04720"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.145493
+defocus_s2 = 0.146042
+defocus_s4 = 0.131233
+source = "Degradis paper (canonical_numbers.json)"

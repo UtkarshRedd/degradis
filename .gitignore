@@ -81,6 +81,9 @@ dist_release/
 # Generated pages: built from the frozen artifacts, byte-identical on every rebuild, so never tracked.
 # Built locally only; it is published at the flip, with the author's go.
 site/
+# The leaderboard page is hand-written source; only its data file is generated (by the Pages workflow).
+!leaderboard/site/
+leaderboard/site/data/
 
 # ---- public-tree build (Track B2, 2026-09-12) --------------------------------
 # What is public is NOT defined by these ignore rules. The public repository is

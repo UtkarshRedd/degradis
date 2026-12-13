@@ -1,0 +1,35 @@
+# Degradis leaderboard submission. Fill in every field, then run:  python leaderboard/build_leaderboard.py
+# The folder holds this file and results.jsonl (your model's harness rows). See CONTRIBUTING.md.
+
+name = "My Retriever 2B"                 # display name on the leaderboard
+model_id = "org/model-name"              # exactly the model_id in your result rows
+revision = "0000000000000000000000000000000000000000"   # the 40-character commit of the checkpoint you ran
+kind = "visual"                          # "visual" (reads the page image) or "ocr" (OCR engine + text retriever)
+vectors = "multi"                        # "multi" (one vector per patch), "single" (one per page) or "keyword"
+backbone = "Qwen2-VL-2B"                 # base model, with its size if the name does not say it
+parameters_billion = 2.2                 # total parameters, in billions
+license = "Apache-2.0"                   # the checkpoint's license
+url = "https://huggingface.co/org/model-name"          # where the checkpoint can be downloaded
+paper_url = ""                           # optional: the paper or report that describes the model
+submitted_by = "Your Name (@your-github-handle)"
+date = 2026-01-01                        # date of the run
+grid = "full"                            # "full" (severities 1-4) or "reduced" (severities 2 and 4 only)
+results = "results.jsonl"                # keep as is
+verification = "self-reported"           # keep as is; maintainers set "verified" after re-running your model
+notes = ""                               # anything a reader should know (e.g. a non-default input size)
+
+[disclosure]
+# Was the model trained on any ViDoRe V1 test pages or queries? ("yes", "no" or "unknown")
+vidore_v1_test_overlap = "no"
+# Was the model trained on corrupted pages (blur, noise, compression, ...) to make it robust? ("yes", "no", "unknown")
+corruption_augmented_training = "no"
+
+# Optional: accuracy on the look-alike pages. Run the harness on template_collapse_v1_1 with the conditions
+# clean, clean_jpeg:1 and defocus_blur:1..4, then:
+#   python leaderboard/lookalike_accuracy.py --model-id <model_id> --matrices results/matrices
+# and paste its output here (delete this block if you did not run it).
+# [lookalike]
+# clean = 0.0
+# defocus_s2 = 0.0
+# defocus_s4 = 0.0
+# source = "leaderboard/lookalike_accuracy.py on the harness score matrices"

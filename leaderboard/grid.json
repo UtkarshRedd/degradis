@@ -1,0 +1,123 @@
+{
+ "benchmark": "Degradis",
+ "benchmark_version": "1.0.0",
+ "taxonomy_version": "1.0",
+ "corruption_code_version": "0.1.0",
+ "corruptions": {
+  "brightness": "photometric",
+  "contrast": "photometric",
+  "rotation": "geometric",
+  "perspective": "geometric",
+  "resolution_loss": "geometric",
+  "jpeg_compression": "compression",
+  "pixelate": "compression",
+  "defocus_blur": "blur",
+  "motion_blur": "blur",
+  "ink_bleed": "physical",
+  "shadow_lighting": "physical",
+  "bad_photocopy": "physical"
+ },
+ "severities": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reduced_severities": [
+  2,
+  4
+ ],
+ "vidore_v1": {
+  "label": "ViDoRe V1",
+  "subsets": {
+   "arxivqa": {
+    "n_queries": 500,
+    "n_docs": 500,
+    "upstream_revision": "b8a106812c8682bab08935cf5d1b4566c82562de"
+   },
+   "docvqa": {
+    "n_queries": 500,
+    "n_docs": 500,
+    "upstream_revision": "49bf8f13e13c41dd8cdb0cae5314e31c1da1e0d6"
+   },
+   "infovqa": {
+    "n_queries": 500,
+    "n_docs": 500,
+    "upstream_revision": "f793e830aaeae1ceb8a2df626fc555b3fd04d3db"
+   },
+   "shiftproject": {
+    "n_queries": 100,
+    "n_docs": 1000,
+    "upstream_revision": "6e6223b3839a3f4e62d676e70a1b715ee520cc66"
+   },
+   "syntheticdocqa_artificial_intelligence": {
+    "n_queries": 100,
+    "n_docs": 968,
+    "upstream_revision": "5694fec64c57f7380f918435f9234b96d817b82a"
+   },
+   "syntheticdocqa_energy": {
+    "n_queries": 100,
+    "n_docs": 977,
+    "upstream_revision": "a2f2f358463b03b84506849460ab5094a358526c"
+   },
+   "syntheticdocqa_government_reports": {
+    "n_queries": 100,
+    "n_docs": 972,
+    "upstream_revision": "91cf66572d89c9cccac0661de227acaf04b44f64"
+   },
+   "syntheticdocqa_healthcare_industry": {
+    "n_queries": 100,
+    "n_docs": 965,
+    "upstream_revision": "d973f3da3e60c8eaf566efa2f7d2a1515cba40ed"
+   },
+   "tabfquad": {
+    "n_queries": 280,
+    "n_docs": 70,
+    "upstream_revision": "16c8e633612fbda7400bfcbbc31d61a7534f580f"
+   },
+   "tatdqa": {
+    "n_queries": 1663,
+    "n_docs": 277,
+    "upstream_revision": "b46fea43695e14697510104a3331d9e88683a416"
+   }
+  }
+ },
+ "hard_split": {
+  "label": "financial pages (hard split)",
+  "clean_baseline": "clean_jpeg:1",
+  "subsets": {
+   "vidore_v3_finance_en": {
+    "short": "D1",
+    "n_queries": 309,
+    "n_docs": 2942,
+    "upstream_revision": "7f432c176d82e27546501ad8064a713ac3071809"
+   },
+   "realmmrag_finslides": {
+    "short": "D2",
+    "n_queries": 1052,
+    "n_docs": 2280,
+    "upstream_revision": "a4fafbf2868cddcc79c4ee522e59b8f8b993cdde"
+   }
+  }
+ },
+ "lookalike": {
+  "label": "look-alike pages",
+  "subset": "template_collapse_v1_1",
+  "n_queries": 9600,
+  "n_docs": 1600,
+  "upstream_revision": "generated:ws_c_gen-1.0.0:seed=20260926:pixels=031db6deea418bef"
+ },
+ "anchor": {
+  "model_id": "ocr/bm25-tesseract",
+  "panel": [
+   "shiftproject",
+   "syntheticdocqa_artificial_intelligence",
+   "syntheticdocqa_energy",
+   "tabfquad",
+   "tatdqa"
+  ],
+  "denominator_floor": 0.25
+ },
+ "condition_count_full": 48,
+ "clean_sanity_min_ndcg5": 0.15
+}

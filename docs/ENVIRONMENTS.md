@@ -46,7 +46,7 @@ it; `packaging` and `colorama`, pytest's other requirements on this platform, ar
 both files). They are not part of the pod recipe and produced no result row; the versions are the
 ones the clean-checkout verification of 2026-09-06 installed by hand, so that the `--no-deps`
 lockfile install is followed directly by `python -m pytest`. The release gate is
-`python -m pytest -q -m "not slow"` (1,034 of the 1,053 collected tests; CPU-only, no downloads; run
+`python -m pytest -q -m "not slow"` (1,045 of the 1,064 collected tests; CPU-only, no downloads; run
 it from a git checkout because one test invokes `git archive HEAD`). The 19 `slow` tests load real
 checkpoints or OCR engines and need Hub access.
 

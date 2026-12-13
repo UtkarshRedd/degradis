@@ -1,0 +1,26 @@
+name = "ColQwen2.5"
+model_id = "vidore/colqwen2.5-v0.2"
+revision = "6f6fcdfd1a114dfe365f529701b33d66b9349014"
+kind = "visual"
+vectors = "multi"
+backbone = "Qwen2.5-VL-3B"
+parameters_billion = 3.75
+license = "Qwen Research / MIT"
+url = "https://huggingface.co/vidore/colqwen2.5-v0.2"
+paper_url = "https://openreview.net/forum?id=ogjBpZ8uSi"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.460000
+defocus_s2 = 0.448733
+defocus_s4 = 0.132778
+source = "Degradis paper (canonical_numbers.json)"

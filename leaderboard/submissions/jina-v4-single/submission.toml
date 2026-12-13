@@ -1,0 +1,26 @@
+name = "jina-v4 (single)"
+model_id = "jinaai/jina-embeddings-v4#single"
+revision = "853c867b65b749f3c3c72a06868140d842e04f06"
+kind = "visual"
+vectors = "single"
+backbone = "Qwen2.5-VL-3B"
+parameters_billion = 3.8
+license = "Qwen Research derived"
+url = "https://huggingface.co/jinaai/jina-embeddings-v4"
+paper_url = "https://aclanthology.org/2025.mrl-main.36/"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.130840
+defocus_s2 = 0.130903
+defocus_s4 = 0.124826
+source = "Degradis paper (canonical_numbers.json)"

@@ -19,6 +19,8 @@ matrices.
 > **Release links.** Dataset repository: [`utkarsh-lal/degradis`](https://huggingface.co/datasets/utkarsh-lal/degradis) on Hugging Face. Code
 > repository: <https://github.com/utkarsh-lal/degradis>. Archival deposit (score files, manifests, code snapshot):
 > [`10.5281/zenodo.24406003`](https://doi.org/10.5281/zenodo.24406003) on Zenodo. The paper is on arXiv; its link is added here when arXiv announces it.
+> **Leaderboard:** <https://utkarsh-lal.github.io/degradis/>. To add a model, see
+> [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Public contact: **utkarsh.lal.official1@gmail.com** (questions, additions, takedown and
 opt-out requests — see [Takedown and opt-out](#takedown-and-opt-out)).
@@ -82,7 +84,7 @@ git clone https://github.com/utkarsh-lal/degradis degradis && cd degradis
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 python -m pip install --no-deps -r requirements-default.lock   # exact pins, no resolver (see below)
 python -m pip install --no-deps -e .
-python -m pytest -q -m "not slow"                                # 1,034 of 1,053 tests; CPU only, no downloads
+python -m pytest -q -m "not slow"                                # 1,045 of 1,064 tests; CPU only, no downloads
 ```
 
 `--no-deps` is not optional: each lockfile is a complete `pip freeze` closure, and
@@ -93,7 +95,7 @@ resolver-driven `pip install -r requirements-default.lock` stops with `Resolutio
 `iniconfig`, `pygments`) are pinned in a delimited block at the end of both lockfiles, so
 nothing else needs installing before `pytest`.
 
-`-m "not slow"` is the release gate: 1,034 tests, no GPU, no downloads, about 10 minutes on a
+`-m "not slow"` is the release gate: 1,045 tests, no GPU, no downloads, about 10 minutes on a
 laptop CPU. The shard-building tests need 40 GB of free disk (a safety check of the shard
 builder). Two tests skip: one when the Tesseract binary is absent, one that reads a private
 outreach file. One
@@ -102,7 +104,7 @@ runs `git archive HEAD`, so run the suite from a git checkout rather than an unp
 tarball. The 19 `slow` tests load real checkpoints (DSE, GME, Qwen3-VL-Embedding, ColPali,
 ColModernVBERT, jina-v4, Ops-Colqwen3, Tomoro, Nemotron, ColSmol, BGE-M3) or real OCR engines
 (docTR, Tesseract, Surya) and run three 20-seed crash sweeps; the full `python -m pytest -q`
-(1,053 tests) therefore needs Hub access — multi-GB downloads on a fresh machine — and took
+(1,064 tests) therefore needs Hub access — multi-GB downloads on a fresh machine — and took
 about 21 minutes on a laptop CPU with the weights already cached.
 
 Two environments are provided, because two checkpoints are broken under the pinned
@@ -527,13 +529,14 @@ scripts/                         # verify.py, export_corpus.py, build_shards.py,
 docs/                            # RESULTS_PROVENANCE.md, DATASHEET.md, calibration/, paper/
 results/merged_v2/               # frozen store + merge report (matrices via the archival mirror)
 examples/quickstart.py           # the quickstart above, end to end
-tests/                           # 1,053 tests across 30 files (1,034 in the "not slow" gate)
+leaderboard/                     # the leaderboard page, its submission check and the entries
+tests/                           # 1,064 tests across 31 files (1,045 in the "not slow" gate)
 ```
 
-Running the tests: `python -m pytest -q -m "not slow"` is the gate (1,034 tests, CPU only, no
+Running the tests: `python -m pytest -q -m "not slow"` is the gate (1,045 tests, CPU only, no
 downloads, from a git checkout; one Tesseract-dependent test skips when the binary is absent).
 The 19 `slow` tests — real-checkpoint and real-OCR-engine loads plus the three 20-seed crash
-sweeps — are the difference to the full `python -m pytest -q` (1,053 tests, Hub access needed);
+sweeps — are the difference to the full `python -m pytest -q` (1,064 tests, Hub access needed);
 see quickstart step 1.
 
 ---

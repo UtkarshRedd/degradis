@@ -1,0 +1,26 @@
+name = "Tomoro-ColQwen3-8B"
+model_id = "TomoroAI/tomoro-colqwen3-embed-8b"
+revision = "49658433ec26b7d6ee8225972e2e33577db9f35f"
+kind = "visual"
+vectors = "multi"
+backbone = "Qwen3-based (8B)"
+parameters_billion = 8.8
+license = "Apache-2.0"
+url = "https://huggingface.co/TomoroAI/tomoro-colqwen3-embed-8b"
+paper_url = ""
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "reduced"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.698993
+defocus_s2 = 0.665625
+defocus_s4 = 0.167552
+source = "Degradis paper (canonical_numbers.json)"

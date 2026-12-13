@@ -517,6 +517,39 @@ def test_git_wrong_identity_second_commit_and_more(tmp_path, capsys, isolated_gi
     assert "FAIL  file-set      untracked.txt  not on the allowlist" in out
 
 
+def test_git_history_mode_allows_later_public_commits_only(tmp_path, capsys, isolated_git):
+    case = Case(tmp_path)
+    case.terms.write_text(EMPLOYER + "\n", encoding="utf-8")
+    git(case.tree, "init", "-q", "-b", "main")
+    public_git(case.tree, "add", "-A")
+    public_git(case.tree, "commit", "-q", "-m", "Degradis v1.0.0")
+    public_git(case.tree, "tag", "-a", "v1.0.0", "-m", "Degradis v1.0.0")
+    case.add({"leaderboard/README.md": "# Leaderboard\n"})
+    public_git(case.tree, "add", "-A")
+    public_git(case.tree, "commit", "-q", "-m", "Leaderboard")
+    rc, out = case.run(capsys)
+    assert rc == 1 and "2 commits are reachable from the refs (expected exactly 1)" in out
+    rc, out = case.run(capsys, "--history")
+    assert rc == 0, out
+
+    (case.tree / "README.md").write_text("# Demo, changed\n", encoding="utf-8")
+    git(case.tree, "-c", "user.name=Wrong Person", "-c", "user.email=wrong.person" + AT + "corp-mail.net",
+        "commit", "-q", "-am", "third", date="2026-10-17T05:30:00+05:30")
+    git(case.tree, "checkout", "-q", "-b", "side", "HEAD~2")
+    public_git(case.tree, "commit", "-q", "--allow-empty", "-m", "side")
+    git(case.tree, "checkout", "-q", "main")
+    public_git(case.tree, "merge", "-q", "--no-ff", "--no-edit", "side")
+    git(case.tree, "branch", "-D", "side")
+    rc, out = case.run(capsys, "--history")
+    assert rc == 1
+    for text in ("is a merge (the history must be a straight line)",
+                 "commits outside the line of main are reachable from the refs",
+                 "author is Wrong Person <",
+                 "committer time zone +0530 (expected +0000)"):
+        assert text in out, text
+    assert "tag 'v1.0.0' does not point" not in out
+
+
 # --------------------------------------------------------------------------- command line and self-check
 
 def test_usage_errors_exit_2(tmp_path, capsys):

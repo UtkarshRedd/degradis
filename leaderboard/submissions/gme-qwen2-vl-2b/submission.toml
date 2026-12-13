@@ -1,0 +1,26 @@
+name = "GME"
+model_id = "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct"
+revision = "9cfa6413f704a7c1cf5064d240748e10c876b286"
+kind = "visual"
+vectors = "single"
+backbone = "Qwen2-VL-2B"
+parameters_billion = 2.21
+license = "GME terms"
+url = "https://huggingface.co/Alibaba-NLP/gme-Qwen2-VL-2B-Instruct"
+paper_url = "https://doi.org/10.1109/CVPR52734.2025.00866"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.128125
+defocus_s2 = 0.128854
+defocus_s4 = 0.124063
+source = "Degradis paper (canonical_numbers.json)"

@@ -1,0 +1,26 @@
+name = "Ops-Colqwen3-4B"
+model_id = "OpenSearch-AI/Ops-Colqwen3-4B"
+revision = "e9046ac9487626e3963f20e522dab882ac6d9ba6"
+kind = "visual"
+vectors = "multi"
+backbone = "Qwen3-VL (4B)"
+parameters_billion = 4.4
+license = "Apache-2.0"
+url = "https://huggingface.co/OpenSearch-AI/Ops-Colqwen3-4B"
+paper_url = ""
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.685729
+defocus_s2 = 0.702726
+defocus_s4 = 0.176736
+source = "Degradis paper (canonical_numbers.json)"

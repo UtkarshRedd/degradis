@@ -18,9 +18,17 @@
 # + 6 on 2026-10-25 (the three optional figures of the paper, PDF and CSV each) = 377 paths.
 # - 2 + 2 on 2026-10-30 (author: no leaderboard page, so build_explorer and its test stay private; the per-condition
 #   checksum check of the financial and look-alike pages, script and test, joins) = 377 paths.
+# + 32 on 2026-12-13 (author's go: the leaderboard page, its submission check and data, the contributor guide,
+#   the GitHub workflows, issue form and pull-request template, and public_update.py) = 409 paths.
 .gitattributes
+.github/ISSUE_TEMPLATE/config.yml
+.github/ISSUE_TEMPLATE/leaderboard.yml
+.github/pull_request_template.md
+.github/workflows/leaderboard-check.yml
+.github/workflows/leaderboard-pages.yml
 .gitignore
 CITATION.cff
+CONTRIBUTING.md
 LICENSE
 LICENSES/Apache-2.0.txt
 LICENSES/CDLA-Permissive-2.0.txt
@@ -101,18 +109,18 @@ docs/paper/latex/figures/fig_examples.csv
 docs/paper/latex/figures/fig_examples.pdf
 docs/paper/latex/figures/fig_heatmap_s4.csv
 docs/paper/latex/figures/fig_heatmap_s4.pdf
+docs/paper/latex/figures/fig_lookalike.csv
+docs/paper/latex/figures/fig_lookalike.pdf
 docs/paper/latex/figures/fig_pair.csv
 docs/paper/latex/figures/fig_pair.pdf
 docs/paper/latex/figures/fig_pixels_vs_ocr.csv
 docs/paper/latex/figures/fig_pixels_vs_ocr.pdf
 docs/paper/latex/figures/fig_quality_vs_robustness.csv
 docs/paper/latex/figures/fig_quality_vs_robustness.pdf
-docs/paper/latex/figures/fig_response_curves.csv
-docs/paper/latex/figures/fig_response_curves.pdf
-docs/paper/latex/figures/fig_lookalike.csv
-docs/paper/latex/figures/fig_lookalike.pdf
 docs/paper/latex/figures/fig_readability.csv
 docs/paper/latex/figures/fig_readability.pdf
+docs/paper/latex/figures/fig_response_curves.csv
+docs/paper/latex/figures/fig_response_curves.pdf
 docs/paper/latex/figures/fig_where.csv
 docs/paper/latex/figures/fig_where.pdf
 docs/paper/latex/main_long.tex
@@ -141,6 +149,7 @@ docs/release/build_public_tree.py
 docs/release/check_links.py
 docs/release/check_public_tree.py
 docs/release/public_allowlist.txt
+docs/release/public_update.py
 docs/release/scrub_paths.py
 docs/release/trackc_hf_steps.py
 docs/v1_1/campaign_a/analysis/analysis_results.json
@@ -276,6 +285,30 @@ examples/quickstart.ipynb
 examples/quickstart.py
 examples/quickstart_corruption.py
 examples/quickstart_retriever.py
+leaderboard/README.md
+leaderboard/build_leaderboard.py
+leaderboard/grid.json
+leaderboard/lookalike_accuracy.py
+leaderboard/site/app.js
+leaderboard/site/index.html
+leaderboard/site/style.css
+leaderboard/submission_template.toml
+leaderboard/submissions/colmodernvbert/submission.toml
+leaderboard/submissions/colpali-v1.3/submission.toml
+leaderboard/submissions/colqwen2.5/submission.toml
+leaderboard/submissions/colqwen2/submission.toml
+leaderboard/submissions/dse-qwen2-2b/submission.toml
+leaderboard/submissions/gme-qwen2-vl-2b/submission.toml
+leaderboard/submissions/jina-v4-multi/submission.toml
+leaderboard/submissions/jina-v4-single/submission.toml
+leaderboard/submissions/nemotron-colembed-v2/submission.toml
+leaderboard/submissions/ocr-surya-bge-m3/submission.toml
+leaderboard/submissions/ocr-surya-bm25/submission.toml
+leaderboard/submissions/ocr-tesseract-bm25/submission.toml
+leaderboard/submissions/ops-colqwen3-4b/submission.toml
+leaderboard/submissions/qwen3-vl-embedding-2b/submission.toml
+leaderboard/submissions/tomoro-colqwen3-8b/submission.toml
+leaderboard/tools/seed_paper_entries.py
 pyproject.toml
 requirements-default.lock
 requirements-legacy4x.lock
@@ -378,6 +411,7 @@ tests/test_fleet.py
 tests/test_generated_corpus.py
 tests/test_generated_subsets.py
 tests/test_hf_channel.py
+tests/test_leaderboard.py
 tests/test_matrix_driver.py
 tests/test_merge_results.py
 tests/test_metrics.py

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to add a model to the leaderboard
+    url: https://github.com/utkarsh-lal/degradis/blob/main/CONTRIBUTING.md
+    about: Submissions are pull requests; this guide walks through the steps.
+  - name: The leaderboard
+    url: https://utkarsh-lal.github.io/degradis/
+    about: Current results of every evaluated system.

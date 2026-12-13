@@ -1,0 +1,26 @@
+name = "Surya → BM25"
+model_id = "ocr/bm25-surya"
+revision = ""
+kind = "ocr"
+vectors = "keyword"
+backbone = "surya-ocr 0.17.1 + BM25"
+parameters_billion = 0.0
+license = "GPL-3.0 and OpenRAIL-M / MIT"
+url = "https://github.com/datalab-to/surya"
+paper_url = ""
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "reduced"
+results = "paper"
+verification = "paper"
+notes = "OCR reference pipeline from the Degradis paper; on ViDoRe V1 it ran on its own panel of subsets."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.941875
+defocus_s2 = 0.939531
+defocus_s4 = 0.164271
+source = "Degradis paper (canonical_numbers.json)"

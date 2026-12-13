@@ -1,0 +1,26 @@
+name = "DSE"
+model_id = "MrLight/dse-qwen2-2b-mrl-v1"
+revision = "3fde4464ea72da2a863ed8fa51f0f1b8045f0426"
+kind = "visual"
+vectors = "single"
+backbone = "Qwen2-VL-2B"
+parameters_billion = 2.21
+license = "Apache-2.0"
+url = "https://huggingface.co/MrLight/dse-qwen2-2b-mrl-v1"
+paper_url = "https://aclanthology.org/2024.emnlp-main.373/"
+submitted_by = "Degradis authors"
+date = 2026-12-12
+grid = "full"
+results = "paper"
+verification = "paper"
+notes = "Evaluated in the Degradis paper; result rows are the frozen stores in results/."
+
+[disclosure]
+vidore_v1_test_overlap = "unknown"
+corruption_augmented_training = "unknown"
+
+[lookalike]
+clean = 0.124722
+defocus_s2 = 0.126076
+defocus_s4 = 0.124375
+source = "Degradis paper (canonical_numbers.json)"

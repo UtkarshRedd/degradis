@@ -4,7 +4,7 @@ Usage::
 
     python docs/release/check_public_tree.py <tree> [--allowlist docs/release/public_allowlist.txt]
         [--extra FILE] [--private-repo PATH] [--private-terms release_bundle/private_scan_terms.txt]
-        [--allow-emails FILE] [--release-day]
+        [--allow-emails FILE] [--release-day] [--history]
 
 <tree> is the folder that becomes the public repository: normally the fresh one-commit repo that
 ``build_public_tree.py`` makes from the allowlist, with the cleaned copies swapped in.
@@ -19,7 +19,10 @@ Checks (FAIL blocks the push; WARN is for a person to read):
                     zone +0000; no remote; the only branch is main; every tag points at that
                     commit and an annotated tag has the same tagger (time zone +0000 too);
                     `git status --porcelain` is empty and the commit holds exactly the files of
-                    the folder.
+                    the folder. With --history (the released repository, updated by
+                    docs/release/public_update.py): any number of commits on main in a straight
+                    line from one root, each with that identity and time zone; tags may point
+                    at any of them.
   2. file-set       every file is on the allowlist (or an --extra list); every listed path is
                     present; symbolic links are FAIL.
   3. private-terms  terms worked out at run time and never stored: (a) the Windows user name,
@@ -768,7 +771,10 @@ def _check_identity(header: str, roles: tuple[str, ...], what: str, fail) -> Non
             fail(f"{what}: {role} time zone {m['tz']} (expected +0000)")
 
 
-def check_git(tree: Path, present: set[str], report: Report, scan_text) -> None:
+def check_git(tree: Path, present: set[str], report: Report, scan_text, history: bool = False) -> None:
+    """history=False: the fresh release repo (one parentless commit). history=True: the released repo with
+    later commits on main: a straight line from one root commit, every commit by the public identity in UTC;
+    tags may point at any commit of that line."""
     def git(*args: str) -> tuple[int, str, str]:
         return run_git(["-C", str(tree), *args])
 
@@ -782,16 +788,29 @@ def check_git(tree: Path, present: set[str], report: Report, scan_text) -> None:
         return
     _, out, _ = git("rev-list", "--all")
     commits = out.split()
-    if commits != [head]:
+    if not history and commits != [head]:
         fail(f"{len(commits)} commits are reachable from the refs (expected exactly 1)")
-    _, raw, _ = git("cat-file", "commit", head)
-    header, _, message = raw.partition("\n\n")
-    if any(line.startswith("parent ") for line in header.splitlines()):
-        fail("the commit has a parent")
-    _check_identity(header, ("author", "committer"), "commit", fail)
-    if any(line.startswith("gpgsig") for line in header.splitlines()):
-        report.add("WARN", "git", "<git>", "the commit is signed: the signature names the signing key")
-    scan_text("<git commit message>", message)
+    if history:
+        _, out, _ = git("rev-list", "--first-parent", "HEAD")
+        if sorted(out.split()) != sorted(commits):
+            fail("commits outside the line of main are reachable from the refs")
+    roots = 0
+    for sha in commits if history else [head]:
+        _, raw, _ = git("cat-file", "commit", sha)
+        header, _, message = raw.partition("\n\n")
+        parents = [line for line in header.splitlines() if line.startswith("parent ")]
+        what = f"commit {sha[:7]}" if history else "commit"
+        if not history and parents:
+            fail("the commit has a parent")
+        if history and len(parents) > 1:
+            fail(f"{what} is a merge (the history must be a straight line)")
+        roots += not parents
+        _check_identity(header, ("author", "committer"), what, fail)
+        if any(line.startswith("gpgsig") for line in header.splitlines()):
+            report.add("WARN", "git", "<git>", f"{what} is signed: the signature names the signing key")
+        scan_text(f"<git {what} message>" if history else "<git commit message>", message)
+    if history and roots != 1:
+        fail(f"{roots} root commits (expected exactly 1)")
 
     _, out, _ = git("remote")
     for name in out.split():
@@ -804,8 +823,9 @@ def check_git(tree: Path, present: set[str], report: Report, scan_text) -> None:
             branches.append(ref[len("refs/heads/"):])
         elif ref.startswith("refs/tags/"):
             tag = ref[len("refs/tags/"):]
-            if (peeled if otype == "tag" else oid) != head:
-                fail(f"tag '{tag}' does not point at the commit")
+            target = peeled if otype == "tag" else oid
+            if (target not in commits) if history else (target != head):
+                fail(f"tag '{tag}' does not point at " + ("a commit of main" if history else "the commit"))
             if otype == "tag":
                 _, raw_tag, _ = git("cat-file", "tag", oid)
                 tag_header, _, tag_message = raw_tag.partition("\n\n")
@@ -871,6 +891,9 @@ def parse_args(argv: list[str] | None) -> argparse.Namespace:
     ap.add_argument("--allow-emails", type=Path, default=None, metavar="FILE",
                     help="more allowed e-mail addresses, one per line")
     ap.add_argument("--release-day", action="store_true", help="release placeholders are FAIL, not WARN")
+    ap.add_argument("--history", action="store_true",
+                    help="the released repository: later commits on main are allowed (a straight line from one root, "
+                         "every commit by the public identity in UTC); tags may point at any of them")
     return ap.parse_args(argv)
 
 
@@ -932,7 +955,7 @@ def scan(tree: Path, allowlist: Path, args: argparse.Namespace, private_repo: Pa
 
     # 1. git
     if (tree / ".git").exists():
-        check_git(tree, present, report, scan_text)
+        check_git(tree, present, report, scan_text, history=args.history)
     else:
         report.skipped["git"] = "no .git"
 
